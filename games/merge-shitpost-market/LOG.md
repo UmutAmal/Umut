@@ -202,3 +202,34 @@ User rejected highly synthetic naming style and requested a more universal, comp
 
 ### Next Step
 - One concrete follow-up action.
+
+## [2026-03-26 16:29:38 +03 +0300] Global legal/name conflict screening for user shortlist
+
+### What Was Done
+Performed a cross-market preliminary legal/name screening for the user-provided shortlist: Orynta, Orynta Studios, Irohas, Veritas, Lunar, Lunar Studio, Arcor, Karpuz. Reviewed official trademark-search guidance sources (WIPO, USPTO, EUIPO, UKIPO, TÜRKPATENT portal links) and checked high-signal public usage in app stores and company websites.
+
+High-risk findings observed during screening:
+- Veritas: heavy existing usage, including game/app naming and Veritas Technologies trademark claims.
+- Lunar / Lunar Studio: many active uses in apps and many existing entities using Lunar Studios naming.
+- Arcor: established multinational brand with broad international footprint.
+
+Moderate findings:
+- Orynta / Orynta Studios: active business usage found (notably UK Companies House listing and orynta.com).
+- Irohas: similarity pressure from I LOHAS (Coca-Cola brand usage) and existing IROHAS-form trademark records in public trademark aggregators.
+- Karpuz: descriptive/common word usage in Turkish market with many app names; weak distinctiveness and weak enforceability profile.
+
+Method and caveat:
+- This is pre-clearance screening, not legal advice and not a final registrability opinion.
+- Formal attorney-led clearance is still required before filing.
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
