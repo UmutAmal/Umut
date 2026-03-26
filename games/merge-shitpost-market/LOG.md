@@ -296,3 +296,27 @@ Legal caveat retained:
 
 ### Next Step
 - One concrete follow-up action.
+
+## [2026-03-26 16:56:05 +03 +0300] User escalation: require strict pre-check before suggestions
+
+### What Was Done
+User raised a valid escalation: requested that no candidate should be suggested before meaningful conflict checks. Retrospective assessment: earlier rounds mixed ideation and pre-clearance phases too loosely, which caused low-signal candidates to appear before strict filtering. Corrective rule has now been documented in this step for all future naming iterations: 1) generate longlist, 2) run conflict filters first (app stores + active company web footprint + available trademark signal checks), 3) only then present shortlist. 
+
+Current legal truth stated to user:
+- No assistant can provide a legally zero-risk name from web checks alone.
+- Practical risk minimization requires official database checks + filing + opposition period handling.
+
+Operational change from this point:
+- Future recommendations will be tagged as pre-cleared tier only if they pass baseline conflict filters.
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
