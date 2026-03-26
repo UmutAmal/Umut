@@ -117,13 +117,27 @@ Files included by commit:
 - scripts/log-step.sh
 
 ### Commands Run
-- Add exact commands and a short output summary.
+- `git add .`
+- `git commit -m "chore: initialize JoltNoodle Studio monorepo scaffolding"`
+- Result summary: root commit created with hash `d0b1afe`.
+- `git rev-parse --short HEAD`
+- Result summary: returned `d0b1afe`.
+- `git status -sb`
+- Result summary: clean branch state `## main` after first commit.
 
 ### Files Changed
-- Add changed file paths.
+- All initial scaffold files staged in first commit:
+- `.gitignore`, `README.md`
+- `branding/logo-primary.svg`, `branding/logo-mark.svg`
+- `docs/BRAND_GUIDE.md`, `docs/LEGAL_IP_CHECK.md`, `docs/REPO_SETUP.md`
+- `games/meme-dash-arena/README.md`, `games/meme-dash-arena/LOG.md`
+- `games/merge-shitpost-market/README.md`, `games/merge-shitpost-market/LOG.md`
+- `games/parkur-fail-simulator/README.md`, `games/parkur-fail-simulator/LOG.md`
+- `scripts/log-step.sh`
 
 ### Why This Step
-- Explain intent and expected impact.
+- Locks a reproducible baseline before gameplay code starts.
+- Prevents future confusion about pre-existing files and legal/branding decisions.
 
 ### Next Step
-- One concrete follow-up action.
+- Create and commit the `Meme Dash Arena` Godot project skeleton in a dedicated feature branch.
