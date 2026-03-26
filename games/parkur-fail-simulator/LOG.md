@@ -139,3 +139,49 @@ Next action planned:
 
 ### Next Step
 - One concrete follow-up action.
+
+## [2026-03-26 16:16:38 +03 +0300] Second naming batch with synthetic candidates
+
+### What Was Done
+Ran a second naming batch after user asked for completely new options. Shifted strategy to synthetic and uncommon roots to reduce collision probability. Tested exact phrase queries for studio-form names and app-store-indexed queries where relevant. Working shortlist extracted: Vobrixo Studio, Kliptiva Studio, Mimbloop Studio, Noplico Studio, Roflava Studio, Gobzuu Studio, Zirpanda Studio, Qlopster Studio. Excluded byte-based names due broad collision noise in search results. 
+
+Command/search summary:
+- web.search_query exact phrase checks for each "<name> Studio" group.
+- web.search_query app index checks with site:apps.apple.com and site:play.google.com for select candidates.
+- web.search_query broad non-quoted checks identified noise-heavy roots to avoid.
+
+Risk note:
+- This remains preliminary availability screening; formal trademark DB checks are still required before store launch.
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
+
+## [2026-03-26 16:17:00 +03 +0300] Naming constraint updated: Studio suffix not required
+
+### What Was Done
+User clarified that the brand name does not need to include the "Studio" suffix. Naming strategy updated to prioritize short standalone root names that can be used directly as publisher identity or combined later with optional suffixes (Games, Labs, Interactive) only if needed per store listing style.
+
+Immediate impact:
+- Existing candidate pool will be presented in bare-name form.
+- Next shortlist response will avoid forcing a suffix.
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
