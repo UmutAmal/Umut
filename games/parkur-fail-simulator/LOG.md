@@ -69,3 +69,33 @@ Reviewed naming risk for the studio identity after explicit copyright/trademark 
 
 ### Next Step
 - Keep this game in planning state until Game 1 and Game 2 MVP milestones are completed.
+
+## [2026-03-26 16:05:26 +03 +0300] Initial monorepo commit finalized
+
+### What Was Done
+Created the first root commit to freeze the clean starting state of the studio monorepo. Commit hash: d0b1afe. The commit includes branding assets, legal screening notes, per-game README files, and dedicated per-game LOG files. Repository status was verified clean after commit (git status -sb -> ## main). This gives future agents a deterministic baseline before core gameplay implementation starts.
+
+Commands used in this step:
+- git add .
+- git commit -m "chore: initialize JoltNoodle Studio monorepo scaffolding"
+- git rev-parse --short HEAD
+- git status -sb
+
+Files included by commit:
+- .gitignore, README.md
+- branding/logo-primary.svg, branding/logo-mark.svg
+- docs/BRAND_GUIDE.md, docs/LEGAL_IP_CHECK.md, docs/REPO_SETUP.md
+- games/*/README.md, games/*/LOG.md
+- scripts/log-step.sh
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
