@@ -261,3 +261,34 @@ Method and caveat:
 
 ### Next Step
 - One concrete follow-up action.
+
+## [2026-03-26 16:36:39 +03 +0300] Universal naming sweep with global pre-screening
+
+### What Was Done
+Executed an additional broad naming pre-screening focused on user requirement: universal, company-grade naming suitable for long-term business use (beyond game publishing). Conducted repeated public web checks and app-store-indexed checks for many candidate roots. Key observation: globally, most short and modern names already show active usage in at least one region or sector (often ecommerce, SaaS, consulting, or newly formed entities). This means absolute uniqueness is rare; practical strategy should prioritize avoiding highly famous/confusing marks and selecting a coined name with lower conflict intensity, then perform formal trademark clearance before filing.
+
+High conflict names from this sweep:
+- Veritas, Lunar, Lunar Studio, Arcor (already flagged).
+- Many newly tested roots also had active usage (e.g., Alviora, Veranto, Clevora, Novyra, Orelvia).
+
+Lower-intensity candidates from this sweep (relative, not guaranteed):
+- Trelvia
+- Kalyro
+- Torvina
+- Lenvora (noting some lexical and domain-sale traces, but no high-profile app-store conflicts found in quick checks)
+
+Final legal caveat:
+- Pre-screening is directional only.
+- Formal clearance in trademark databases + class 9/41 legal review remains mandatory before launch.
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
