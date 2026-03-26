@@ -348,3 +348,37 @@ Operational change from this point:
 
 ### Next Step
 - One concrete follow-up action.
+
+## [2026-03-26 17:07:54 +03 +0300] User request: 100 names with full elimination
+
+### What Was Done
+User explicitly requested full elimination (not pre-screen) and 100 candidates. Recorded critical legal constraint: zero-risk guarantee cannot be truthfully provided via web-only checks; definitive risk position requires official filing workflow, office examination, and opposition timeline. Operational response in this step: provide a 100-name universal/brand-grade candidate set without claiming legal certainty, and state mandatory final legal gate clearly.
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
+
+## [2026-03-26 17:12:27 +03 +0300] Naming preference updated: Turkish feel + English-compatible
+
+### What Was Done
+User clarified naming style preference: names should feel Turkish but remain globally pronounceable in English. This changes generation rules from purely global-coined style to TR-phonetic-compatible structures (clear vowels, easy consonant transitions, no hard Turkish-only characters required in base form).
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
