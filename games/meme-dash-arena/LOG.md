@@ -213,3 +213,20 @@ Immediate impact:
 
 ### Next Step
 - One concrete follow-up action.
+
+## [2026-03-26 16:20:20 +03 +0300] Naming criteria tightened for future company branding
+
+### What Was Done
+User rejected highly synthetic naming style and requested a more universal, company-grade brand name suitable both for app publishing and future sole proprietorship registration. Naming direction was updated: short, globally pronounceable, professional tone, low-meme in legal identity while keeping meme tone in product branding. Follow-up response will provide cleaner alternatives and include legal caution about formal trademark clearance before launch.
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
