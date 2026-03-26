@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JoltNoodle Studio mark">
+  <defs>
+    <linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B2C"/>
+      <stop offset="100%" stop-color="#29D3FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#111217"/>
+  <rect x="76" y="76" width="360" height="360" rx="68" fill="url(#markGrad)"/>
+  <path d="M136 334 L136 150 L197 150 L244 256 L291 150 L352 150 L352 334 L294 334 L294 242 L252 327 L236 327 L194 242 L194 334 Z" fill="#111217"/>
+  <circle cx="342" cy="136" r="18" fill="#111217"/>
+</svg>
+

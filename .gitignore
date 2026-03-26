@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+# Godot
+.godot/
+.import/
+
+# Build artifacts
+build/
+dist/
+tmp/
+

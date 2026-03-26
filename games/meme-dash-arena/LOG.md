@@ -1,0 +1,99 @@
+# Meme Dash Arena Development Log
+
+## Logging Standard
+
+Each entry must document:
+
+- Exact time and timezone
+- Decision context
+- Concrete actions
+- Commands and outcome summary
+- Files changed
+- Risks and assumptions
+- Explicit next step
+
+## [2026-03-26 15:56:40 +03 +0300] Bootstrap and Repository Audit
+
+### What Was Done
+
+Performed initial local repository inspection before any implementation.
+Validated that repository was empty and had no pre-existing code or remote.
+Confirmed this is a clean baseline for project setup.
+
+### Commands Run
+
+- `git status -sb && git remote -v`
+- Result summary: no commits, no remote configured.
+- `ls -la`
+- Result summary: only `.git` directory existed.
+
+### Files Changed
+
+- No file changes during this step.
+
+### Why This Step
+
+- Prevent accidental overwrite of unknown state.
+- Establish factual baseline for future agents and reproducibility.
+
+### Next Step
+
+- Define shared studio brand and initialize monorepo scaffolding.
+
+## [2026-03-26 15:59:33 +03 +0300] Scope Anchored in Triple-Game Plan
+
+### What Was Done
+
+Recorded that `Meme Dash Arena` is Game 1 in a three-game rollout.
+Locked early MVP expectation to low-cost production with no paid backend.
+Created this dedicated per-game log as requested.
+
+### Commands Run
+
+- No additional commands beyond setup and file creation.
+
+### Files Changed
+
+- `games/meme-dash-arena/README.md`
+- `games/meme-dash-arena/LOG.md`
+
+### Why This Step
+
+- Keeps project history isolated per game.
+- Enables clean handoff for future agents without cross-game confusion.
+
+### Next Step
+
+- Create initial Godot project skeleton for core runner prototype.
+
+
+## [2026-03-26 16:01:26 +03 +0300] Brand rename and IP risk mitigation
+
+### What Was Done
+Reviewed naming risk for the studio identity after explicit copyright/trademark concern was raised. The initial candidate name (MemeForge Studio) was flagged as high-risk because active public usage was found. Switched to JoltNoodle Studio to reduce collision risk, updated brand docs, and recorded legal screening notes in docs/LEGAL_IP_CHECK.md. Created original SVG logo assets in-repo to avoid third-party asset copyright issues. This entry exists in game log so future agents working only this game still see cross-project legal decisions.
+
+### Commands Run
+- `web.search_query`: searched for "MemeForge" usage and conflict signals.
+- `web.search_query`: tested new name candidate "JoltNoodle" on web/App Store/Google Play/GitHub query patterns.
+- `date '+%Y-%m-%d %H:%M:%S %Z %z'`: captured deterministic log timestamps.
+- `chmod +x scripts/log-step.sh`: enabled executable logging helper.
+- `scripts/log-step.sh meme-dash-arena "...": appended standardized log entry for this step.
+
+### Files Changed
+- `README.md`
+- `docs/BRAND_GUIDE.md`
+- `docs/LEGAL_IP_CHECK.md`
+- `docs/REPO_SETUP.md`
+- `branding/logo-primary.svg`
+- `branding/logo-mark.svg`
+- `scripts/log-step.sh`
+- `games/meme-dash-arena/LOG.md`
+- `games/merge-shitpost-market/LOG.md`
+- `games/parkur-fail-simulator/LOG.md`
+
+### Why This Step
+- Name and asset decisions affect all three game store listings, social handles, and long-term legal risk.
+- Early correction is cheap; late correction after release is expensive and can block publishing.
+
+### Next Step
+- Start `Meme Dash Arena` Godot project skeleton and log every implementation step in this file.

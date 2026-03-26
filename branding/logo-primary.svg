@@ -1,0 +1,18 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JoltNoodle Studio logo">
+  <defs>
+    <linearGradient id="forgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B2C"/>
+      <stop offset="100%" stop-color="#29D3FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="#111217"/>
+  <g transform="translate(70,70)">
+    <rect x="0" y="0" width="220" height="220" rx="38" fill="url(#forgeGrad)"/>
+    <path d="M45 170 L45 55 L83 55 L112 121 L141 55 L179 55 L179 170 L143 170 L143 112 L117 166 L107 166 L81 112 L81 170 Z" fill="#111217"/>
+    <circle cx="173" cy="47" r="10" fill="#111217"/>
+  </g>
+  <g transform="translate(340,92)">
+    <text x="0" y="95" fill="#F6F8FB" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" letter-spacing="1">JOLTNOODLE</text>
+    <text x="4" y="160" fill="#29D3FF" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="8">STUDIO</text>
+  </g>
+</svg>
