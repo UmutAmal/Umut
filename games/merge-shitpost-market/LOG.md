@@ -264,3 +264,35 @@ Final legal caveat:
 
 ### Next Step
 - One concrete follow-up action.
+
+## [2026-03-26 16:52:34 +03 +0300] Shortlist legal pre-screen for selected names (9,11,3,12,2,6)
+
+### What Was Done
+Processed user-selected name indices from latest shortlist: 9, 11, 3, 12, 2, 6, mapping to Torena, Liora, Lumera, Arvela, Navela, Sorela. Conducted rapid global pre-screening via indexed public sources for app-store collisions, active company usage, and trademark signals.
+
+Key findings by candidate:
+- Liora: heavy active app-store usage and multiple trademark signals in public databases.
+- Lumera: active app-store usage and repeated trademark signals across classes/owners.
+- Torena: existing Google Play app + multiple active business usages.
+- Navela: long-running active business usage (marine sector) and additional brand usage.
+- Arvela: multiple active company/brand usages in different regions.
+- Sorela: multiple active brand/business usages; historical trademark traces also found.
+
+Risk outcome:
+- None of the six appears low-risk at quick pre-clearance level.
+- Relative ordering for practical selection pressure: Sorela < Arvela < Navela < Torena < Lumera < Liora (left = lower but still risky).
+
+Legal caveat retained:
+- This is pre-screening only; formal attorney-led clearance across class 9/41 and jurisdictional scope remains mandatory.
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
