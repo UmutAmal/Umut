@@ -113,3 +113,29 @@ Files included by commit:
 
 ### Next Step
 - Keep Game 3 in planning mode until Games 1 and 2 prove reusable movement/economy systems.
+
+## [2026-03-26 16:14:19 +03 +0300] Studio name reconsideration after user feedback
+
+### What Was Done
+User feedback: JoltNoodle was not liked, requested fresh copyright-safe alternatives before GitHub remote setup. Performed rapid public pre-screening across web and app-store indexed pages for a shortlist of new names. Candidate checks included combinations such as BloopMint, MemeRokit, KopukPixel, RoflMatic, ChaosMisket, Failmatik, and others. Also reconfirmed why the previous name MemeForge had been rejected. Outcome: prepared a safer shortlist for user selection, with explicit note that formal trademark databases are still required before release.
+
+Search notes summary:
+- MemeForge conflict signal still present on a live web product.
+- App Store / Google Play indexed searches returned no obvious direct hits for several new candidates.
+- ClipOrbit showed existing social usage; deprioritized.
+
+Next action planned:
+- User selects one final studio name.
+- Rename repository brand files and handles to final chosen name.
+
+### Commands Run
+- Add exact commands and a short output summary.
+
+### Files Changed
+- Add changed file paths.
+
+### Why This Step
+- Explain intent and expected impact.
+
+### Next Step
+- One concrete follow-up action.
