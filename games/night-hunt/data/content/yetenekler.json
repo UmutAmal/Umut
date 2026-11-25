@@ -1,0 +1,694 @@
+{
+ "yetenekler": [
+  {
+   "id": "yet_00",
+   "anahtar": "savurma",
+   "ad": "Savurma Dalgası",
+   "aciklama": "Kuşatılınca şok dalgası",
+   "durum": "kusatma",
+   "durum_ad": "Kuşatma",
+   "guc": {
+    "yaricap": 190.0,
+    "hasar": 30.0,
+    "itki": 640.0,
+    "esik_dusman": 3.0,
+    "esik_mesafe": 150.0,
+    "bekleme": 4.0
+   },
+   "senaryo": {
+    "dusman": 8,
+    "mesafe": 110.0,
+    "aralik": 26.0,
+    "can": 200.0,
+    "ates": false,
+    "kare": 200
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.6,
+   "ton_hex": "#A32D2D",
+   "ton_indeks": 0,
+   "ton_toplam": 6,
+   "simge": "◆",
+   "simge_indeks": 0
+  },
+  {
+   "id": "yet_01",
+   "anahtar": "bacak_kiran",
+   "ad": "Bacak Kıran",
+   "aciklama": "Bacak isabeti topallatır",
+   "durum": "kusatma",
+   "durum_ad": "Kuşatma",
+   "guc": {
+    "uzuv_carpan": 3.4
+   },
+   "senaryo": {
+    "dusman": 3,
+    "mesafe": 300.0,
+    "aralik": 70.0,
+    "can": 400.0,
+    "nisan": "bacak",
+    "ates": true,
+    "kare": 260
+   },
+   "olcut": "dusman_ilerleme",
+   "yon": -1,
+   "esik": 0.15,
+   "ton_hex": "#B23131",
+   "ton_indeks": 0,
+   "ton_toplam": 6,
+   "simge": "▲",
+   "simge_indeks": 1
+  },
+  {
+   "id": "yet_02",
+   "anahtar": "zincir_fitili",
+   "ad": "Zincir Fitili",
+   "aciklama": "Variller daha geniş patlar",
+   "durum": "kusatma",
+   "durum_ad": "Kuşatma",
+   "guc": {
+    "yaricap_carpan": 1.85,
+    "hasar_carpan": 1.4
+   },
+   "senaryo": {
+    "dusman": 6,
+    "mesafe": 300.0,
+    "aralik": 46.0,
+    "can": 400.0,
+    "varil": true,
+    "nisan": "varil",
+    "ates": true,
+    "kare": 150
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.3,
+   "ton_hex": "#C13636",
+   "ton_indeks": 0,
+   "ton_toplam": 6,
+   "simge": "●",
+   "simge_indeks": 2
+  },
+  {
+   "id": "yet_03",
+   "anahtar": "sicrayis",
+   "ad": "Sıçrayış",
+   "aciklama": "Havadayken temas hasarı yok",
+   "durum": "kusatma",
+   "durum_ad": "Kuşatma",
+   "guc": {
+    "zipla_carpan": 1.3
+   },
+   "senaryo": {
+    "dusman": 4,
+    "mesafe": 26.0,
+    "aralik": 14.0,
+    "can": 400.0,
+    "zipla": true,
+    "ates": false,
+    "kare": 260
+   },
+   "olcut": "oyuncu_can",
+   "yon": 1,
+   "esik": 0.25,
+   "ton_hex": "#D13A3A",
+   "ton_indeks": 0,
+   "ton_toplam": 6,
+   "simge": "■",
+   "simge_indeks": 3
+  },
+  {
+   "id": "yet_04",
+   "anahtar": "infaz",
+   "ad": "İnfaz",
+   "aciklama": "Kafa vuruşu kalan canı yer",
+   "durum": "dayanikli",
+   "durum_ad": "Dayanıklı",
+   "guc": {
+    "oran": 0.22
+   },
+   "senaryo": {
+    "dusman": 1,
+    "mesafe": 320.0,
+    "aralik": 0.0,
+    "can": 900.0,
+    "nisan": "kafa",
+    "ates": true,
+    "kare": 260
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.3,
+   "ton_hex": "#A38C2D",
+   "ton_indeks": 1,
+   "ton_toplam": 6,
+   "simge": "◆",
+   "simge_indeks": 0
+  },
+  {
+   "id": "yet_05",
+   "anahtar": "kanama",
+   "ad": "Kanama",
+   "aciklama": "İsabet süren hasar bırakır",
+   "durum": "dayanikli",
+   "durum_ad": "Dayanıklı",
+   "guc": {
+    "sure": 3.0,
+    "saniyede": 9.0
+   },
+   "senaryo": {
+    "dusman": 1,
+    "mesafe": 320.0,
+    "aralik": 0.0,
+    "can": 900.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 260
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.2,
+   "ton_hex": "#B29A31",
+   "ton_indeks": 1,
+   "ton_toplam": 6,
+   "simge": "▲",
+   "simge_indeks": 1
+  },
+  {
+   "id": "yet_06",
+   "anahtar": "agir_darbe",
+   "ad": "Ağır Darbe",
+   "aciklama": "Vuruş düşmanı geri iter",
+   "durum": "dayanikli",
+   "durum_ad": "Dayanıklı",
+   "guc": {
+    "itki_carpan": 3.2,
+    "geri_px": 15.0
+   },
+   "senaryo": {
+    "dusman": 2,
+    "mesafe": 330.0,
+    "aralik": 60.0,
+    "can": 900.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 260
+   },
+   "olcut": "dusman_ilerleme",
+   "yon": -1,
+   "esik": 0.25,
+   "ton_hex": "#C1A736",
+   "ton_indeks": 1,
+   "ton_toplam": 6,
+   "simge": "●",
+   "simge_indeks": 2
+  },
+  {
+   "id": "yet_07",
+   "anahtar": "son_mermi",
+   "ad": "Son Mermi",
+   "aciklama": "Şarjörün son mermisi üç kat vurur",
+   "durum": "dayanikli",
+   "durum_ad": "Dayanıklı",
+   "guc": {
+    "carpan": 3.0
+   },
+   "senaryo": {
+    "dusman": 2,
+    "mesafe": 320.0,
+    "aralik": 60.0,
+    "can": 900.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 300
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.08,
+   "ton_hex": "#D1B43A",
+   "ton_indeks": 1,
+   "ton_toplam": 6,
+   "simge": "■",
+   "simge_indeks": 3
+  },
+  {
+   "id": "yet_08",
+   "anahtar": "delici_cekirdek",
+   "ad": "Delici Çekirdek",
+   "aciklama": "Mermi iki düşman daha deler",
+   "durum": "mesafe",
+   "durum_ad": "Mesafe",
+   "guc": {
+    "delme": 2
+   },
+   "senaryo": {
+    "dusman": 5,
+    "mesafe": 300.0,
+    "aralik": 34.0,
+    "can": 900.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 240
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.25,
+   "ton_hex": "#37A32D",
+   "ton_indeks": 2,
+   "ton_toplam": 6,
+   "simge": "◆",
+   "simge_indeks": 0
+  },
+  {
+   "id": "yet_09",
+   "anahtar": "patlayici_mermi",
+   "ad": "Patlayıcı Mermi",
+   "aciklama": "İsabet noktası patlar",
+   "durum": "mesafe",
+   "durum_ad": "Mesafe",
+   "guc": {
+    "yaricap": 110.0,
+    "hasar": 20.0
+   },
+   "senaryo": {
+    "dusman": 5,
+    "mesafe": 300.0,
+    "aralik": 34.0,
+    "can": 900.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 240
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.25,
+   "ton_hex": "#3CB231",
+   "ton_indeks": 2,
+   "ton_toplam": 6,
+   "simge": "▲",
+   "simge_indeks": 1
+  },
+  {
+   "id": "yet_10",
+   "anahtar": "uzun_namlu",
+   "ad": "Uzun Namlu",
+   "aciklama": "Menzil uzar, saçılma daralır",
+   "durum": "mesafe",
+   "durum_ad": "Mesafe",
+   "guc": {
+    "menzil_carpan": 1.9,
+    "sacilma_carpan": 0.45
+   },
+   "senaryo": {
+    "dusman": 3,
+    "mesafe": 760.0,
+    "aralik": 40.0,
+    "can": 900.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 240
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.5,
+   "ton_hex": "#41C136",
+   "ton_indeks": 2,
+   "ton_toplam": 6,
+   "simge": "●",
+   "simge_indeks": 2
+  },
+  {
+   "id": "yet_11",
+   "anahtar": "acilis_atesi",
+   "ad": "Açılış Ateşi",
+   "aciklama": "Dalga başında ateş hızlanır",
+   "durum": "mesafe",
+   "durum_ad": "Mesafe",
+   "guc": {
+    "sure": 6.0,
+    "aralik_carpan": 0.5
+   },
+   "senaryo": {
+    "dusman": 3,
+    "mesafe": 340.0,
+    "aralik": 60.0,
+    "can": 900.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 200
+   },
+   "olcut": "atis_sayisi",
+   "yon": 1,
+   "esik": 0.25,
+   "ton_hex": "#46D13A",
+   "ton_indeks": 2,
+   "ton_toplam": 6,
+   "simge": "■",
+   "simge_indeks": 3
+  },
+  {
+   "id": "yet_12",
+   "anahtar": "fener_gucu",
+   "ad": "Güçlü Fener",
+   "aciklama": "Fener çok daha güçlü yanar",
+   "durum": "karanlik",
+   "durum_ad": "Karanlık",
+   "guc": {
+    "enerji_carpan": 2.3,
+    "yaricap_carpan": 1.5
+   },
+   "senaryo": {
+    "dusman": 2,
+    "mesafe": 300.0,
+    "aralik": 60.0,
+    "can": 900.0,
+    "gece": 1.0,
+    "ates": false,
+    "kare": 90
+   },
+   "olcut": "fener_enerji",
+   "yon": 1,
+   "esik": 0.6,
+   "ton_hex": "#2D6AA3",
+   "ton_indeks": 3,
+   "ton_toplam": 6,
+   "simge": "◆",
+   "simge_indeks": 0
+  },
+  {
+   "id": "yet_13",
+   "anahtar": "gece_gorusu",
+   "ad": "Gece Görüşü",
+   "aciklama": "Karanlık daha az bastırır",
+   "durum": "karanlik",
+   "durum_ad": "Karanlık",
+   "guc": {
+    "aydinlik": 0.55
+   },
+   "senaryo": {
+    "dusman": 2,
+    "mesafe": 300.0,
+    "aralik": 60.0,
+    "can": 900.0,
+    "gece": 1.0,
+    "ates": false,
+    "kare": 90
+   },
+   "olcut": "ortam_parlaklik",
+   "yon": 1,
+   "esik": 0.25,
+   "ton_hex": "#3174B2",
+   "ton_indeks": 3,
+   "ton_toplam": 6,
+   "simge": "▲",
+   "simge_indeks": 1
+  },
+  {
+   "id": "yet_14",
+   "anahtar": "goz_izi",
+   "ad": "Göz İzi",
+   "aciklama": "Düşman gözleri ele verir",
+   "durum": "karanlik",
+   "durum_ad": "Karanlık",
+   "guc": {
+    "carpan": 3.2,
+    "taban": 1.1
+   },
+   "senaryo": {
+    "dusman": 2,
+    "mesafe": 300.0,
+    "aralik": 60.0,
+    "can": 900.0,
+    "gece": 1.0,
+    "ates": false,
+    "kare": 90
+   },
+   "olcut": "goz_parlak",
+   "yon": 1,
+   "esik": 0.6,
+   "ton_hex": "#367EC1",
+   "ton_indeks": 3,
+   "ton_toplam": 6,
+   "simge": "●",
+   "simge_indeks": 2
+  },
+  {
+   "id": "yet_15",
+   "anahtar": "ay_bereketi",
+   "ad": "Ay Bereketi",
+   "aciklama": "Gece vuruşun sertleşir",
+   "durum": "karanlik",
+   "durum_ad": "Karanlık",
+   "guc": {
+    "gece_carpan": 0.55
+   },
+   "senaryo": {
+    "dusman": 2,
+    "mesafe": 320.0,
+    "aralik": 60.0,
+    "can": 900.0,
+    "gece": 1.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 240
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.3,
+   "ton_hex": "#3A88D1",
+   "ton_indeks": 3,
+   "ton_toplam": 6,
+   "simge": "■",
+   "simge_indeks": 3
+  },
+  {
+   "id": "yet_16",
+   "anahtar": "hizli_el",
+   "ad": "Hızlı El",
+   "aciklama": "Şarjör çok çabuk değişir",
+   "durum": "muhimmat",
+   "durum_ad": "Mühimmat",
+   "guc": {
+    "carpan": 0.4
+   },
+   "senaryo": {
+    "dusman": 3,
+    "mesafe": 320.0,
+    "aralik": 60.0,
+    "can": 900.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 300
+   },
+   "olcut": "atis_sayisi",
+   "yon": 1,
+   "esik": 0.15,
+   "ton_hex": "#6F2DA3",
+   "ton_indeks": 4,
+   "ton_toplam": 6,
+   "simge": "◆",
+   "simge_indeks": 0
+  },
+  {
+   "id": "yet_17",
+   "anahtar": "genis_sarjor",
+   "ad": "Geniş Şarjör",
+   "aciklama": "Şarjör yarıdan fazla büyür",
+   "durum": "muhimmat",
+   "durum_ad": "Mühimmat",
+   "guc": {
+    "carpan": 1.7
+   },
+   "senaryo": {
+    "dusman": 3,
+    "mesafe": 320.0,
+    "aralik": 60.0,
+    "can": 900.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 300
+   },
+   "olcut": "dolum_sayisi",
+   "yon": -1,
+   "esik": 0.25,
+   "ton_hex": "#7931B2",
+   "ton_indeks": 4,
+   "ton_toplam": 6,
+   "simge": "▲",
+   "simge_indeks": 1
+  },
+  {
+   "id": "yet_18",
+   "anahtar": "geri_kazanim",
+   "ad": "Geri Kazanım",
+   "aciklama": "Öldürmek şarjöre mermi koyar",
+   "durum": "muhimmat",
+   "durum_ad": "Mühimmat",
+   "guc": {
+    "her_kac": 2,
+    "mermi": 3
+   },
+   "senaryo": {
+    "dusman": 9,
+    "mesafe": 300.0,
+    "aralik": 40.0,
+    "can": 42.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 300
+   },
+   "olcut": "atis_sayisi",
+   "yon": 1,
+   "esik": 0.1,
+   "ton_hex": "#8436C1",
+   "ton_indeks": 4,
+   "ton_toplam": 6,
+   "simge": "●",
+   "simge_indeks": 2
+  },
+  {
+   "id": "yet_19",
+   "anahtar": "dolum_siperi",
+   "ad": "Dolum Siperi",
+   "aciklama": "Doldururken darbe az acıtır",
+   "durum": "muhimmat",
+   "durum_ad": "Mühimmat",
+   "guc": {
+    "carpan": 0.25
+   },
+   "senaryo": {
+    "dusman": 3,
+    "mesafe": 26.0,
+    "aralik": 16.0,
+    "can": 900.0,
+    "bos_sarjor": true,
+    "ates": false,
+    "kare": 260
+   },
+   "olcut": "oyuncu_can",
+   "yon": 1,
+   "esik": 0.25,
+   "ton_hex": "#8E3AD1",
+   "ton_indeks": 4,
+   "ton_toplam": 6,
+   "simge": "■",
+   "simge_indeks": 3
+  },
+  {
+   "id": "yet_20",
+   "anahtar": "kan_bedeli",
+   "ad": "Kan Bedeli",
+   "aciklama": "Öldürmek can getirir",
+   "durum": "ayakta",
+   "durum_ad": "Ayakta",
+   "guc": {
+    "her_kac": 3,
+    "can": 11.0
+   },
+   "senaryo": {
+    "dusman": 9,
+    "mesafe": 300.0,
+    "aralik": 40.0,
+    "can": 42.0,
+    "nisan": "govde",
+    "ates": true,
+    "kare": 300,
+    "oyuncu_can": 40.0
+   },
+   "olcut": "oyuncu_can",
+   "yon": 1,
+   "esik": 0.2,
+   "ton_hex": "#A32D70",
+   "ton_indeks": 5,
+   "ton_toplam": 6,
+   "simge": "◆",
+   "simge_indeks": 0
+  },
+  {
+   "id": "yet_21",
+   "anahtar": "ikinci_nefes",
+   "ad": "İkinci Nefes",
+   "aciklama": "Ölümcül darbeden bir kez dönersin",
+   "durum": "ayakta",
+   "durum_ad": "Ayakta",
+   "guc": {
+    "can_orani": 0.35
+   },
+   "senaryo": {
+    "dusman": 1,
+    "mesafe": 600.0,
+    "aralik": 0.0,
+    "can": 900.0,
+    "ates": false,
+    "kare": 60,
+    "olumcul": 260.0
+   },
+   "olcut": "oyuncu_can",
+   "yon": 1,
+   "esik": 0.3,
+   "ton_hex": "#B2317B",
+   "ton_indeks": 5,
+   "ton_toplam": 6,
+   "simge": "▲",
+   "simge_indeks": 1
+  },
+  {
+   "id": "yet_22",
+   "anahtar": "cevik_ayak",
+   "ad": "Çevik Ayak",
+   "aciklama": "Hızlısın, darbeden geç kalkarsın",
+   "durum": "ayakta",
+   "durum_ad": "Ayakta",
+   "guc": {
+    "hiz_carpan": 1.35,
+    "dokunulmazlik": 1.5
+   },
+   "senaryo": {
+    "dusman": 3,
+    "mesafe": 26.0,
+    "aralik": 16.0,
+    "can": 900.0,
+    "ates": false,
+    "kare": 260
+   },
+   "olcut": "oyuncu_can",
+   "yon": 1,
+   "esik": 0.25,
+   "ton_hex": "#C13685",
+   "ton_indeks": 5,
+   "ton_toplam": 6,
+   "simge": "●",
+   "simge_indeks": 2
+  },
+  {
+   "id": "yet_23",
+   "anahtar": "ters_tepki",
+   "ad": "Ters Tepki",
+   "aciklama": "Sana değen bedelini öder",
+   "durum": "ayakta",
+   "durum_ad": "Ayakta",
+   "guc": {
+    "yaricap": 170.0,
+    "hasar": 34.0,
+    "itki": 420.0
+   },
+   "senaryo": {
+    "dusman": 3,
+    "mesafe": 26.0,
+    "aralik": 16.0,
+    "can": 900.0,
+    "ates": false,
+    "kare": 260
+   },
+   "olcut": "dusman_hasar",
+   "yon": 1,
+   "esik": 0.6,
+   "ton_hex": "#D13A90",
+   "ton_indeks": 5,
+   "ton_toplam": 6,
+   "simge": "■",
+   "simge_indeks": 3
+  }
+ ]
+}

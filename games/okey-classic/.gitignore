@@ -1,0 +1,5 @@
+
+# Godot Android derleme şablonu (200 MB) — depoya girmez, gerekince
+# 'godot --path . --install-android-build-template' ile yeniden kurulur.
+android/build/
+build/

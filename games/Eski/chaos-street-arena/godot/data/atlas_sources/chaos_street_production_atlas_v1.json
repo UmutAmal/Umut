@@ -1,0 +1,1523 @@
+{
+  "schema_version": 1,
+  "atlas_id": "chaos_street_production_atlas_v1",
+  "generator": "scripts/generate_production_atlases.py",
+  "license_status": "internal_original",
+  "cell_size": 72,
+  "columns": 18,
+  "rows": 12,
+  "cells": [
+    {
+      "id": "prp_001",
+      "label": "PRP",
+      "index": 1,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_002",
+      "label": "PRP",
+      "index": 2,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_003",
+      "label": "PRP",
+      "index": 3,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_004",
+      "label": "PRP",
+      "index": 4,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_005",
+      "label": "PRP",
+      "index": 5,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_006",
+      "label": "PRP",
+      "index": 6,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_007",
+      "label": "PRP",
+      "index": 7,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_008",
+      "label": "PRP",
+      "index": 8,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_009",
+      "label": "PRP",
+      "index": 9,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_010",
+      "label": "PRP",
+      "index": 10,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_011",
+      "label": "PRP",
+      "index": 11,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_012",
+      "label": "PRP",
+      "index": 12,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_013",
+      "label": "PRP",
+      "index": 13,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_014",
+      "label": "PRP",
+      "index": 14,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_015",
+      "label": "PRP",
+      "index": 15,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_016",
+      "label": "PRP",
+      "index": 16,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_017",
+      "label": "PRP",
+      "index": 17,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_018",
+      "label": "PRP",
+      "index": 18,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_019",
+      "label": "PRP",
+      "index": 19,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_020",
+      "label": "PRP",
+      "index": 20,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_021",
+      "label": "PRP",
+      "index": 21,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_022",
+      "label": "PRP",
+      "index": 22,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_023",
+      "label": "PRP",
+      "index": 23,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_024",
+      "label": "PRP",
+      "index": 24,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_025",
+      "label": "PRP",
+      "index": 25,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_026",
+      "label": "PRP",
+      "index": 26,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_027",
+      "label": "PRP",
+      "index": 27,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_028",
+      "label": "PRP",
+      "index": 28,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_029",
+      "label": "PRP",
+      "index": 29,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_030",
+      "label": "PRP",
+      "index": 30,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_031",
+      "label": "PRP",
+      "index": 31,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_032",
+      "label": "PRP",
+      "index": 32,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_033",
+      "label": "PRP",
+      "index": 33,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_034",
+      "label": "PRP",
+      "index": 34,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_035",
+      "label": "PRP",
+      "index": 35,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_036",
+      "label": "PRP",
+      "index": 36,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_037",
+      "label": "PRP",
+      "index": 37,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_038",
+      "label": "PRP",
+      "index": 38,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_039",
+      "label": "PRP",
+      "index": 39,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_040",
+      "label": "PRP",
+      "index": 40,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_041",
+      "label": "PRP",
+      "index": 41,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_042",
+      "label": "PRP",
+      "index": 42,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_043",
+      "label": "PRP",
+      "index": 43,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_044",
+      "label": "PRP",
+      "index": 44,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_045",
+      "label": "PRP",
+      "index": 45,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_046",
+      "label": "PRP",
+      "index": 46,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_047",
+      "label": "PRP",
+      "index": 47,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_048",
+      "label": "PRP",
+      "index": 48,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_049",
+      "label": "PRP",
+      "index": 49,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_050",
+      "label": "PRP",
+      "index": 50,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_051",
+      "label": "PRP",
+      "index": 51,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_052",
+      "label": "PRP",
+      "index": 52,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_053",
+      "label": "PRP",
+      "index": 53,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_054",
+      "label": "PRP",
+      "index": 54,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_055",
+      "label": "PRP",
+      "index": 55,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_056",
+      "label": "PRP",
+      "index": 56,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_057",
+      "label": "PRP",
+      "index": 57,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_058",
+      "label": "PRP",
+      "index": 58,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_059",
+      "label": "PRP",
+      "index": 59,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_060",
+      "label": "PRP",
+      "index": 60,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_061",
+      "label": "PRP",
+      "index": 61,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_062",
+      "label": "PRP",
+      "index": 62,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_063",
+      "label": "PRP",
+      "index": 63,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_064",
+      "label": "PRP",
+      "index": 64,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_065",
+      "label": "PRP",
+      "index": 65,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_066",
+      "label": "PRP",
+      "index": 66,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_067",
+      "label": "PRP",
+      "index": 67,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_068",
+      "label": "PRP",
+      "index": 68,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_069",
+      "label": "PRP",
+      "index": 69,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_070",
+      "label": "PRP",
+      "index": 70,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_071",
+      "label": "PRP",
+      "index": 71,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_072",
+      "label": "PRP",
+      "index": 72,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_073",
+      "label": "PRP",
+      "index": 73,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_074",
+      "label": "PRP",
+      "index": 74,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_075",
+      "label": "PRP",
+      "index": 75,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_076",
+      "label": "PRP",
+      "index": 76,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_077",
+      "label": "PRP",
+      "index": 77,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_078",
+      "label": "PRP",
+      "index": 78,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_079",
+      "label": "PRP",
+      "index": 79,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_080",
+      "label": "PRP",
+      "index": 80,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_081",
+      "label": "PRP",
+      "index": 81,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_082",
+      "label": "PRP",
+      "index": 82,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_083",
+      "label": "PRP",
+      "index": 83,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_084",
+      "label": "PRP",
+      "index": 84,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_085",
+      "label": "PRP",
+      "index": 85,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_086",
+      "label": "PRP",
+      "index": 86,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_087",
+      "label": "PRP",
+      "index": 87,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_088",
+      "label": "PRP",
+      "index": 88,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_089",
+      "label": "PRP",
+      "index": 89,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_090",
+      "label": "PRP",
+      "index": 90,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_091",
+      "label": "PRP",
+      "index": 91,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_092",
+      "label": "PRP",
+      "index": 92,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_093",
+      "label": "PRP",
+      "index": 93,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_094",
+      "label": "PRP",
+      "index": 94,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_095",
+      "label": "PRP",
+      "index": 95,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_096",
+      "label": "PRP",
+      "index": 96,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_097",
+      "label": "PRP",
+      "index": 97,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_098",
+      "label": "PRP",
+      "index": 98,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_099",
+      "label": "PRP",
+      "index": 99,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_100",
+      "label": "PRP",
+      "index": 100,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_101",
+      "label": "PRP",
+      "index": 101,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_102",
+      "label": "PRP",
+      "index": 102,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_103",
+      "label": "PRP",
+      "index": 103,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_104",
+      "label": "PRP",
+      "index": 104,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_105",
+      "label": "PRP",
+      "index": 105,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_106",
+      "label": "PRP",
+      "index": 106,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_107",
+      "label": "PRP",
+      "index": 107,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_108",
+      "label": "PRP",
+      "index": 108,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_109",
+      "label": "PRP",
+      "index": 109,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_110",
+      "label": "PRP",
+      "index": 110,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_111",
+      "label": "PRP",
+      "index": 111,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_112",
+      "label": "PRP",
+      "index": 112,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_113",
+      "label": "PRP",
+      "index": 113,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_114",
+      "label": "PRP",
+      "index": 114,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_115",
+      "label": "PRP",
+      "index": 115,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_116",
+      "label": "PRP",
+      "index": 116,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_117",
+      "label": "PRP",
+      "index": 117,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_118",
+      "label": "PRP",
+      "index": 118,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_119",
+      "label": "PRP",
+      "index": 119,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "prp_120",
+      "label": "PRP",
+      "index": 120,
+      "fill": "#FFC857",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_001",
+      "label": "NPC",
+      "index": 1,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_002",
+      "label": "NPC",
+      "index": 2,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_003",
+      "label": "NPC",
+      "index": 3,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_004",
+      "label": "NPC",
+      "index": 4,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_005",
+      "label": "NPC",
+      "index": 5,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_006",
+      "label": "NPC",
+      "index": 6,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_007",
+      "label": "NPC",
+      "index": 7,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_008",
+      "label": "NPC",
+      "index": 8,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_009",
+      "label": "NPC",
+      "index": 9,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_010",
+      "label": "NPC",
+      "index": 10,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_011",
+      "label": "NPC",
+      "index": 11,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_012",
+      "label": "NPC",
+      "index": 12,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_013",
+      "label": "NPC",
+      "index": 13,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_014",
+      "label": "NPC",
+      "index": 14,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_015",
+      "label": "NPC",
+      "index": 15,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_016",
+      "label": "NPC",
+      "index": 16,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_017",
+      "label": "NPC",
+      "index": 17,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_018",
+      "label": "NPC",
+      "index": 18,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_019",
+      "label": "NPC",
+      "index": 19,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_020",
+      "label": "NPC",
+      "index": 20,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_021",
+      "label": "NPC",
+      "index": 21,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_022",
+      "label": "NPC",
+      "index": 22,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_023",
+      "label": "NPC",
+      "index": 23,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "npc_024",
+      "label": "NPC",
+      "index": 24,
+      "fill": "#57E3FF",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_001",
+      "label": "BOS",
+      "index": 1,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_002",
+      "label": "BOS",
+      "index": 2,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_003",
+      "label": "BOS",
+      "index": 3,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_004",
+      "label": "BOS",
+      "index": 4,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_005",
+      "label": "BOS",
+      "index": 5,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_006",
+      "label": "BOS",
+      "index": 6,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_007",
+      "label": "BOS",
+      "index": 7,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_008",
+      "label": "BOS",
+      "index": 8,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_009",
+      "label": "BOS",
+      "index": 9,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_010",
+      "label": "BOS",
+      "index": 10,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_011",
+      "label": "BOS",
+      "index": 11,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_012",
+      "label": "BOS",
+      "index": 12,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_013",
+      "label": "BOS",
+      "index": 13,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_014",
+      "label": "BOS",
+      "index": 14,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_015",
+      "label": "BOS",
+      "index": 15,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_016",
+      "label": "BOS",
+      "index": 16,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_017",
+      "label": "BOS",
+      "index": 17,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_018",
+      "label": "BOS",
+      "index": 18,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_019",
+      "label": "BOS",
+      "index": 19,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_020",
+      "label": "BOS",
+      "index": 20,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_021",
+      "label": "BOS",
+      "index": 21,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_022",
+      "label": "BOS",
+      "index": 22,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_023",
+      "label": "BOS",
+      "index": 23,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_024",
+      "label": "BOS",
+      "index": 24,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_025",
+      "label": "BOS",
+      "index": 25,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_026",
+      "label": "BOS",
+      "index": 26,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_027",
+      "label": "BOS",
+      "index": 27,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_028",
+      "label": "BOS",
+      "index": 28,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_029",
+      "label": "BOS",
+      "index": 29,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_030",
+      "label": "BOS",
+      "index": 30,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_031",
+      "label": "BOS",
+      "index": 31,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_032",
+      "label": "BOS",
+      "index": 32,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_033",
+      "label": "BOS",
+      "index": 33,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_034",
+      "label": "BOS",
+      "index": 34,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_035",
+      "label": "BOS",
+      "index": 35,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "bos_036",
+      "label": "BOS",
+      "index": 36,
+      "fill": "#FF5FD2",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_001",
+      "label": "FX",
+      "index": 1,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_002",
+      "label": "FX",
+      "index": 2,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_003",
+      "label": "FX",
+      "index": 3,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_004",
+      "label": "FX",
+      "index": 4,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_005",
+      "label": "FX",
+      "index": 5,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_006",
+      "label": "FX",
+      "index": 6,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_007",
+      "label": "FX",
+      "index": 7,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_008",
+      "label": "FX",
+      "index": 8,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_009",
+      "label": "FX",
+      "index": 9,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_010",
+      "label": "FX",
+      "index": 10,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_011",
+      "label": "FX",
+      "index": 11,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_012",
+      "label": "FX",
+      "index": 12,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_013",
+      "label": "FX",
+      "index": 13,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_014",
+      "label": "FX",
+      "index": 14,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_015",
+      "label": "FX",
+      "index": 15,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_016",
+      "label": "FX",
+      "index": 16,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_017",
+      "label": "FX",
+      "index": 17,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_018",
+      "label": "FX",
+      "index": 18,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_019",
+      "label": "FX",
+      "index": 19,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_020",
+      "label": "FX",
+      "index": 20,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_021",
+      "label": "FX",
+      "index": 21,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_022",
+      "label": "FX",
+      "index": 22,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_023",
+      "label": "FX",
+      "index": 23,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_024",
+      "label": "FX",
+      "index": 24,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_025",
+      "label": "FX",
+      "index": 25,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_026",
+      "label": "FX",
+      "index": 26,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_027",
+      "label": "FX",
+      "index": 27,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_028",
+      "label": "FX",
+      "index": 28,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_029",
+      "label": "FX",
+      "index": 29,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_030",
+      "label": "FX",
+      "index": 30,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_031",
+      "label": "FX",
+      "index": 31,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_032",
+      "label": "FX",
+      "index": 32,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_033",
+      "label": "FX",
+      "index": 33,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_034",
+      "label": "FX",
+      "index": 34,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_035",
+      "label": "FX",
+      "index": 35,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    },
+    {
+      "id": "fx_036",
+      "label": "FX",
+      "index": 36,
+      "fill": "#B8FF65",
+      "ink": "#10141F"
+    }
+  ]
+}

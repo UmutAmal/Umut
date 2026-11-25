@@ -1,0 +1,224 @@
+{
+  "arena1_missions": [
+    {
+      "index": 1,
+      "mission_type": "destruction",
+      "target": 8,
+      "time_limit_sec": 120,
+      "npc_density": 3,
+      "hazard_on": false,
+      "medal_bronze": 8,
+      "medal_silver": 12,
+      "medal_gold": 18
+    },
+    {
+      "index": 2,
+      "mission_type": "combo",
+      "target": 6,
+      "time_limit_sec": 90,
+      "npc_density": 4,
+      "hazard_on": false,
+      "medal_bronze": 6,
+      "medal_silver": 10,
+      "medal_gold": 15
+    },
+    {
+      "index": 3,
+      "mission_type": "survive",
+      "target": 3,
+      "time_limit_sec": 150,
+      "npc_density": 3,
+      "hazard_on": false,
+      "medal_bronze": 3,
+      "medal_silver": 4,
+      "medal_gold": 6
+    },
+    {
+      "index": 4,
+      "mission_type": "escape",
+      "target": 10,
+      "time_limit_sec": 100,
+      "npc_density": 4,
+      "hazard_on": false,
+      "medal_bronze": 10,
+      "medal_silver": 15,
+      "medal_gold": 23
+    },
+    {
+      "index": 5,
+      "mission_type": "boss",
+      "target": 8,
+      "time_limit_sec": 140,
+      "npc_density": 2,
+      "hazard_on": false,
+      "medal_bronze": 0,
+      "medal_silver": 47,
+      "medal_gold": 81
+    },
+    {
+      "index": 6,
+      "mission_type": "brawl",
+      "target": 6,
+      "time_limit_sec": 120,
+      "npc_density": 3,
+      "hazard_on": false,
+      "medal_bronze": 6,
+      "medal_silver": 9,
+      "medal_gold": 13
+    },
+    {
+      "index": 7,
+      "mission_type": "destruction",
+      "target": 14,
+      "time_limit_sec": 110,
+      "npc_density": 4,
+      "hazard_on": false,
+      "medal_bronze": 14,
+      "medal_silver": 21,
+      "medal_gold": 31
+    },
+    {
+      "index": 8,
+      "mission_type": "combo",
+      "target": 13,
+      "time_limit_sec": 83,
+      "npc_density": 6,
+      "hazard_on": true,
+      "medal_bronze": 13,
+      "medal_silver": 21,
+      "medal_gold": 32
+    },
+    {
+      "index": 9,
+      "mission_type": "survive",
+      "target": 6,
+      "time_limit_sec": 138,
+      "npc_density": 5,
+      "hazard_on": true,
+      "medal_bronze": 6,
+      "medal_silver": 8,
+      "medal_gold": 12
+    },
+    {
+      "index": 10,
+      "mission_type": "boss",
+      "target": 14,
+      "time_limit_sec": 129,
+      "npc_density": 4,
+      "hazard_on": true,
+      "medal_bronze": 0,
+      "medal_silver": 43,
+      "medal_gold": 76
+    },
+    {
+      "index": 11,
+      "mission_type": "escape",
+      "target": 19,
+      "time_limit_sec": 92,
+      "npc_density": 6,
+      "hazard_on": true,
+      "medal_bronze": 19,
+      "medal_silver": 28,
+      "medal_gold": 44
+    },
+    {
+      "index": 12,
+      "mission_type": "brawl",
+      "target": 13,
+      "time_limit_sec": 110,
+      "npc_density": 5,
+      "hazard_on": true,
+      "medal_bronze": 13,
+      "medal_silver": 20,
+      "medal_gold": 29
+    },
+    {
+      "index": 13,
+      "mission_type": "destruction",
+      "target": 23,
+      "time_limit_sec": 102,
+      "npc_density": 5,
+      "hazard_on": true,
+      "medal_bronze": 23,
+      "medal_silver": 34,
+      "medal_gold": 51
+    },
+    {
+      "index": 14,
+      "mission_type": "combo",
+      "target": 30,
+      "time_limit_sec": 76,
+      "npc_density": 8,
+      "hazard_on": true,
+      "medal_bronze": 30,
+      "medal_silver": 48,
+      "medal_gold": 75
+    },
+    {
+      "index": 15,
+      "mission_type": "boss",
+      "target": 19,
+      "time_limit_sec": 118,
+      "npc_density": 6,
+      "hazard_on": true,
+      "medal_bronze": 0,
+      "medal_silver": 38,
+      "medal_gold": 69
+    },
+    {
+      "index": 16,
+      "mission_type": "survive",
+      "target": 12,
+      "time_limit_sec": 127,
+      "npc_density": 7,
+      "hazard_on": true,
+      "medal_bronze": 12,
+      "medal_silver": 17,
+      "medal_gold": 24
+    },
+    {
+      "index": 17,
+      "mission_type": "escape",
+      "target": 35,
+      "time_limit_sec": 85,
+      "npc_density": 8,
+      "hazard_on": true,
+      "medal_bronze": 35,
+      "medal_silver": 52,
+      "medal_gold": 80
+    },
+    {
+      "index": 18,
+      "mission_type": "brawl",
+      "target": 28,
+      "time_limit_sec": 102,
+      "npc_density": 7,
+      "hazard_on": true,
+      "medal_bronze": 28,
+      "medal_silver": 42,
+      "medal_gold": 62
+    },
+    {
+      "index": 19,
+      "mission_type": "destruction",
+      "target": 40,
+      "time_limit_sec": 93,
+      "npc_density": 6,
+      "hazard_on": true,
+      "medal_bronze": 40,
+      "medal_silver": 60,
+      "medal_gold": 88
+    },
+    {
+      "index": 20,
+      "mission_type": "boss",
+      "target": 24,
+      "time_limit_sec": 109,
+      "npc_density": 8,
+      "hazard_on": true,
+      "medal_bronze": 0,
+      "medal_silver": 36,
+      "medal_gold": 64
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="Hareket" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/umuty_engine/scripts/hareket.gd" id="1"]
+
+; PAYANDA HAREKETİ
+; ================
+; Depo süreleri korunuyor. İki sapma var ve ikisi de oyunun ÇEKİRDEĞİNDEN
+; türüyor; "daha iyi hissettirdi" diye değiştirilmedi.
+;
+; 1) `sarsinti_adim` 0,04 → 0,05
+;    Sarsıntı bu oyunda KAT OTURDU bildirimidir ve EKRANIN TAMAMINA
+;    uygulanır (kule + kamera birlikte titrer), tek bir küçük nesneye
+;    değil. Diğer oyunlarda küçük nesne sallanıyor; aynı genlik büyük
+;    alanda daha ZAYIF okunur. Mozaik Sudoku bunun TERSİNİ yaptı ve
+;    sebebini yazdı (88 px'lik karo için 0,04 → 0,03): aynı akıl yürütme,
+;    ters yön.
+;
+;    ⚠ Sarsıntının şiddeti ayrıca HİZALAMAYLA ölçekleniyor
+;    (`main.gd::_temas`): tam oturan kat 0,05, kayan kat 0,30, devrilme
+;    0,35. Yani sarsıntı da bir BİLGİ kanalı, süs değil.
+;
+; 2) `haptik_orta` 20 → 24
+;    Bu oyunda üç haptik kademesi üç ayrı ANLAM taşıyor: hafif = bıraktın,
+;    orta = kaydı, ağır = devrildi. Üçü birbirinden AYIRT EDİLEBİLİR
+;    olmalı; 10/20/45 dizisinde orta ile hafif arası parmakta yeterince
+;    ayrışmıyordu. 10/24/45 dizisi üç kademeyi de ayırıyor.
+;
+; ⚠ `haptik_*` DEĞERLERİ `haptic_on` AYARINA BAĞLIDIR. Motor
+; (`Hareket.dokun`) ayarı okuyor; ayar ekranı aynı anahtarı HARFİ HARFİNE
+; yazıyor (`main.gd::_ayarlar_ac`). Bir harf farkı ayarı sessizce ölü
+; bırakır — depo bunu sudoku'da bir kez ödedi (`umuty-olu-anahtar`).
+
+[resource]
+script = ExtResource("1")
+anlik = 0.08
+kisa = 0.14
+orta = 0.24
+uzun = 0.4
+cok_uzun = 0.7
+devasa = 1.2
+sarsinti_adim = 0.05
+nefes = 1.6
+okuma_taban = 1.4
+okuma_karakter = 0.032
+haptik_hafif = 10
+haptik_orta = 24
+haptik_sert = 35
+haptik_agir = 45

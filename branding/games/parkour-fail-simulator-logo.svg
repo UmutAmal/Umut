@@ -1,0 +1,8 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parkour Fail Simulator logo">
+  <rect width="1200" height="320" fill="#10141F"/>
+  <rect x="48" y="48" width="224" height="224" rx="52" fill="#FF5FD2"/>
+  <path d="M126 198 L126 108 L154 108 L154 143 L193 143 L193 108 L221 108 L221 198 L193 198 L193 167 L154 167 L154 198 Z" fill="#10141F"/>
+  <circle cx="210" cy="92" r="14" fill="#10141F"/>
+  <text x="320" y="138" fill="#F5F7FC" font-family="Helvetica, Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="2">PARKOUR FAIL</text>
+  <text x="322" y="216" fill="#FF5FD2" font-family="Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="6">SIMULATOR</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Umuty app icon base">
+  <defs>
+    <linearGradient id="appGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B57"/>
+      <stop offset="100%" stop-color="#57E3FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="240" fill="#10141F"/>
+  <rect x="124" y="124" width="776" height="776" rx="188" fill="url(#appGrad)"/>
+  <path d="M295 310 L295 649 Q295 785 435 785 Q575 785 575 649 L575 310 L479 310 L479 643 Q479 694 435 694 Q391 694 391 643 L391 310 Z" fill="#10141F"/>
+  <path d="M650 310 L650 785 L746 785 L746 310 Z" fill="#10141F"/>
+  <circle cx="699" cy="239" r="44" fill="#10141F"/>
+</svg>

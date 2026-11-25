@@ -1,0 +1,7 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Meme Dash Arena logo">
+  <rect width="1200" height="320" fill="#10141F"/>
+  <rect x="48" y="48" width="224" height="224" rx="52" fill="#B8FF65"/>
+  <path d="M104 198 L104 122 L137 122 L160 164 L183 122 L216 122 L216 198 L184 198 L184 157 L165 191 L155 191 L136 157 L136 198 Z" fill="#10141F"/>
+  <text x="320" y="138" fill="#F5F7FC" font-family="Helvetica, Arial, sans-serif" font-size="74" font-weight="900" letter-spacing="2">MEME DASH</text>
+  <text x="322" y="216" fill="#B8FF65" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="6">ARENA</text>
+</svg>

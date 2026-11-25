@@ -1,0 +1,10 @@
+{
+  "asset_id": "chaos_fail",
+  "game": "chaos-street-arena",
+  "generator": "scripts/generate_audio_placeholders.py",
+  "sample_rate": 22050,
+  "base_frequency": 170.0,
+  "duration_seconds": 0.28,
+  "bend": -110.0,
+  "license_status": "internal_original"
+}

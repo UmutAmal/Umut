@@ -1,0 +1,268 @@
+{
+ "turler": [
+  {
+   "id": "carpma",
+   "ad": "TMB_DUS_CARPMA",
+   "oncelik": 90,
+   "kosul": {
+    "sersem": true
+   },
+   "sure_ms": 750,
+   "zaman_olcegi": 0.35,
+   "klip": "hit",
+   "klip_hizi": 0.9,
+   "kamera": {
+    "kip": "sarsinti",
+    "sarsinti": 0.22,
+    "egim": 0.0,
+    "z": 8.0
+   },
+   "ses": [
+    {
+     "yuva": 1,
+     "perde": 1.3
+    },
+    {
+     "yuva": 6,
+     "perde": 0.85,
+     "gecikme_ms": 90
+    }
+   ],
+   "vox": "hit",
+   "haptik_ms": 34,
+   "isik": "#FF5C6B",
+   "replik_tonu": "magdur"
+  },
+  {
+   "id": "takla",
+   "ad": "TMB_DUS_TAKLA",
+   "oncelik": 85,
+   "kosul": {
+    "takla": true
+   },
+   "sure_ms": 700,
+   "zaman_olcegi": 0.35,
+   "klip": "idle",
+   "klip_hizi": 1.0,
+   "kamera": {
+    "kip": "donme",
+    "sarsinti": 0.0,
+    "egim": 0.15,
+    "z": 8.0
+   },
+   "ses": [
+    {
+     "yuva": 3,
+     "perde": 1.25
+    },
+    {
+     "yuva": 1,
+     "perde": 1.0,
+     "gecikme_ms": 150
+    }
+   ],
+   "vox": "cheer",
+   "haptik_ms": 22,
+   "isik": "#FFD166",
+   "replik_tonu": "stil_puani"
+  },
+  {
+   "id": "ucma",
+   "ad": "TMB_DUS_UCMA",
+   "oncelik": 80,
+   "kosul": {
+    "zemin": [
+     "bounce"
+    ]
+   },
+   "sure_ms": 800,
+   "zaman_olcegi": 0.3,
+   "klip": "idle",
+   "klip_hizi": 2.6,
+   "kamera": {
+    "kip": "uzaklas",
+    "sarsinti": 0.0,
+    "egim": 0.0,
+    "z": 11.0
+   },
+   "ses": [
+    {
+     "yuva": 1,
+     "perde": 1.55
+    },
+    {
+     "yuva": 4,
+     "perde": 1.2,
+     "gecikme_ms": 300
+    }
+   ],
+   "vox": "cheer",
+   "haptik_ms": 18,
+   "isik": "#57E3FF",
+   "replik_tonu": "abartili_ovgu"
+  },
+  {
+   "id": "yuvarlanma",
+   "ad": "TMB_DUS_YUVARLANMA",
+   "oncelik": 75,
+   "kosul": {
+    "zemin": [
+     "crumble"
+    ]
+   },
+   "sure_ms": 650,
+   "zaman_olcegi": 0.35,
+   "klip": "slide",
+   "klip_hizi": 2.1,
+   "kamera": {
+    "kip": "egim",
+    "sarsinti": 0.06,
+    "egim": 0.06,
+    "z": 8.0
+   },
+   "ses": [
+    {
+     "yuva": 4,
+     "perde": 0.8
+    },
+    {
+     "yuva": 6,
+     "perde": 0.7,
+     "gecikme_ms": 180
+    }
+   ],
+   "vox": "sad",
+   "haptik_ms": 26,
+   "isik": "#C89B57",
+   "replik_tonu": "suclama_nesneye"
+  },
+  {
+   "id": "kayma",
+   "ad": "TMB_DUS_KAYMA",
+   "oncelik": 70,
+   "kosul": {
+    "zemin": [
+     "ice"
+    ]
+   },
+   "sure_ms": 700,
+   "zaman_olcegi": 0.35,
+   "klip": "slide",
+   "klip_hizi": 2.0,
+   "kamera": {
+    "kip": "yanal",
+    "sarsinti": 0.0,
+    "egim": 0.0,
+    "z": 8.0
+   },
+   "ses": [
+    {
+     "yuva": 2,
+     "perde": 0.72
+    }
+   ],
+   "vox": "curious",
+   "haptik_ms": 20,
+   "isik": "#8FD8FF",
+   "replik_tonu": "suclama_nesneye"
+  },
+  {
+   "id": "savrulma",
+   "ad": "TMB_DUS_SAVRULMA",
+   "oncelik": 65,
+   "kosul": {
+    "zemin": [
+     "conv"
+    ]
+   },
+   "sure_ms": 650,
+   "zaman_olcegi": 0.35,
+   "klip": "slide",
+   "klip_hizi": 2.1,
+   "kamera": {
+    "kip": "kirbac",
+    "sarsinti": 0.0,
+    "egim": 0.0,
+    "z": 8.0
+   },
+   "ses": [
+    {
+     "yuva": 2,
+     "perde": 1.05
+    },
+    {
+     "yuva": 3,
+     "perde": 0.95,
+     "gecikme_ms": 120
+    }
+   ],
+   "vox": "hit",
+   "haptik_ms": 24,
+   "isik": "#FFC857",
+   "replik_tonu": "sistem_suclama"
+  },
+  {
+   "id": "takilma",
+   "ad": "TMB_DUS_TAKILMA",
+   "oncelik": 40,
+   "kosul": {
+    "zemin": [
+     "duz",
+     "mover"
+    ],
+    "zipladi": false
+   },
+   "sure_ms": 650,
+   "zaman_olcegi": 0.4,
+   "klip": "bonk",
+   "klip_hizi": 1.0,
+   "kamera": {
+    "kip": "kalakal",
+    "sarsinti": 0.0,
+    "egim": 0.0,
+    "z": 8.0
+   },
+   "ses": [
+    {
+     "yuva": 4,
+     "perde": 0.95
+    },
+    {
+     "yuva": 5,
+     "perde": 1.0,
+     "gecikme_ms": 220
+    }
+   ],
+   "vox": "curious",
+   "haptik_ms": 18,
+   "isik": "#E8D8B8",
+   "replik_tonu": "sasirmis"
+  },
+  {
+   "id": "kafa_ustu",
+   "ad": "TMB_DUS_KAFA_USTU",
+   "oncelik": 0,
+   "kosul": {},
+   "sure_ms": 650,
+   "zaman_olcegi": 0.35,
+   "klip": "down",
+   "klip_hizi": 1.7,
+   "kamera": {
+    "kip": "duz",
+    "sarsinti": 0.0,
+    "egim": 0.1,
+    "z": 8.0
+   },
+   "ses": [
+    {
+     "yuva": 1,
+     "perde": 0.7
+    }
+   ],
+   "vox": "sad",
+   "haptik_ms": 28,
+   "isik": "#FF6B57",
+   "replik_tonu": "seyirci_ayakta"
+  }
+ ]
+}

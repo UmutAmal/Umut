@@ -1,0 +1,6 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parkour Fail Simulator icon">
+  <rect width="512" height="512" rx="108" fill="#10141F"/>
+  <rect x="72" y="72" width="368" height="368" rx="92" fill="#FF5FD2"/>
+  <circle cx="280" cy="148" r="44" fill="#10141F"/>
+  <path d="M164 340 L228 214 L276 214 L330 340 L282 340 L252 276 L214 340 Z" fill="#10141F"/>
+</svg>

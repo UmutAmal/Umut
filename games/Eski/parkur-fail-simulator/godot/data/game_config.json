@@ -1,0 +1,20 @@
+{
+  "game_id": "parkour_fail_simulator",
+  "public_name": "Parkour Fail Simulator",
+  "zone_count": 18,
+  "stages_per_zone": 20,
+  "primary_stage_count": 360,
+  "target_orientation": "landscape",
+  "progression": {
+    "medals": [
+      "bronze",
+      "silver",
+      "gold"
+    ],
+    "unlock_tracks": [
+      "costumes",
+      "fail_poses",
+      "ghost_cards"
+    ]
+  }
+}

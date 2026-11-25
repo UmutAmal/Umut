@@ -1,0 +1,69 @@
+; Bibo Tumble — landscape fail-parkour (Umuty). Auto-run + one-thumb jump timing;
+; falling is funny, retry is instant.
+config_version=5
+
+[application]
+
+config/version="1.0.0"
+config/name="Bibo Tumble"
+config/description="Slapstick parkour dashes across Blip City rooftops. Original IP."
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.6")
+config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0.227451, 0.227451, 0.309804, 1)
+boot_splash/image="res://assets/branding/acilis.png"
+boot_splash/fullsize=false
+boot_splash/use_filter=true
+
+[autoload]
+
+SaveBus="*res://addons/umuty_engine/autoload/save_bus.gd"
+LocaleBus="*res://addons/umuty_engine/autoload/locale_bus.gd"
+
+[audio]
+
+; KARMA HİYERARŞİSİ (2026-10-22). Öncesinde hiçbir oyunda
+; default_bus_layout.tres YOKTU; her oyun çalışma anında yalnız iki bus
+; kuruyordu (Master, SFX/Music) — ducking yok, limiter yok.
+; Ölçüldü: card-royale casino sesleri hedefin 8 LU altında ama 25 dosyanın
+; 24'ü −1 dBTP tavanına 0,3 dB'den yakın; transient ağırlıklı oldukları için
+; DOSYA düzeyinde yükseltilemezler (limitleme tıkı ezer). Bus kazancı
+; transienti ezmeden kategoriyi yükseltir; tavanı Master limiter korur.
+; Düzen tools/qa/bus.py ile ÖLÇÜMDEN üretilir — elle düzenlenmez.
+buses/default_bus_layout="res://default_bus_layout.tres"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/handheld/orientation=4
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+3d/default_gravity=24.0
+
+[gui]
+
+; TEK UI STİL KAYNAĞI (2026-10-22). Öncesinde 0 Theme kaynağı ve
+; 737 add_theme_*_override vardı; her düğme kendi stilini yeniden
+; icat ediyordu. tema.tres palet.tres + tipografi.tres'ten ÜRETİLİR
+; (tools/qa/tema.py) — elle düzenlenmez, yeniden üretilir.
+; Proje ayarı seçildi çünkü her Control'e kod değişikliği olmadan
+; uygulanır; mevcut override'lar Theme'i ezdiği için hiçbir ekran
+; bu adımda değişmez — yalnız bugüne dek Godot varsayılanını
+; kullanan kontroller temaya girer.
+theme/custom="res://assets/tema.tres"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+gl_compatibility/driver.android="opengl3"
+textures/vram_compression/import_etc2_astc=true
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://locale/ui.tr.translation", "res://locale/ui.en.translation", "res://locale/ui.de.translation", "res://locale/ui.es.translation", "res://locale/ui.fr.translation")
+locale/fallback="tr"

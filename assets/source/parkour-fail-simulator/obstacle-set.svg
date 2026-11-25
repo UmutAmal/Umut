@@ -1,0 +1,8 @@
+<svg width="1024" height="512" viewBox="0 0 1024 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parkour obstacle source set">
+  <rect width="1024" height="512" fill="#10141F"/>
+  <rect x="72" y="302" width="220" height="72" rx="24" fill="#F5F7FC"/>
+  <path d="M384 372 L454 182 L524 372 Z" fill="#FF5FD2"/>
+  <path d="M540 372 L610 182 L680 372 Z" fill="#FF5FD2"/>
+  <rect x="760" y="138" width="52" height="236" rx="18" fill="#57E3FF"/>
+  <rect x="844" y="194" width="52" height="180" rx="18" fill="#57E3FF"/>
+</svg>

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Tipografi" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/umuty_engine/scripts/tipografi.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+micro = 18
+caption = 22
+muted = 22
+label = 26
+body = 30
+value = 42
+panel_title = 46
+title = 72
+dokunma_asgari = 88.0
+izgara = 8.0
+satir_sik = 1.15
+satir_genis = 1.4

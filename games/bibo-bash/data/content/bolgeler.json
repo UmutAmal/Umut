@@ -1,0 +1,154 @@
+[
+ {
+  "id": "blip_block",
+  "ad": "Blip Block",
+  "sira": 0,
+  "renk": "#FF6B57",
+  "ton": "bouncy",
+  "arenalar": [
+   "corner_market",
+   "food_court",
+   "apartment_lobby",
+   "rooftop_party",
+   "tiny_gym",
+   "parking_lot",
+   "arcade_hall",
+   "back_alley_block",
+   "office_floor",
+   "final_neon_block"
+  ]
+ },
+ {
+  "id": "liman",
+  "ad": "Liman",
+  "sira": 1,
+  "renk": "#3E8FB0",
+  "ton": "salty",
+  "arenalar": [
+   "liman_0",
+   "liman_1",
+   "liman_2",
+   "liman_3",
+   "liman_4",
+   "liman_5",
+   "liman_6",
+   "liman_7",
+   "liman_8",
+   "liman_9"
+  ]
+ },
+ {
+  "id": "sanayi",
+  "ad": "Sanayi",
+  "sira": 2,
+  "renk": "#B07A3E",
+  "ton": "clanky",
+  "arenalar": [
+   "sanayi_0",
+   "sanayi_1",
+   "sanayi_2",
+   "sanayi_3",
+   "sanayi_4",
+   "sanayi_5",
+   "sanayi_6",
+   "sanayi_7",
+   "sanayi_8",
+   "sanayi_9"
+  ]
+ },
+ {
+  "id": "kampus",
+  "ad": "Kampüs",
+  "sira": 3,
+  "renk": "#6BA84E",
+  "ton": "cheery",
+  "arenalar": [
+   "kampus_0",
+   "kampus_1",
+   "kampus_2",
+   "kampus_3",
+   "kampus_4",
+   "kampus_5",
+   "kampus_6",
+   "kampus_7",
+   "kampus_8",
+   "kampus_9"
+  ]
+ },
+ {
+  "id": "sahil",
+  "ad": "Sahil",
+  "sira": 4,
+  "renk": "#E8C25A",
+  "ton": "breezy",
+  "arenalar": [
+   "sahil_0",
+   "sahil_1",
+   "sahil_2",
+   "sahil_3",
+   "sahil_4",
+   "sahil_5",
+   "sahil_6",
+   "sahil_7",
+   "sahil_8",
+   "sahil_9"
+  ]
+ },
+ {
+  "id": "eski_sehir",
+  "ad": "Eski Şehir",
+  "sira": 5,
+  "renk": "#A0603E",
+  "ton": "dusty",
+  "arenalar": [
+   "eski_sehir_0",
+   "eski_sehir_1",
+   "eski_sehir_2",
+   "eski_sehir_3",
+   "eski_sehir_4",
+   "eski_sehir_5",
+   "eski_sehir_6",
+   "eski_sehir_7",
+   "eski_sehir_8",
+   "eski_sehir_9"
+  ]
+ },
+ {
+  "id": "havalimani",
+  "ad": "Havalimanı",
+  "sira": 6,
+  "renk": "#7C8494",
+  "ton": "sleek",
+  "arenalar": [
+   "havalimani_0",
+   "havalimani_1",
+   "havalimani_2",
+   "havalimani_3",
+   "havalimani_4",
+   "havalimani_5",
+   "havalimani_6",
+   "havalimani_7",
+   "havalimani_8",
+   "havalimani_9"
+  ]
+ },
+ {
+  "id": "neon_merkez",
+  "ad": "Neon Merkez",
+  "sira": 7,
+  "renk": "#8E3A9E",
+  "ton": "neon",
+  "arenalar": [
+   "neon_merkez_0",
+   "neon_merkez_1",
+   "neon_merkez_2",
+   "neon_merkez_3",
+   "neon_merkez_4",
+   "neon_merkez_5",
+   "neon_merkez_6",
+   "neon_merkez_7",
+   "neon_merkez_8",
+   "neon_merkez_9"
+  ]
+ }
+]

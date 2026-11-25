@@ -1,0 +1,10 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Merge Meme Market logo">
+  <rect width="1200" height="320" fill="#10141F"/>
+  <rect x="48" y="48" width="224" height="224" rx="52" fill="#FFC857"/>
+  <rect x="96" y="96" width="54" height="54" rx="14" fill="#10141F"/>
+  <rect x="170" y="96" width="54" height="54" rx="14" fill="#10141F"/>
+  <rect x="96" y="170" width="54" height="54" rx="14" fill="#10141F"/>
+  <rect x="170" y="170" width="54" height="54" rx="14" fill="#10141F"/>
+  <text x="320" y="138" fill="#F5F7FC" font-family="Helvetica, Arial, sans-serif" font-size="74" font-weight="900" letter-spacing="2">MERGE MEME</text>
+  <text x="322" y="216" fill="#FFC857" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="6">MARKET</text>
+</svg>

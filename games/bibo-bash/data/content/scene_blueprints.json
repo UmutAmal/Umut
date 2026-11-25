@@ -1,0 +1,2587 @@
+{
+  "blueprints": [
+    {
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#F5F7FC",
+          "health": 4,
+          "hype": 60
+        },
+        {
+          "model": "lounge_chair",
+          "count": 2,
+          "zone": "back_left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 3,
+          "hype": 55
+        },
+        {
+          "model": "lounge_chair",
+          "count": 2,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 3,
+          "hype": 55
+        },
+        {
+          "model": "chair",
+          "count": 2,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#F5F7FC",
+          "health": 2,
+          "hype": 45
+        },
+        {
+          "model": "chair",
+          "count": 2,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#F5F7FC",
+          "health": 2,
+          "hype": 45
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 70
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 65
+        },
+        {
+          "model": "plant_small",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "apple",
+          "count": 3,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 85
+        },
+        {
+          "model": "bread",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 90
+        }
+      ],
+      "dressing": [
+        {
+          "model": "planter",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "back_left",
+          "count": 1
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "back_right",
+          "count": 1
+        },
+        {
+          "model": "plant_small",
+          "zone": "left",
+          "count": 2
+        },
+        {
+          "model": "crate_closed",
+          "zone": "right",
+          "count": 2
+        }
+      ],
+      "facade": {
+        "present": true,
+        "label": "SNOOZY PIGEON",
+        "sign_hex": "#FFC857",
+        "awning_hex": "#57E3FF"
+      },
+      "lamps": 4,
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "guard",
+          "zone": "left"
+        },
+        {
+          "archetype": "guard",
+          "zone": "right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "back_left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "front_right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "center_left"
+        }
+      ],
+      "theme": "apartment_lobby",
+      "mood_note": "Sleepy Pigeon Lobby: a drowsy residential lobby at golden hour. The concierge desk anchors the back wall under the SNOOZY PIGEON sign, flanked by tall planters and warm floor lamps. Mint and coral lounge chairs form two cozy waiting nooks in the back corners; a wobbly tower of undelivered packages leans by the mailroom (back_left) while opened parcels spill along the right wall. Twin planter rows pinch the mid-plaza into tight fighting lanes left and right of the clear center. Up front, the pigeon-feeding corner (bread crumbs, desk ferns) and a knocked-over fruit bowl of apples give high-hype comedy smashes. Concierge shopkeep guards the desk, guards patrol both edges, panickers hover near packages and fruit, a hype kid cheers from the front, and a resident runner darts the left lane, late for the elevator."
+    },
+    {
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 4,
+          "hype": 75
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#10141F",
+          "health": 3,
+          "hype": 95
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": true,
+          "tint_hex": "#10141F",
+          "health": 3,
+          "hype": 95
+        },
+        {
+          "model": "desk",
+          "count": 2,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 4,
+          "hype": 55
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 2,
+          "hype": 60
+        },
+        {
+          "model": "pineapple",
+          "count": 2,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 85
+        },
+        {
+          "model": "orange",
+          "count": 3,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "lounge_chair",
+          "count": 2,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 2,
+          "hype": 60
+        },
+        {
+          "model": "lounge_chair",
+          "count": 1,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 70
+        },
+        {
+          "model": "banana",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 70
+        },
+        {
+          "model": "chair",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 50
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 40
+        }
+      ],
+      "dressing": [
+        {
+          "model": "plant_small",
+          "zone": "back",
+          "count": 3
+        },
+        {
+          "model": "planter",
+          "zone": "front_left",
+          "count": 1
+        },
+        {
+          "model": "planter",
+          "zone": "front_right",
+          "count": 1
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "left",
+          "count": 1
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "right",
+          "count": 1
+        },
+        {
+          "model": "crate_open",
+          "zone": "back_left",
+          "count": 1
+        }
+      ],
+      "facade": {
+        "present": true,
+        "label": "ROOF JUICE",
+        "sign_hex": "#FF6B57",
+        "awning_hex": "#57E3FF"
+      },
+      "lamps": 4,
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "hype",
+          "zone": "center_left"
+        },
+        {
+          "archetype": "hype",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "back_right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "guard",
+          "zone": "front_right"
+        },
+        {
+          "archetype": "runner",
+          "zone": "left"
+        }
+      ],
+      "theme": "rooftop_party",
+      "mood_note": "Golden-hour Skydeck Bounce Party: a coral DJ desk under the ROOF JUICE juice-bar sign, flanked by two ink-black crate towers doubling as bass speakers (highest hype in the arena). Right side is the smash buffet - coral snack desks topped with punch pineapples and ice-filled cooler crates; left side is the chill deck with cyan and gold loungers, floor lamps, and banana-peel slip gags near the front. Lime party chairs and rolling oranges scatter around the clear central dance floor where hype NPCs cheer, the shopkeep DJ guards the booth, panickers graze the buffet, and a guard patrols the roof-edge railing. Lime planters and small plants soften the parapet so every smash reads bright, bouncy, and store-safe."
+    },
+    {
+      "breakables": [
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#FF6B57",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": true,
+          "tint_hex": "#57E3FF",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 2,
+          "hype": 45
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 2,
+          "hype": 45
+        },
+        {
+          "model": "lounge_chair",
+          "count": 1,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 70
+        },
+        {
+          "model": "lounge_chair",
+          "count": 1,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 3,
+          "hype": 70
+        },
+        {
+          "model": "desk",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#F5F7FC",
+          "health": 4,
+          "hype": 80
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 50
+        },
+        {
+          "model": "apple",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "banana",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "pineapple",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 110
+        }
+      ],
+      "dressing": [
+        {
+          "model": "planter",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "left",
+          "count": 1
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "right",
+          "count": 1
+        },
+        {
+          "model": "crate_closed",
+          "zone": "back_right",
+          "count": 2
+        },
+        {
+          "model": "plant_small",
+          "zone": "front_right",
+          "count": 1
+        },
+        {
+          "model": "plant_small",
+          "zone": "front_left",
+          "count": 1
+        }
+      ],
+      "facade": {
+        "present": true,
+        "label": "SQUEAK & FLEX",
+        "sign_hex": "#B8FF65",
+        "awning_hex": "#FF6B57"
+      },
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "guard",
+          "zone": "left"
+        },
+        {
+          "archetype": "guard",
+          "zone": "right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "center_left"
+        },
+        {
+          "archetype": "hurler",
+          "zone": "back_left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "front_right"
+        }
+      ],
+      "lamps": 4,
+      "theme": "tiny_gym",
+      "mood_note": "Squeaky Rubber Gym: symmetrical coral/cyan crate 'weight towers' flank the back, two mirrored rows of tinted chairs read as workout-bench mats down each side, and lime/yellow lounge chairs are the 'bench press stations' spotting the clear center ring. A white reception desk sits under the lime SQUEAK & FLEX sign with a prized golden pineapple trophy on it (highest hype target — knock it off for glory). Ball-bin open crates and a fruit 'snack bar' fill the front corners. Guards patrol the bench rows mid-training, a hurler drills medicine-ball tosses by the weight towers, the hype NPC cheers reps at the bench press, a runner laps the front, and the shopkeep guards the desk and trophy. Everything squeaks like a dog toy when it breaks."
+    },
+    {
+      "theme": "food_court",
+      "facade": {
+        "present": true,
+        "label": "FIZZ & FRY",
+        "sign_hex": "#FF6B57",
+        "awning_hex": "#FFC857"
+      },
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 3,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "bread",
+          "count": 2,
+          "zone": "back_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 55
+        },
+        {
+          "model": "tomato",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "lounge_chair",
+          "count": 1,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 2,
+          "hype": 50
+        },
+        {
+          "model": "orange",
+          "count": 3,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "banana",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "pineapple",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 100
+        }
+      ],
+      "dressing": [
+        {
+          "model": "planter",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "plant_small",
+          "zone": "left",
+          "count": 2
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "right",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "guard",
+          "zone": "back_left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "front_right"
+        }
+      ],
+      "lamps": 3,
+      "mood_note": "Greasy-spoon food court: stall desks under the FIZZ & FRY sign, flying tomatoes, table clusters, a golden trophy pineapple."
+    },
+    {
+      "theme": "parking_lot",
+      "facade": {
+        "present": true,
+        "label": "LEVEL 2 LOT",
+        "sign_hex": "#57E3FF",
+        "awning_hex": "#F5F7FC"
+      },
+      "breakables": [
+        {
+          "model": "crate_closed",
+          "count": 4,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#F5F7FC",
+          "health": 2,
+          "hype": 50
+        },
+        {
+          "model": "crate_closed",
+          "count": 4,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 50
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#FF6B57",
+          "health": 3,
+          "hype": 70
+        },
+        {
+          "model": "desk",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 4,
+          "hype": 80
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        }
+      ],
+      "dressing": [
+        {
+          "model": "lamp_floor",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "crate_closed",
+          "zone": "back_right",
+          "count": 2
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "guard",
+          "zone": "back"
+        },
+        {
+          "archetype": "guard",
+          "zone": "left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "right"
+        },
+        {
+          "archetype": "runner",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "hurler",
+          "zone": "back_left"
+        }
+      ],
+      "lamps": 5,
+      "mood_note": "Concrete deck: crate barrier lanes, a toll-booth desk, sweeper bots racing the lanes."
+    },
+    {
+      "theme": "arcade_hall",
+      "facade": {
+        "present": true,
+        "label": "BLINKY TOKEN",
+        "sign_hex": "#57E3FF",
+        "awning_hex": "#FF6B57"
+      },
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 3,
+          "hype": 65
+        },
+        {
+          "model": "desk",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 3,
+          "hype": 65
+        },
+        {
+          "model": "desk",
+          "count": 2,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 4,
+          "hype": 75
+        },
+        {
+          "model": "crate_closed",
+          "count": 2,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 80
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 60
+        },
+        {
+          "model": "chair",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "chair",
+          "count": 2,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "banana",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "orange",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 35
+        }
+      ],
+      "dressing": [
+        {
+          "model": "lamp_floor",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "plant_small",
+          "zone": "front_left",
+          "count": 2
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "hype",
+          "zone": "left"
+        },
+        {
+          "archetype": "hype",
+          "zone": "right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "front_right"
+        },
+        {
+          "archetype": "guard",
+          "zone": "back_right"
+        }
+      ],
+      "lamps": 6,
+      "mood_note": "Arcade rows: desk 'cabinets' in mirrored lanes, prize-crate tower, token bins, cheering crowd."
+    },
+    {
+      "theme": "back_alley_block",
+      "facade": {
+        "present": true,
+        "label": "GRUMBLE ALLEY",
+        "sign_hex": "#B8FF65",
+        "awning_hex": "#FF6B57"
+      },
+      "breakables": [
+        {
+          "model": "crate_open",
+          "count": 4,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "crate_open",
+          "count": 4,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#FFC857",
+          "health": 3,
+          "hype": 70
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": true,
+          "tint_hex": "#FFC857",
+          "health": 3,
+          "hype": 70
+        },
+        {
+          "model": "desk",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 4,
+          "hype": 85
+        },
+        {
+          "model": "bread",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 50
+        },
+        {
+          "model": "banana",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "plant_small",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 35
+        }
+      ],
+      "dressing": [
+        {
+          "model": "crate_open",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "back_left",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "runner",
+          "zone": "left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "right"
+        },
+        {
+          "archetype": "guard",
+          "zone": "back"
+        },
+        {
+          "archetype": "hurler",
+          "zone": "back_right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "front_left"
+        }
+      ],
+      "lamps": 2,
+      "mood_note": "Narrow alley: bin lanes, crate towers, banana-peel gags, a hurler on the fire escape corner."
+    },
+    {
+      "theme": "office_floor",
+      "facade": {
+        "present": true,
+        "label": "CUBICLE STORM",
+        "sign_hex": "#FF6B57",
+        "awning_hex": "#57E3FF"
+      },
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#F5F7FC",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "desk",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#F5F7FC",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "desk",
+          "count": 2,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 4,
+          "hype": 80
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": true,
+          "tint_hex": "#F5F7FC",
+          "health": 2,
+          "hype": 65
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "apple",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 40
+        }
+      ],
+      "dressing": [
+        {
+          "model": "plant_small",
+          "zone": "back",
+          "count": 3
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "right",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "guard",
+          "zone": "back"
+        },
+        {
+          "archetype": "guard",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "shopkeep",
+          "zone": "back_left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "front_right"
+        }
+      ],
+      "lamps": 3,
+      "mood_note": "Cubicle grid: desk+chair pods in lanes, paper-box tower by the copier, breakroom apples up front."
+    },
+    {
+      "theme": "final_neon_block",
+      "facade": {
+        "present": true,
+        "label": "NEON SHOWDOWN",
+        "sign_hex": "#FF6B57",
+        "awning_hex": "#57E3FF"
+      },
+      "breakables": [
+        {
+          "model": "crate_closed",
+          "count": 4,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#57E3FF",
+          "health": 3,
+          "hype": 90
+        },
+        {
+          "model": "crate_closed",
+          "count": 4,
+          "zone": "back_right",
+          "stacked": true,
+          "tint_hex": "#FF6B57",
+          "health": 3,
+          "hype": 90
+        },
+        {
+          "model": "desk",
+          "count": 2,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 4,
+          "hype": 100
+        },
+        {
+          "model": "lounge_chair",
+          "count": 2,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 2,
+          "hype": 70
+        },
+        {
+          "model": "lounge_chair",
+          "count": 2,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 2,
+          "hype": 70
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "pineapple",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 110
+        },
+        {
+          "model": "crate_open",
+          "count": 3,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 65
+        }
+      ],
+      "dressing": [
+        {
+          "model": "lamp_floor",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "left",
+          "count": 1
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "right",
+          "count": 1
+        },
+        {
+          "model": "plant_small",
+          "zone": "front_left",
+          "count": 2
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "hype",
+          "zone": "back_left"
+        },
+        {
+          "archetype": "hype",
+          "zone": "back_right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "hype",
+          "zone": "front_right"
+        },
+        {
+          "archetype": "guard",
+          "zone": "left"
+        },
+        {
+          "archetype": "guard",
+          "zone": "right"
+        },
+        {
+          "archetype": "runner",
+          "zone": "center_left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "center_right"
+        }
+      ],
+      "lamps": 6,
+      "mood_note": "Boss stage: speaker crate towers, DJ desks, golden pineapples, ring of hype crowd — the showdown block."
+    },
+    {
+      "theme": "green_grove",
+      "facade": {
+        "present": false,
+        "label": "GREEN GROVE",
+        "sign_hex": "#B8FF65",
+        "awning_hex": "#F5F7FC"
+      },
+      "breakables": [
+        {
+          "model": "planter",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "planter",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "bench",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "bench",
+          "count": 2,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "plant_small",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "plant_small2",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "watermelon",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 60
+        },
+        {
+          "model": "apple",
+          "count": 3,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 40
+        }
+      ],
+      "dressing": [
+        {
+          "model": "plant_small3",
+          "zone": "back",
+          "count": 3
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "back_left",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "panicker",
+          "zone": "left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "back_right"
+        },
+        {
+          "archetype": "guard",
+          "zone": "back"
+        }
+      ],
+      "lamps": 2,
+      "mood_note": "Pocket park: planter hedges, benches, a picnic gone wrong."
+    },
+    {
+      "theme": "construction_yard",
+      "facade": {
+        "present": true,
+        "label": "CONE ZONE",
+        "sign_hex": "#FFC857",
+        "awning_hex": "#FF6B57"
+      },
+      "breakables": [
+        {
+          "model": "crate_closed",
+          "count": 4,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#FFC857",
+          "health": 3,
+          "hype": 70
+        },
+        {
+          "model": "crate_closed",
+          "count": 4,
+          "zone": "back_right",
+          "stacked": true,
+          "tint_hex": "#FFC857",
+          "health": 3,
+          "hype": 70
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "crate_open",
+          "count": 3,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "crate_open",
+          "count": 3,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "desk",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 4,
+          "hype": 90
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        }
+      ],
+      "dressing": [
+        {
+          "model": "crate_open",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "back_right",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "hurler",
+          "zone": "back_left"
+        },
+        {
+          "archetype": "hurler",
+          "zone": "back_right"
+        },
+        {
+          "archetype": "guard",
+          "zone": "back"
+        },
+        {
+          "archetype": "runner",
+          "zone": "left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "front_right"
+        }
+      ],
+      "lamps": 3,
+      "mood_note": "Construction yard: crate pallets everywhere, hurlers on break."
+    },
+    {
+      "theme": "sweet_stand",
+      "facade": {
+        "present": true,
+        "label": "SUGAR RUSH",
+        "sign_hex": "#FF9ECF",
+        "awning_hex": "#F5F7FC"
+      },
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 2,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "cupcake",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": false,
+          "tint_hex": "#FF9ECF",
+          "health": 1,
+          "hype": 50
+        },
+        {
+          "model": "donut",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 50
+        },
+        {
+          "model": "muffin",
+          "count": 3,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "cake",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#F5F7FC",
+          "health": 2,
+          "hype": 110
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#FF9ECF",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "soda_can",
+          "count": 3,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 35
+        }
+      ],
+      "dressing": [
+        {
+          "model": "planter",
+          "zone": "front_left",
+          "count": 2
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "back_left",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "front_right"
+        }
+      ],
+      "lamps": 3,
+      "mood_note": "Dessert stand: cupcake towers, the birthday cake is the trophy."
+    },
+    {
+      "theme": "pizza_stop",
+      "facade": {
+        "present": true,
+        "label": "SLICE HOUSE",
+        "sign_hex": "#FF6B57",
+        "awning_hex": "#FFC857"
+      },
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 2,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "pizza",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 55
+        },
+        {
+          "model": "burger",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 55
+        },
+        {
+          "model": "sandwich",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#F5F7FC",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "soda_can",
+          "count": 4,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 2,
+          "hype": 50
+        }
+      ],
+      "dressing": [
+        {
+          "model": "planter",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "front_right",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "center_left"
+        },
+        {
+          "archetype": "hype",
+          "zone": "right"
+        },
+        {
+          "archetype": "runner",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "guard",
+          "zone": "front_right"
+        }
+      ],
+      "lamps": 3,
+      "mood_note": "Pizza joint: flying slices, soda-can pyramids."
+    },
+    {
+      "theme": "book_nook",
+      "facade": {
+        "present": true,
+        "label": "THE BOOK NOOK",
+        "sign_hex": "#57E3FF",
+        "awning_hex": "#B8FF65"
+      },
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "desk",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#F5F7FC",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": true,
+          "tint_hex": "#F5F7FC",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "chair",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "lounge_chair",
+          "count": 2,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "plant_small",
+          "count": 2,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "desk",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 4,
+          "hype": 85
+        }
+      ],
+      "dressing": [
+        {
+          "model": "planter",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "left",
+          "count": 1
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "right",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "center_left"
+        },
+        {
+          "archetype": "guard",
+          "zone": "front_right"
+        },
+        {
+          "archetype": "runner",
+          "zone": "back_left"
+        }
+      ],
+      "lamps": 2,
+      "mood_note": "Quiet bookshop: shelf desks, reading chairs — chaos incoming."
+    },
+    {
+      "theme": "plant_bazaar",
+      "facade": {
+        "present": true,
+        "label": "PLANT BAZAAR",
+        "sign_hex": "#B8FF65",
+        "awning_hex": "#F5F7FC"
+      },
+      "breakables": [
+        {
+          "model": "planter",
+          "count": 4,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "plant_small",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "plant_small2",
+          "count": 3,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "plant_small3",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "planter",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#C89B57",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "watermelon",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 60
+        },
+        {
+          "model": "carrot",
+          "count": 3,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 40
+        }
+      ],
+      "dressing": [
+        {
+          "model": "planter",
+          "zone": "front_right",
+          "count": 1
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "back_left",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "runner",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "guard",
+          "zone": "back_right"
+        }
+      ],
+      "lamps": 2,
+      "mood_note": "Garden shop: green everywhere, watermelons roll."
+    },
+    {
+      "theme": "box_depot",
+      "facade": {
+        "present": true,
+        "label": "BOX DEPOT",
+        "sign_hex": "#FFC857",
+        "awning_hex": "#57E3FF"
+      },
+      "breakables": [
+        {
+          "model": "crate_closed",
+          "count": 5,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#FFC857",
+          "health": 3,
+          "hype": 65
+        },
+        {
+          "model": "crate_closed",
+          "count": 5,
+          "zone": "back_right",
+          "stacked": true,
+          "tint_hex": "#FFC857",
+          "health": 3,
+          "hype": 65
+        },
+        {
+          "model": "crate_closed",
+          "count": 4,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#C89B57",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "crate_closed",
+          "count": 4,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#C89B57",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "crate_open",
+          "count": 3,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "crate_open",
+          "count": 3,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "desk",
+          "count": 1,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#10141F",
+          "health": 4,
+          "hype": 90
+        }
+      ],
+      "dressing": [
+        {
+          "model": "crate_closed",
+          "zone": "back",
+          "count": 3
+        },
+        {
+          "model": "lamp_floor",
+          "zone": "front_left",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "guard",
+          "zone": "back"
+        },
+        {
+          "archetype": "guard",
+          "zone": "left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "right"
+        },
+        {
+          "archetype": "hurler",
+          "zone": "back_left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "runner",
+          "zone": "front_right"
+        }
+      ],
+      "lamps": 3,
+      "mood_note": "Package depot: crate canyons — the ultimate smash playground."
+    },
+    {
+      "theme": "juice_annex",
+      "facade": {
+        "present": true,
+        "label": "JUICE ANNEX",
+        "sign_hex": "#FF6B57",
+        "awning_hex": "#B8FF65"
+      },
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 2,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 3,
+          "hype": 60
+        },
+        {
+          "model": "orange",
+          "count": 4,
+          "zone": "back_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "apple",
+          "count": 4,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "banana",
+          "count": 3,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "pineapple",
+          "count": 2,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 90
+        },
+        {
+          "model": "soda_can",
+          "count": 4,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "chair",
+          "count": 2,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "chair",
+          "count": 2,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 40
+        }
+      ],
+      "dressing": [
+        {
+          "model": "planter",
+          "zone": "front_left",
+          "count": 2
+        },
+        {
+          "model": "plant_small",
+          "zone": "front_right",
+          "count": 2
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "hype",
+          "zone": "left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "right"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "center_left"
+        },
+        {
+          "archetype": "runner",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "guard",
+          "zone": "front_right"
+        }
+      ],
+      "lamps": 2,
+      "mood_note": "Juice bar annex: fruit pyramids ready to topple."
+    },
+    {
+      "theme": "bus_stop",
+      "facade": {
+        "present": false,
+        "label": "STOP 7",
+        "sign_hex": "#57E3FF",
+        "awning_hex": "#F5F7FC"
+      },
+      "breakables": [
+        {
+          "model": "bench",
+          "count": 3,
+          "zone": "back",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "bench",
+          "count": 2,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "back_left",
+          "stacked": false,
+          "tint_hex": "#C89B57",
+          "health": 1,
+          "hype": 45
+        },
+        {
+          "model": "planter",
+          "count": 2,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 3,
+          "hype": 50
+        },
+        {
+          "model": "soda_can",
+          "count": 3,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "plant_small",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "crate_closed",
+          "count": 2,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 50
+        }
+      ],
+      "dressing": [
+        {
+          "model": "lamp_floor",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "planter",
+          "zone": "front_left",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "panicker",
+          "zone": "back"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "right"
+        },
+        {
+          "archetype": "runner",
+          "zone": "center_right"
+        },
+        {
+          "archetype": "guard",
+          "zone": "front_left"
+        },
+        {
+          "archetype": "hype",
+          "zone": "back_right"
+        }
+      ],
+      "lamps": 4,
+      "mood_note": "Bus stop: waiting crowd, benches, someone's shopping haul."
+    },
+    {
+      "theme": "game_alley",
+      "facade": {
+        "present": true,
+        "label": "PIXEL PIT",
+        "sign_hex": "#9B5CFF",
+        "awning_hex": "#57E3FF"
+      },
+      "breakables": [
+        {
+          "model": "desk",
+          "count": 3,
+          "zone": "left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 3,
+          "hype": 65
+        },
+        {
+          "model": "desk",
+          "count": 3,
+          "zone": "right",
+          "stacked": false,
+          "tint_hex": "#9B5CFF",
+          "health": 3,
+          "hype": 65
+        },
+        {
+          "model": "crate_closed",
+          "count": 3,
+          "zone": "back_left",
+          "stacked": true,
+          "tint_hex": "#FFC857",
+          "health": 2,
+          "hype": 80
+        },
+        {
+          "model": "crate_open",
+          "count": 2,
+          "zone": "back_right",
+          "stacked": false,
+          "tint_hex": "#FFC857",
+          "health": 1,
+          "hype": 60
+        },
+        {
+          "model": "chair",
+          "count": 3,
+          "zone": "center_left",
+          "stacked": false,
+          "tint_hex": "#B8FF65",
+          "health": 1,
+          "hype": 40
+        },
+        {
+          "model": "lounge_chair",
+          "count": 2,
+          "zone": "center_right",
+          "stacked": false,
+          "tint_hex": "#FF6B57",
+          "health": 2,
+          "hype": 55
+        },
+        {
+          "model": "soda_can",
+          "count": 4,
+          "zone": "front_left",
+          "stacked": false,
+          "tint_hex": "#57E3FF",
+          "health": 1,
+          "hype": 35
+        },
+        {
+          "model": "donut",
+          "count": 2,
+          "zone": "front_right",
+          "stacked": false,
+          "tint_hex": "#FF9ECF",
+          "health": 1,
+          "hype": 45
+        }
+      ],
+      "dressing": [
+        {
+          "model": "lamp_floor",
+          "zone": "back",
+          "count": 2
+        },
+        {
+          "model": "plant_small",
+          "zone": "front_left",
+          "count": 1
+        }
+      ],
+      "npcs": [
+        {
+          "archetype": "shopkeep",
+          "zone": "back"
+        },
+        {
+          "archetype": "hype",
+          "zone": "left"
+        },
+        {
+          "archetype": "hype",
+          "zone": "right"
+        },
+        {
+          "archetype": "hype",
+          "zone": "center_left"
+        },
+        {
+          "archetype": "panicker",
+          "zone": "front_right"
+        },
+        {
+          "archetype": "runner",
+          "zone": "back_left"
+        }
+      ],
+      "lamps": 4,
+      "mood_note": "Second arcade strip: cabinet lanes, snack corner, hype crowd."
+    }
+  ]
+}

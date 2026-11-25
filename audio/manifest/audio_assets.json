@@ -1,0 +1,418 @@
+{
+  "assets": [
+    {
+      "asset_id": "ui_select",
+      "game": "common",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/common/ui_select.json",
+      "export_target": "audio/rendered/common/ui_select.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "ui_confirm",
+      "game": "common",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/common/ui_confirm.json",
+      "export_target": "audio/rendered/common/ui_confirm.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "ui_back",
+      "game": "common",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/common/ui_back.json",
+      "export_target": "audio/rendered/common/ui_back.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "dash_jump",
+      "game": "meme-dash-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/meme-dash-arena/dash_jump.json",
+      "export_target": "audio/rendered/meme-dash-arena/dash_jump.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "dash_coin",
+      "game": "meme-dash-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/meme-dash-arena/dash_coin.json",
+      "export_target": "audio/rendered/meme-dash-arena/dash_coin.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "dash_clear",
+      "game": "meme-dash-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/meme-dash-arena/dash_clear.json",
+      "export_target": "audio/rendered/meme-dash-arena/dash_clear.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "dash_fail",
+      "game": "meme-dash-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/meme-dash-arena/dash_fail.json",
+      "export_target": "audio/rendered/meme-dash-arena/dash_fail.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "merge_pop",
+      "game": "merge-meme-market",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/merge-meme-market/merge_pop.json",
+      "export_target": "audio/rendered/merge-meme-market/merge_pop.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "merge_win",
+      "game": "merge-meme-market",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/merge-meme-market/merge_win.json",
+      "export_target": "audio/rendered/merge-meme-market/merge_win.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "parkour_jump",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/parkour-fail-simulator/parkour_jump.json",
+      "export_target": "audio/rendered/parkour-fail-simulator/parkour_jump.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "parkour_fail",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/parkour-fail-simulator/parkour_fail.json",
+      "export_target": "audio/rendered/parkour-fail-simulator/parkour_fail.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "parkour_goal",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/parkour-fail-simulator/parkour_goal.json",
+      "export_target": "audio/rendered/parkour-fail-simulator/parkour_goal.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "chaos_hit",
+      "game": "chaos-street-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/chaos-street-arena/chaos_hit.json",
+      "export_target": "audio/rendered/chaos-street-arena/chaos_hit.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "chaos_throw",
+      "game": "chaos-street-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/chaos-street-arena/chaos_throw.json",
+      "export_target": "audio/rendered/chaos-street-arena/chaos_throw.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "chaos_break",
+      "game": "chaos-street-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/chaos-street-arena/chaos_break.json",
+      "export_target": "audio/rendered/chaos-street-arena/chaos_break.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "chaos_alarm",
+      "game": "chaos-street-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/chaos-street-arena/chaos_alarm.json",
+      "export_target": "audio/rendered/chaos-street-arena/chaos_alarm.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "chaos_clear",
+      "game": "chaos-street-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/chaos-street-arena/chaos_clear.json",
+      "export_target": "audio/rendered/chaos-street-arena/chaos_clear.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "chaos_fail",
+      "game": "chaos-street-arena",
+      "created_at": "2026-03-26",
+      "source_path": "audio/source/chaos-street-arena/chaos_fail.json",
+      "export_target": "audio/rendered/chaos-street-arena/chaos_fail.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural synth placeholder generated in-repo."
+    },
+    {
+      "asset_id": "meme_loop",
+      "game": "meme-dash-arena",
+      "created_at": "2026-04-19",
+      "source_path": "audio/source/meme-dash-arena/meme_loop.json",
+      "export_target": "audio/rendered/meme-dash-arena/meme_loop.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural loop placeholder generated in-repo."
+    },
+    {
+      "asset_id": "merge_loop",
+      "game": "merge-meme-market",
+      "created_at": "2026-04-19",
+      "source_path": "audio/source/merge-meme-market/merge_loop.json",
+      "export_target": "audio/rendered/merge-meme-market/merge_loop.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural loop placeholder generated in-repo."
+    },
+    {
+      "asset_id": "parkour_loop",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-04-19",
+      "source_path": "audio/source/parkour-fail-simulator/parkour_loop.json",
+      "export_target": "audio/rendered/parkour-fail-simulator/parkour_loop.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural loop placeholder generated in-repo."
+    },
+    {
+      "asset_id": "chaos_loop",
+      "game": "chaos-street-arena",
+      "created_at": "2026-04-19",
+      "source_path": "audio/source/chaos-street-arena/chaos_loop.json",
+      "export_target": "audio/rendered/chaos-street-arena/chaos_loop.wav",
+      "license_status": "internal_original",
+      "notes": "Procedural loop placeholder generated in-repo."
+    },
+    {
+      "asset_id": "kenney_ui_select",
+      "game": "common",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/ui-audio/rollover1.ogg",
+      "export_target": "audio/rendered/cc0/kenney/common/ui_select.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney UI Audio, official CC0 source: https://kenney.nl/assets/ui-audio"
+    },
+    {
+      "asset_id": "kenney_ui_confirm",
+      "game": "common",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/interface-sounds/confirmation_001.ogg",
+      "export_target": "audio/rendered/cc0/kenney/common/ui_confirm.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Interface Sounds, official CC0 source: https://kenney.nl/assets/interface-sounds"
+    },
+    {
+      "asset_id": "kenney_ui_back",
+      "game": "common",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/interface-sounds/back_001.ogg",
+      "export_target": "audio/rendered/cc0/kenney/common/ui_back.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Interface Sounds, official CC0 source: https://kenney.nl/assets/interface-sounds"
+    },
+    {
+      "asset_id": "kenney_dash_jump",
+      "game": "meme-dash-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/digital-audio/phaseJump2.ogg",
+      "export_target": "audio/rendered/cc0/kenney/meme-dash-arena/dash_jump.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Digital Audio, official CC0 source: https://kenney.nl/assets/digital-audio"
+    },
+    {
+      "asset_id": "kenney_dash_coin",
+      "game": "meme-dash-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/digital-audio/powerUp1.ogg",
+      "export_target": "audio/rendered/cc0/kenney/meme-dash-arena/dash_coin.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Digital Audio, official CC0 source: https://kenney.nl/assets/digital-audio"
+    },
+    {
+      "asset_id": "kenney_dash_clear",
+      "game": "meme-dash-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/digital-audio/threeTone1.ogg",
+      "export_target": "audio/rendered/cc0/kenney/meme-dash-arena/dash_clear.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Digital Audio, official CC0 source: https://kenney.nl/assets/digital-audio"
+    },
+    {
+      "asset_id": "kenney_dash_fail",
+      "game": "meme-dash-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/interface-sounds/error_003.ogg",
+      "export_target": "audio/rendered/cc0/kenney/meme-dash-arena/dash_fail.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Interface Sounds, official CC0 source: https://kenney.nl/assets/interface-sounds"
+    },
+    {
+      "asset_id": "kenney_merge_pop",
+      "game": "merge-meme-market",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/interface-sounds/drop_001.ogg",
+      "export_target": "audio/rendered/cc0/kenney/merge-meme-market/merge_pop.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Interface Sounds, official CC0 source: https://kenney.nl/assets/interface-sounds"
+    },
+    {
+      "asset_id": "kenney_merge_win",
+      "game": "merge-meme-market",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/interface-sounds/confirmation_004.ogg",
+      "export_target": "audio/rendered/cc0/kenney/merge-meme-market/merge_win.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Interface Sounds, official CC0 source: https://kenney.nl/assets/interface-sounds"
+    },
+    {
+      "asset_id": "kenney_parkour_jump",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/digital-audio/phaseJump1.ogg",
+      "export_target": "audio/rendered/cc0/kenney/parkour-fail-simulator/parkour_jump.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Digital Audio, official CC0 source: https://kenney.nl/assets/digital-audio"
+    },
+    {
+      "asset_id": "kenney_parkour_fail",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/impact-sounds/impactSoft_heavy_000.ogg",
+      "export_target": "audio/rendered/cc0/kenney/parkour-fail-simulator/parkour_fail.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Impact Sounds, official CC0 source: https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "asset_id": "kenney_parkour_goal",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/interface-sounds/confirmation_002.ogg",
+      "export_target": "audio/rendered/cc0/kenney/parkour-fail-simulator/parkour_goal.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Interface Sounds, official CC0 source: https://kenney.nl/assets/interface-sounds"
+    },
+    {
+      "asset_id": "kenney_chaos_hit",
+      "game": "chaos-street-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/impact-sounds/impactPunch_heavy_000.ogg",
+      "export_target": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_hit.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Impact Sounds, official CC0 source: https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "asset_id": "kenney_chaos_throw",
+      "game": "chaos-street-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/digital-audio/laser2.ogg",
+      "export_target": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_throw.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Digital Audio, official CC0 source: https://kenney.nl/assets/digital-audio"
+    },
+    {
+      "asset_id": "kenney_chaos_break",
+      "game": "chaos-street-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/impact-sounds/impactWood_heavy_000.ogg",
+      "export_target": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_break.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Impact Sounds, official CC0 source: https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "asset_id": "kenney_chaos_fail",
+      "game": "chaos-street-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/interface-sounds/error_008.ogg",
+      "export_target": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_fail.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Interface Sounds, official CC0 source: https://kenney.nl/assets/interface-sounds"
+    },
+    {
+      "asset_id": "kenney_chaos_clear",
+      "game": "chaos-street-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/interface-sounds/confirmation_003.ogg",
+      "export_target": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_clear.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Interface Sounds, official CC0 source: https://kenney.nl/assets/interface-sounds"
+    },
+    {
+      "asset_id": "kenney_chaos_alarm",
+      "game": "chaos-street-arena",
+      "created_at": "2026-05-11",
+      "source_path": "audio/source/third_party/kenney/digital-audio/highUp.ogg",
+      "export_target": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_alarm.ogg",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Digital Audio, official CC0 source: https://kenney.nl/assets/digital-audio"
+    },
+    {
+      "asset_id": "opengameart_hael_db_ui_alt_00",
+      "game": "common",
+      "created_at": "2026-05-18",
+      "source_path": "audio/source/third_party/opengameart/hael-db-ui-sounds/ui_sounds.zip",
+      "export_target": "audio/rendered/cc0/opengameart/hael-db-ui-sounds/ui_alt_00.wav",
+      "license_status": "cc0_1_0",
+      "notes": "OpenGameArt UI Sounds by HaelDB, per-asset CC0 source: https://opengameart.org/content/ui-sounds-0"
+    },
+    {
+      "asset_id": "opengameart_hael_db_ui_alt_01",
+      "game": "common",
+      "created_at": "2026-05-18",
+      "source_path": "audio/source/third_party/opengameart/hael-db-ui-sounds/ui_sounds.zip",
+      "export_target": "audio/rendered/cc0/opengameart/hael-db-ui-sounds/ui_alt_01.wav",
+      "license_status": "cc0_1_0",
+      "notes": "OpenGameArt UI Sounds by HaelDB, per-asset CC0 source: https://opengameart.org/content/ui-sounds-0"
+    },
+    {
+      "asset_id": "opengameart_hael_db_ui_alt_02",
+      "game": "common",
+      "created_at": "2026-05-18",
+      "source_path": "audio/source/third_party/opengameart/hael-db-ui-sounds/ui_sounds.zip",
+      "export_target": "audio/rendered/cc0/opengameart/hael-db-ui-sounds/ui_alt_02.wav",
+      "license_status": "cc0_1_0",
+      "notes": "OpenGameArt UI Sounds by HaelDB, per-asset CC0 source: https://opengameart.org/content/ui-sounds-0"
+    },
+    {
+      "asset_id": "opengameart_hael_db_ui_alt_03",
+      "game": "common",
+      "created_at": "2026-05-18",
+      "source_path": "audio/source/third_party/opengameart/hael-db-ui-sounds/ui_sounds.zip",
+      "export_target": "audio/rendered/cc0/opengameart/hael-db-ui-sounds/ui_alt_03.wav",
+      "license_status": "cc0_1_0",
+      "notes": "OpenGameArt UI Sounds by HaelDB, per-asset CC0 source: https://opengameart.org/content/ui-sounds-0"
+    },
+    {
+      "asset_id": "opengameart_hael_db_ui_alt_04",
+      "game": "common",
+      "created_at": "2026-05-18",
+      "source_path": "audio/source/third_party/opengameart/hael-db-ui-sounds/ui_sounds.zip",
+      "export_target": "audio/rendered/cc0/opengameart/hael-db-ui-sounds/ui_alt_04.wav",
+      "license_status": "cc0_1_0",
+      "notes": "OpenGameArt UI Sounds by HaelDB, per-asset CC0 source: https://opengameart.org/content/ui-sounds-0"
+    },
+    {
+      "asset_id": "opengameart_hael_db_ui_wrong_error",
+      "game": "common",
+      "created_at": "2026-05-18",
+      "source_path": "audio/source/third_party/opengameart/hael-db-ui-sounds/ui_sounds.zip",
+      "export_target": "audio/rendered/cc0/opengameart/hael-db-ui-sounds/ui_wrong_error.wav",
+      "license_status": "cc0_1_0",
+      "notes": "OpenGameArt UI Sounds by HaelDB, per-asset CC0 source: https://opengameart.org/content/ui-sounds-0"
+    }
+  ]
+}

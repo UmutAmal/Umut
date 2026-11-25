@@ -1,0 +1,72 @@
+[gd_resource type="Resource" script_class="Palet" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/umuty_engine/scripts/palet.gd" id="1"]
+
+; PAYANDA PALETİ
+; ==============
+; DEĞER BANDI "koyu" — VE BU SUDOKU'NUNKİNDEN BİLEREK FARKLI.
+; Mozaik Sudoku "orta" bandı seçmişti ve gerekçesi yazılıydı: uzun oturum,
+; sabit ekran, okunurluk her şeyin önünde — koyu gecede duran AYDINLIK
+; TAHTA. Bu oyunda durum tersine: sahne bir GECE ŞEHRİ ve oyuncunun
+; baktığı şey tek bir kule. Aydınlık bir zemin, kulenin kendi ışığını
+; (yanan pencereler) görünmez kılardı. Burada bilgi ışıktan geliyor,
+; ışık ancak karanlıkta ışıktır.
+;
+; ÇAPALAR VE NEDEN BUNLAR
+; -----------------------
+; notr  #5A6478  gece mavi-grisi. Tamamen nötr gri, kehribar vurgunun
+;                yanında eşzamanlı kontrast yüzünden YEŞİLE kaçık görünür;
+;                çapaya hafif mavi doygunluk kondu.
+; h040  #E0A33E  KEHRİBAR — vurgu. Gerekçesi oyunun kendisi: yanan pencere
+;                ışığı sıcaktır. Soğuk bir vurgu (sudoku'nun çamgöbeği)
+;                burada "neon tabela" olurdu, "akşam evi" değil.
+; h205  #5A9BC4  soğuk mavi — cam/çelik katlar ve BİLGİ rolü. Kehribarın
+;                tam karşısında durduğu için kat tipleri birbirinden
+;                renk körlüğünde bile ayrışıyor (ayrıca BİÇİM taşıyorlar).
+; h145  #5FB36A  yeşil — denge sağlandı.
+; h010  #D9604C  mercan — devrilme. ⚠ Kırmızı-yeşil TEK BAŞINA anlam
+;                taşımaz; her iki durum biçim ve hareketle de işaretlenir.
+; h040b #7E612A  ETKİLEŞİM YÜZEYİ AYRI AİLE. Düğmeler vurgu ailesinden
+;                alınırsa ya zemine ya üstündeki yazıya olan kontrast
+;                eşiğin altına düşüyor (sudoku'da ölçülerek bulundu ve
+;                orada da ayrı bir `h190b` ailesi açıldı). Bu aile daha
+;                koyu bir kehribar çapasıyla ikisini birden sağlıyor.
+;
+; ⚠ `h040b` ÇAPASI ÖLÇÜMLE SEÇİLDİ, BEĞENİYLE DEĞİL.
+; İlk çapa #8A6A2E idi ve açılış testi düşürdü: düğme yazısının düğme
+; yüzeyine kontrastı 4,34:1 (eşik 4,5). Tek bir kademe koyulaştırmak
+; yazıyı kurtarıyor ama yüzeyin GECE ZEMİNİNE kontrastını 3:1'in altına
+; indiriyordu — sudoku'da `h190b` ailesi tam olarak bu sıkışma yüzünden
+; açılmıştı. İki eşiği birden sağlayan bant hesaplandı:
+;
+;   çapa      yüzey L   yazı:1   zemin:1
+;   #745927   0.1100     5.67     3.00   (zemin tam sınırda)
+;   #7E612A   0.1315     5.00     3.40   ← SEÇİLEN (bandın ortası)
+;   #86672D   0.1496     4.55     3.74   (yazı tam sınırda)
+;   #8A6A2E   0.1591     4.34     3.91   ✗ eski değer
+;
+; Bandın UCU değil ORTASI seçildi: iki ölçütün ikisinde de pay kalsın
+; diye. Bir ucu seçmek, sonraki küçük bir değişiklikte kapıyı düşürür.
+;
+; ⚠ KADEME SIRASI: `k900` EN KOYU, `k100` EN AÇIK (palet.py KADEME
+; dizisi koyudan açığa gider). İlk yazımda roller ters bağlanmıştı ve
+; zemin ekranın alt yarısını AÇIK GRİ bir levhayla kapladı. Gece
+; oyununda bu hata sessiz değil gürültülüdür — ama yine de bir kez
+; yapıldı; buraya yazılıyor ki ikinci kez yapılmasın.
+;
+; ⚠ `*_koyu` ROLLERİ BU OYUNDA AÇIK TONDUR. Ad "koyu" çünkü depo deseninde
+; bu roller AYDINLIK zeminli oyunlar için doğdu ve "o semantiğin YAZI
+; rengi" demek. Zemin koyu olduğunda yazının güvenli eşi açık tondur;
+; rolün anlamı korunuyor, kademesi tersine dönüyor.
+;
+; ⚠ ARAYÜZ TAMAMLANINCA `python3 tools/qa/palet.py payanda --yaz` yeniden
+; koşturulur ve çapalar ÖLÇÜLEN popülasyondan türetilir. O güne kadar
+; geçerli kaynak budur.
+
+[resource]
+script = ExtResource("1")
+tur_bandi = "koyu"
+hedef_koyu = 0.06
+hedef_acik = 0.30
+rampalar = {"notr": [Color(0.03877, 0.04418, 0.05500, 1), Color(0.11381, 0.12884, 0.15890, 1), Color(0.19118, 0.21505, 0.26279, 1), Color(0.27089, 0.30283, 0.36669, 1), Color(0.35294, 0.39216, 0.47059, 1), Color(0.47557, 0.51803, 0.60294, 1), Color(0.60846, 0.65074, 0.73529, 1), Color(0.75160, 0.79028, 0.86765, 1), Color(0.90500, 0.93667, 1.00000, 1)], "h040": [Color(0.14000, 0.09501, 0.02053, 1), Color(0.32461, 0.22428, 0.05815, 1), Color(0.50922, 0.35807, 0.10780, 1), Color(0.69382, 0.49638, 0.16946, 1), Color(0.87843, 0.63922, 0.24314, 1), Color(0.90882, 0.69969, 0.35343, 1), Color(0.93922, 0.76274, 0.47053, 1), Color(0.96961, 0.82834, 0.59445, 1), Color(1.00000, 0.89652, 0.72518, 1)], "h205": [Color(0.05066, 0.10544, 0.14000, 1), Color(0.11475, 0.22660, 0.29716, 1), Color(0.18650, 0.35073, 0.45431, 1), Color(0.26590, 0.47780, 0.61147, 1), Color(0.35294, 0.60784, 0.76863, 1), Color(0.44878, 0.68038, 0.82647, 1), Color(0.55432, 0.75667, 0.88431, 1), Color(0.66956, 0.83672, 0.94216, 1), Color(0.79449, 0.92051, 1.00000, 1)], "h145": [Color(0.06248, 0.14000, 0.07263, 1), Color(0.13109, 0.28049, 0.15066, 1), Color(0.20565, 0.42098, 0.23384, 1), Color(0.28613, 0.56147, 0.32219, 1), Color(0.37255, 0.70196, 0.41569, 1), Color(0.46857, 0.77647, 0.50889, 1), Color(0.57543, 0.85098, 0.61152, 1), Color(0.69314, 0.92549, 0.72356, 1), Color(0.82168, 1.00000, 0.84503, 1)], "h010": [Color(0.14000, 0.04788, 0.03266, 1), Color(0.31775, 0.11665, 0.08341, 1), Color(0.49549, 0.19434, 0.14456, 1), Color(0.67324, 0.28094, 0.21610, 1), Color(0.85098, 0.37647, 0.29804, 1), Color(0.88824, 0.46972, 0.40054, 1), Color(0.92549, 0.56941, 0.51055, 1), Color(0.96275, 0.67554, 0.62807, 1), Color(1.00000, 0.78811, 0.75309, 1)], "h040b": [Color(0.14000, 0.10198, 0.02987, 1), Color(0.22853, 0.16883, 0.05561, 1), Color(0.31706, 0.23752, 0.08666, 1), Color(0.40559, 0.30804, 0.12303, 1), Color(0.49412, 0.38039, 0.16471, 1), Color(0.62059, 0.49989, 0.27099, 1), Color(0.74706, 0.62842, 0.40341, 1), Color(0.87353, 0.76597, 0.56197, 1), Color(1.00000, 0.91254, 0.74667, 1)]}
+roller = {"zemin": "notr.k900", "zemin_alt": "notr.k800", "panel": "notr.k600", "metin": "notr.k100", "metin_soluk": "notr.k300", "kenar": "notr.k500", "golge": "notr.k900", "metin_perde": "notr.k100", "vurgu": "h040.k500", "vurgu_koyu": "h040.k700", "vurgu_yazi": "h040.k200", "vurgu_acik": "h040.k300", "basari": "h145.k500", "tehlike": "h010.k500", "bilgi": "h205.k500", "tehlike_koyu": "h010.k200", "basari_koyu": "h145.k200", "bilgi_koyu": "h205.k200", "dugme_ikincil": "h040b.k500", "dugme_ikincil_ust": "h040b.k400", "dugme_ikincil_yazi": "notr.k100"}

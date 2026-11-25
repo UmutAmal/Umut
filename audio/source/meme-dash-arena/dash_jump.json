@@ -1,0 +1,10 @@
+{
+  "asset_id": "dash_jump",
+  "game": "meme-dash-arena",
+  "generator": "scripts/generate_audio_placeholders.py",
+  "sample_rate": 22050,
+  "base_frequency": 510.0,
+  "duration_seconds": 0.18,
+  "bend": 140.0,
+  "license_status": "internal_original"
+}

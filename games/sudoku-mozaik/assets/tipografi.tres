@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="Tipografi" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/umuty_engine/scripts/tipografi.gd" id="1"]
+
+; MOZAİK SUDOKU TİPOGRAFİSİ
+; =========================
+; Depo ölçeği korunuyor (sekiz oyunda aynı), iki bilinçli sapma var:
+;
+; · `value` 42 → 46. Bu oyunda "değer" demek RAKAM demek ve rakam oyunun
+;   kendisi. Tuş takımındaki rakamlar ve süre sayacı bu rolü kullanıyor;
+;   bir kademe büyük olması okunurluğu ölçülebilir biçimde artırıyor ve
+;   dokunma hedefine (88 px) hâlâ rahat sığıyor.
+; · `title` 72 → 64. Salon başlığı on iki karonun ÜSTÜNDE duruyor; 72 punto
+;   dikey alanı karolardan çalıyordu. Başlık en büyük öge olmak zorunda
+;   değil — en büyük öge TAHTA.
+;
+; Tahta içindeki rakam puntosu BURADAN GELMEZ: hücre boyuna oranla
+; hesaplanır (bkz. `tahta_view.gd`), çünkü 6×6, 9×9 ve 16×16 aynı ekranda
+; aynı puntoyu kullanamaz.
+
+[resource]
+script = ExtResource("1")
+micro = 18
+caption = 22
+muted = 22
+label = 26
+body = 30
+value = 46
+panel_title = 46
+title = 64
+dokunma_asgari = 88.0
+izgara = 8.0
+satir_sik = 1.15
+satir_genis = 1.4

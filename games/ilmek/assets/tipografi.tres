@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="Tipografi" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/umuty_engine/scripts/tipografi.gd" id="1"]
+
+; İLMEK TİPOGRAFİSİ
+; =================
+; ⚠ BU DOSYA BİR KOPYAYDI VE KÜNYESİ YALAN SÖYLÜYORDU (düzeltildi
+; 2026-11-19). İçinde "MOZAİK SUDOKU TİPOGRAFİSİ" başlığı ve sudoku'nun
+; iki gerekçesi duruyordu: `value` 42→46 "çünkü bu oyunda değer demek
+; RAKAM demek". İlmek'te rakam diye bir içerik YOK — `value` rolü bu
+; oyunda hiç kullanılmıyor. Bir sonraki okuyan, var olmayan bir kararın
+; gerekçesini okuyacaktı. Deponun en pahalı kusur sınıfı budur: sabit
+; doğru, künye yanlış (`umuty-olculmus-karari-bozma`).
+;
+; Depo ölçeği (sekiz oyunda ortak) korunuyor. TEK sapma:
+;
+; · `title` 72 → 64. Salon başlığı tezgâhın ÜSTÜNDE duruyor ve ekranın en
+;   büyük ögesi TAHTA olmalı — oyunun kapak resmi dokumanın kendisi.
+;   72 punto, 8×8 tezgâhın dikey alanından çalıyordu.
+;
+; · `value` 42'de BIRAKILDI (depo ölçeği). Bu oyunda o rol kullanılmıyor;
+;   sudoku'nun 46'sını taşımak sahte bir karar olurdu.
+;
+; Tahtadaki hücre boyu BURADAN GELMEZ: ızgara kenarına oranla hesaplanır
+; (bkz. `tahta_view.gd::_olcuyu_kur`), çünkü 7×7, 8×8 ve 9×9 aynı ekranda
+; aynı ölçüyü kullanamaz (GDD §5, zorluk kaldıracı).
+
+[resource]
+script = ExtResource("1")
+micro = 18
+caption = 22
+muted = 22
+label = 26
+body = 30
+value = 42
+panel_title = 46
+title = 64
+dokunma_asgari = 88.0
+izgara = 8.0
+satir_sik = 1.15
+satir_genis = 1.4

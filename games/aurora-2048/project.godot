@@ -1,0 +1,77 @@
+; Aurora 2048 — premium aurora-glass take on 2048 (Umuty, Opus-built).
+; Mechanics are simple on purpose; every gram of effort goes to visuals + feel.
+config_version=5
+
+[application]
+
+config/name="Aurora 2048"
+; SÜRÜM: diğer beş projede tanımlıydı, burada EKSİKTİ. Dışa aktarım sürüm
+; kodu/adı bunu okuyor ve boş kalınca mağaza yüklemesi tutarsız oluyordu.
+config/version="1.0.0"
+config/description="Aurora-glass 2048: frosted jewel tiles, flowing aurora, buttery merges. Original visual identity."
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.6")
+config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0.000000, 0.000000, 0.000000, 1)
+boot_splash/image="res://assets/branding/acilis.png"
+boot_splash/fullsize=false
+boot_splash/use_filter=true
+
+[autoload]
+
+Save="*res://addons/aurora_core/autoload/save.gd"
+Loc="*res://scripts/systems/loc.gd"
+
+[audio]
+
+; KARMA HİYERARŞİSİ (2026-10-22). Öncesinde hiçbir oyunda
+; default_bus_layout.tres YOKTU; her oyun çalışma anında yalnız iki bus
+; kuruyordu (Master, SFX/Music) — ducking yok, limiter yok.
+; Ölçüldü: card-royale casino sesleri hedefin 8 LU altında ama 25 dosyanın
+; 24'ü −1 dBTP tavanına 0,3 dB'den yakın; transient ağırlıklı oldukları için
+; DOSYA düzeyinde yükseltilemezler (limitleme tıkı ezer). Bus kazancı
+; transienti ezmeden kategoriyi yükseltir; tavanı Master limiter korur.
+; Düzen tools/qa/bus.py ile ÖLÇÜMDEN üretilir — elle düzenlenmez.
+buses/default_bus_layout="res://default_bus_layout.tres"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+
+; TEK UI STİL KAYNAĞI (2026-10-31). Öncesinde aurora'da Theme kaynağı YOKTU
+; ve `tools/qa/tema.py --kapi` onu "tema.tres YOK · 164 override" ile
+; depodaki en kötü üç oyundan biri olarak sayıyordu. Dosya
+; `tools/qa/tema.py aurora-2048 --yaz` ile palet.tres + tipografi.tres'ten
+; ÜRETİLİR — elle düzenlenmez, yeniden üretilir.
+;
+; ⚠ TUZAK — BU TEMA AURORA'NIN RENGİNİ TAŞIMIYOR, ÖLÇÜLDÜ:
+;     üretilen       Panel #FFFFFF · Label #202020 · Button #F5A623 (turuncu)
+;     Aurora-Glass   panel (0.11,0.09,0.20,0.97) · metin #EBDCFF · düğme mor
+; Sebep üretici değil KAYNAK: `assets/palet.tres` içindeki `roller` eşlemesi
+; sekiz oyunda da aynı NÖTR aileye bakıyor (panel→notr.k100 = beyaz),
+; oyunun kendi mor rampası (h240/h260) yalnız "bilgi" rolünde kullanılıyor.
+; Ölçüm: `python3 tools/qa/palet.py aurora-2048` → ANLAMSAL ROLLER tablosu.
+;
+; SONUÇ: kayıt GÜVENLİ ama override'lar BU TEMAYA TAŞINAMAZ. Güvenli olması
+; tesadüf değil, denetlendi: ekrana çıkan her Control (14 Panel · 6 Button ·
+; 30 Label · 1 HSlider) temanın verdiği girdiyi KENDİ override'ıyla eziyor.
+; Tek istisna `addons/.../ad_bus.gd` yer tutucu etiketiydi — Godot
+; varsayılanı (beyaz) ile çiziliyordu, tema onu #202020 yapıp neredeyse
+; siyah perdede GÖRÜNMEZ kılardı; o yüzden orada açık renk override edildi.
+; Override'ları gerçekten sökmek için önce palet rollerinin Aurora-Glass'ı
+; göstermesi gerekiyor (tools/qa/palet.py — bu oturumun kapsamı dışında).
+theme/custom="res://assets/tema.tres"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+gl_compatibility/driver.android="opengl3"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.035, 0.03, 0.075, 1)

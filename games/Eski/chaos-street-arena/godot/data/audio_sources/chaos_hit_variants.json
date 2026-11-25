@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "asset_id": "chaos_hit_variants",
+  "generator": "scripts/generate_sfx_variants.py",
+  "sample_rate": 24000,
+  "license_status": "internal_original",
+  "base_frequency": 420.0,
+  "duration_seconds": 0.11,
+  "bend": 190.0,
+  "synthesis_profile": "tone",
+  "variants": [
+    {
+      "variant_id": "chaos_hit_v01",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_hit/chaos_hit_v01.wav"
+    },
+    {
+      "variant_id": "chaos_hit_v02",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_hit/chaos_hit_v02.wav"
+    },
+    {
+      "variant_id": "chaos_hit_v03",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_hit/chaos_hit_v03.wav"
+    }
+  ]
+}

@@ -1,0 +1,1544 @@
+[
+ {
+  "bolge": 0,
+  "sira": 0,
+  "t": "KÖŞEDEKİ DÜKKÂN",
+  "l": [
+   "BİBO: Nine'min eski dükkânı... tozlu ama sıcacık.",
+   "KOKO: Hoş geldin komşu! Fırından ilk ekmek benden.",
+   "BİBO: Bu tezgah yeniden dolacak, söz!"
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 1,
+  "t": "İLK MÜŞTERİ",
+  "l": [
+   "NİNE: Nine'ni tanırdım. Elinde altın vardı, tarif defterinde sırlar...",
+   "BİBO: Tarif defteri mi?",
+   "NİNE: Hı hı. Ama nereye sakladığını kimse bilmez."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 2,
+  "t": "POSTACI PIXEL",
+  "l": [
+   "PIXEL: Sana bir koli var! Gönderen... yazmıyor?",
+   "BİBO: İçinden fide saksısı çıktı. Ve bir not: 'Toprağa sor.'",
+   "KOKO: Nine'nin el yazısı bu!"
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 3,
+  "t": "MUHTARIN ZİYARETİ",
+  "l": [
+   "MUHTAR: Pazar yeri kuruyor bu mahalle. Dükkânın umut oldu.",
+   "BİBO: Hafta sonu tezgahı süslerim!",
+   "MUHTAR: Aferin. Nine'n de böyle derdi."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 4,
+  "t": "TOPRAĞA SOR",
+  "l": [
+   "BİBO: Saksıdan bir anahtar çıktı!",
+   "NİNE: Küçük anahtar, küçük kilit... fırının arkasına bak.",
+   "KOKO: Benim fırının mı?!"
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 5,
+  "t": "FIRININ SIRRI",
+  "l": [
+   "KOKO: Tuğlanın arkasında bir çekmece varmış, hiç fark etmemişim!",
+   "BİBO: İçinde bir sayfa: 'Gül reçeli — sayfa 12.'",
+   "NİNE: Defter parça parça saklanmış. Devam et."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 6,
+  "t": "PAZAR SABAHI",
+  "l": [
+   "MUHTAR: İlk pazar günün! Bütün kasaba burada.",
+   "KOKO: Tezgah bayraklarını ben astım!",
+   "BİBO: Bugün herkese güler yüz, taze ürün!"
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 7,
+  "t": "GİZEMLİ SİPARİŞ",
+  "l": [
+   "PIXEL: Bir sipariş notu: 'Orkide + fener + ananas. İmza: G.T.'",
+   "BİBO: G.T. kim?",
+   "NİNE: (gülümser) Sabırlı ol evlat."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 8,
+  "t": "VİTRİN GÜNÜ",
+  "l": [
+   "KOKO: Vitrine tente yakışır, kırmızı-beyaz!",
+   "BİBO: Nine'nin sevdiği renkler...",
+   "KOKO: Biliyorum. Ondan seçtim."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 9,
+  "t": "YAĞMURLU AKŞAM",
+  "l": [
+   "NİNE: Yağmurda dükkân en güzel kokar. Ahşap, reçel, biraz da hatıra.",
+   "BİBO: Nine'mi çok mu severdiniz?",
+   "NİNE: Herkes severdi. O, kasabanın kalbiydi."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 10,
+  "t": "SAYFA SAYFA",
+  "l": [
+   "BİBO: Halının altından bir sayfa daha! 'Lavanta şurubu — sayfa 3.'",
+   "PIXEL: Defter yavaş yavaş tamamlanıyor!",
+   "BİBO: Altı sayfa oldu. Kalan on dört..."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 11,
+  "t": "ÇIRAK",
+  "l": [
+   "KOKO: Kuzenim Fıstık yardım etmek istiyor, alır mısın?",
+   "BİBO: Elbette! Sepet taşıyacak birine ihtiyacım vardı.",
+   "FISTIK: Ben... ben çok çalışırım!"
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 12,
+  "t": "ESKİ FOTOĞRAF",
+  "l": [
+   "PIXEL: Koli dibinde bir fotoğraf: genç Nine'n... yanında MUHTAR?!",
+   "MUHTAR: (kızarır) Eski dostlar işte...",
+   "NİNE: (kıkırdar) Eski 'dostlar', tabii."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 13,
+  "t": "SOKAK TABELASI",
+  "l": [
+   "MUHTAR: Kasaba meclisi karar aldı: sokağa tabela — 'BİBO MARKET SOKAĞI'.",
+   "BİBO: Bizim sokak mı?!",
+   "KOKO: Sizin sokak. Hak ettin."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 14,
+  "t": "G.T. KİM?",
+  "l": [
+   "BİBO: Yine aynı imza: G.T. Ve bir not: 'Defterin kalbi bahçede.'",
+   "NİNE: Bahçe... dükkânın arkasındaki mi?",
+   "PIXEL: Orası yıllardır kilitli!"
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 15,
+  "t": "BAHÇE KAPISI",
+  "l": [
+   "FISTIK: Anahtarcı amca kapıyı açtı!!",
+   "BİBO: Kupkuru bir bahçe... ama ortada taze bir gül fidanı?",
+   "NİNE: Biri buraya bakıyormuş demek."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 16,
+  "t": "GÜLÜN ALTINDA",
+  "l": [
+   "BİBO: Fidanın dibinde teneke bir kutu. İçinde... defterin kapağı!",
+   "KOKO: 'Gülnur Teyze'nin Tarifleri' yazıyor!",
+   "BİBO: G.T. ... Nine'min adı."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 17,
+  "t": "SON SAYFA",
+  "l": [
+   "NİNE: Son sayfayı ben saklıyordum. Bana emanet etmişti.",
+   "BİBO: Siz... Nine'min en yakın arkadaşısınız.",
+   "NİNE: 'Dükkânı yeniden açan, defteri hak eder' demişti. Al bakalım."
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 18,
+  "t": "DEFTER TAMAM",
+  "l": [
+   "BİBO: Yirmi tarif, yirmi hatıra. Hepsi burada.",
+   "MUHTAR: Yarın kasaba şenliği. Tarifler menüde olsun mu?",
+   "HERKES: OLSUN!!"
+  ]
+ },
+ {
+  "bolge": 0,
+  "sira": 19,
+  "t": "ŞENLİK GÜNÜ",
+  "l": [
+   "KOKO: Bütün kasaba dükkânın önünde!",
+   "NİNE: Gülnur da görüyor bunu, eminim.",
+   "BİBO: Bu dükkân artık hepimizin. — SON (ve yeni bir başlangıç)"
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 20,
+  "t": "TEZGÂH DIŞARI TAŞIYOR",
+  "l": [
+   "BİBO: Dükkâna sığmıyoruz artık. Kaldırıma bir tezgâh kursam?",
+   "MUHTAR: Kur bakalım. Ama sabah altıda açacaksın, manavlık şaka değil."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 21,
+  "t": "DEDE TOHUM",
+  "l": [
+   "DEDE TOHUM: Sen Zeynep'in torunu musun?",
+   "BİBO: Nine'mi tanıyor muydunuz?",
+   "DEDE TOHUM: Tanımak mı? Bu kasabada ne ekildiyse önce ona sorulurdu."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 22,
+  "t": "İLK KASA",
+  "l": [
+   "DEDE TOHUM: Al bakalım. İlk kasan benden olsun.",
+   "BİBO: Karşılığında ne vereyim?",
+   "DEDE TOHUM: Sat da gör. Karşılığı kendiliğinden gelir."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 23,
+  "t": "SABAH ALTI",
+  "l": [
+   "BİBO: Hayatımda bu kadar erken kalkmamıştım.",
+   "KOKO: Fırıncılar dörtte kalkar. Şımarma."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 24,
+  "t": "ÇÜRÜK ELMA",
+  "l": [
+   "BİBO: Kasanın dibindekiler çürümüş.",
+   "DEDE TOHUM: Alttakini üste koyacaksın. Her sabah. Bu işin tek sırrı bu."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 25,
+  "t": "TERAZİ",
+  "l": [
+   "PIXEL: Bu terazi çok eski. Ninenden mi kaldı?",
+   "BİBO: Altında bir kazıma var: 'Z + D, 1971'.",
+   "DEDE TOHUM: ...Onu görmeyeli elli yıl oldu."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 26,
+  "t": "TOHUM PAKETİ",
+  "l": [
+   "DEDE TOHUM: Nine'n bana bir paket bırakmıştı. Açmadım, çünkü sana aitti.",
+   "BİBO: İçinden tohum değil, KATLANMIŞ BİR SAYFA çıktı."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 27,
+  "t": "İLK SAYFA",
+  "l": [
+   "BİBO: 'Domates çorbası. Ateşi kısacaksın. Acele eden çorba tuzlanır.'",
+   "KOKO: Bu onun el yazısı!",
+   "BİBO: Demek defter gerçekten var."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 28,
+  "t": "SAYFA NUMARASI",
+  "l": [
+   "BİBO: Köşesinde bir sayı var: 'sf. 14'.",
+   "PIXEL: On dördüncü sayfa. Peki diğer on üçü nerede?",
+   "BİBO: İşte asıl soru bu."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 29,
+  "t": "SERA",
+  "l": [
+   "DEDE TOHUM: Arkada boş bir sera var. İstersen senin olsun.",
+   "BİBO: Neden bana bu kadar iyi davranıyorsunuz?",
+   "DEDE TOHUM: İyilik değil bu. Borç ödüyorum."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 30,
+  "t": "İLK HASAT",
+  "l": [
+   "BİBO: Seradan ilk domatesler çıktı!",
+   "KOKO: Tadına baktım... Bibo, bu tam onun domatesi."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 31,
+  "t": "KOMŞU KAVGASI",
+  "l": [
+   "NİNE: Manav açtın diye pazarcı Halil küsmüş.",
+   "BİBO: Ben kimsenin ekmeğiyle oynamak istemem.",
+   "NİNE: O zaman git konuş. Küslük tezgâhta çözülmez, sofrada çözülür."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 32,
+  "t": "HALİL'İN TEZGÂHI",
+  "l": [
+   "BİBO: Halil abi, benim mevsimlik almam, sizin kışlığınız. Bölüşelim mi?",
+   "HALİL: ...Sen gerçekten Zeynep'in torunusun."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 33,
+  "t": "PAZARTESİ SESSİZLİĞİ",
+  "l": [
+   "BİBO: Pazartesileri kimse gelmiyor.",
+   "DEDE TOHUM: Gelmez. Pazartesi sen dinlenirsin, tezgâh değil."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 34,
+  "t": "YAĞMUR",
+  "l": [
+   "PIXEL: Tezgâhın üstü açık, her şey ıslandı!",
+   "BİBO: Muşamba lazım.",
+   "KOKO: Fırının arkasında bir tane var. Nine'nden kalma."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 35,
+  "t": "MUŞAMBANIN ALTINDA",
+  "l": [
+   "BİBO: Muşambaya bir şey dikilmiş... bir cep!",
+   "BİBO: İçinde bir sayfa daha. 'sf. 3'."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 36,
+  "t": "İKİ SAYFA",
+  "l": [
+   "BİBO: Üçüncü ve on dördüncü sayfa. Aralarında on sayfa var.",
+   "PIXEL: Yani defter parçalanmış. Ya da... dağıtılmış."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 37,
+  "t": "DEDE TOHUM'UN İTİRAFI",
+  "l": [
+   "DEDE TOHUM: Zeynep bana bir şey söyletmişti. Sırası gelince söyleyecektim.",
+   "BİBO: Sırası geldi mi?",
+   "DEDE TOHUM: Henüz değil. Ama yaklaşıyorsun."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 38,
+  "t": "MANAV DOLDU",
+  "l": [
+   "MUHTAR: Kaldırım tezgâhı kasabanın en kalabalık yeri oldu.",
+   "BİBO: Nine'm görseydi ne derdi acaba?",
+   "NİNE: 'Alttakini üste koy' derdi. Başka bir şey demezdi."
+  ]
+ },
+ {
+  "bolge": 1,
+  "sira": 39,
+  "t": "SONRAKİ KAPI",
+  "l": [
+   "KOKO: Bibo, fırında konuşmamız gereken bir şey var.",
+   "BİBO: Ne oldu?",
+   "KOKO: Tuğlanın arkasındaki çekmece... bir tane değilmiş."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 40,
+  "t": "İKİNCİ ÇEKMECE",
+  "l": [
+   "KOKO: Tuğlaları saydım. Fırının arkasında ikinci bir boşluk var.",
+   "BİBO: Açalım mı?",
+   "KOKO: Açarsak fırın soğur. Bir günlük ekmek gider.",
+   "BİBO: Aç."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 41,
+  "t": "MAYIS",
+  "l": [
+   "MAYIS: Merhaba! Çıraklık için gelmiştim, ama duvar yıkıyorsunuz galiba.",
+   "KOKO: Tam zamanında geldin evlat. Tut şu keskiyi."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 42,
+  "t": "ALTI SAYFA",
+  "l": [
+   "BİBO: Altı sayfa! Ama... bunlar okunmuyor.",
+   "MAYIS: Harfler var ama kelime yok. Şifreli bu."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 43,
+  "t": "MAYIS'IN GÖZÜ",
+  "l": [
+   "MAYIS: Her sayfanın altında bir sayı var. 2, 5, 5, 3, 8...",
+   "KOKO: Bu çocuk on beş dakikada benim on beş yılda göremediğimi gördü."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 44,
+  "t": "FIRIN SOĞUDU",
+  "l": [
+   "KOKO: Bir günlük ekmeğimiz gitti.",
+   "BİBO: Zararını karşılarım.",
+   "KOKO: Karşılamazsın. Ortak olursun."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 45,
+  "t": "ORTAKLIK",
+  "l": [
+   "KOKO: Fırın benim, un senin, emek Mayıs'ın. Üçe bölüşürüz.",
+   "MAYIS: Ben daha ilk günümdeyim!",
+   "KOKO: Öyleyse ilk günü iyi geçir."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 46,
+  "t": "MAYA",
+  "l": [
+   "KOKO: Bu maya kırk yaşında. Nine'n vermişti.",
+   "BİBO: Kırk yıl nasıl yaşar bir maya?",
+   "KOKO: Her gün beslersen yaşar. İnsan gibi."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 47,
+  "t": "İLK EKMEĞİM",
+  "l": [
+   "MAYIS: Bibo abi, ilk ekmeğim çıktı!",
+   "BİBO: Biraz yanmış.",
+   "MAYIS: Yanmış tarafını ben yerim."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 48,
+  "t": "SAYILAR",
+  "l": [
+   "BİBO: 2, 5, 5, 3, 8, 1. Bir anahtar bu.",
+   "PIXEL: Belki sayfa numaraları?",
+   "MAYIS: Ya da harf sırası. Ama hangi kelimenin?"
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 49,
+  "t": "KOKO'NUN HATIRASI",
+  "l": [
+   "KOKO: Zeynep bir keresinde demişti ki: 'Bir tarifi saklamak, onu öldürmektir.'",
+   "BİBO: O zaman neden şifrelemiş?"
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 50,
+  "t": "GECE VARDİYASI",
+  "l": [
+   "MAYIS: Bütün gece uğraştım. Çözemedim.",
+   "BİBO: Uyu biraz.",
+   "MAYIS: Uyuyamam. İlk defa bir işin parçasıyım."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 51,
+  "t": "UN KAVGASI",
+  "l": [
+   "KOKO: Değirmenci fiyatı iki katına çıkardı.",
+   "BİBO: Dede Tohum'un buğdayı var.",
+   "KOKO: O buğday ekmeklik değil ki.",
+   "BİBO: Deneyelim."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 52,
+  "t": "KÖY BUĞDAYI",
+  "l": [
+   "MAYIS: Hamur tutmuyor... ama kokusu bambaşka.",
+   "KOKO: Kırk yıldır bu kokuyu aramıştım."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 53,
+  "t": "MÜŞTERİ KUYRUĞU",
+  "l": [
+   "MUHTAR: Fırının önünde kuyruk var. Kasabada böyle şey görülmedi.",
+   "KOKO: Ekmek aynı ekmek. Değişen buğday."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 54,
+  "t": "YEDİNCİ SAYFA",
+  "l": [
+   "BİBO: Un çuvalının dibinden bir sayfa daha çıktı. 'sf. 7'.",
+   "MAYIS: Bu şifresiz! Okunuyor!"
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 55,
+  "t": "YEDİNCİ SAYFA — METİN",
+  "l": [
+   "BİBO: 'Yanık tarafını sen ye. Müşteriye güzelini ver.'",
+   "MAYIS: ...Bunu ben dün söylemiştim."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 56,
+  "t": "TESADÜF DEĞİL",
+  "l": [
+   "KOKO: Bibo, bu defter tarif defteri değil.",
+   "BİBO: Ya ne?",
+   "KOKO: Bilmiyorum. Ama tariflerden fazlası var içinde."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 57,
+  "t": "MAYIS'IN SORUSU",
+  "l": [
+   "MAYIS: Nine'niz beni tanımıyordu ki. Nasıl benim sözümü yazmış?",
+   "BİBO: Yazmamış. Aynı şeyi öğrenen herkes aynı sözü söylüyor."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 58,
+  "t": "FIRIN ISINDI",
+  "l": [
+   "KOKO: Fırın yeniden yandı. Bu sefer daha iyi çekiyor.",
+   "BİBO: Duvarı açtığımız için mi?",
+   "KOKO: Hava akımı. Bazen bir şeyi açmak gerekiyor."
+  ]
+ },
+ {
+  "bolge": 2,
+  "sira": 59,
+  "t": "KARŞIDAKİ DÜKKÂN",
+  "l": [
+   "PIXEL: Karşıya birisi taşınıyor. Kocaman bir ızgara indirdiler.",
+   "KOKO: Eyvah.",
+   "BİBO: Ne oldu?",
+   "KOKO: Şef Ateş geldi."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 60,
+  "t": "ŞEF ATEŞ",
+  "l": [
+   "ŞEF ATEŞ: On yıl büyük şehirde çalıştım. Burada üç ayda kral olurum.",
+   "BİBO: Hoş geldiniz demeye gelmiştim.",
+   "ŞEF ATEŞ: Ben rakibime hoş geldin demem."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 61,
+  "t": "KUYRUK KARŞIYA GEÇTİ",
+  "l": [
+   "MAYIS: Bibo abi, bizim kuyruk karşıya geçti.",
+   "KOKO: Et kokusu ekmek kokusunu bastırır. Bu kadar basit."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 62,
+  "t": "BİZ DE IZGARA KURALIM",
+  "l": [
+   "BİBO: Arkaya bir ızgara kurabilir miyiz?",
+   "KOKO: Kurabiliriz. Ama onun gibi yaparsak onun kopyası oluruz."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 63,
+  "t": "KÖMÜR",
+  "l": [
+   "DEDE TOHUM: Meşe kömürü ver diyorlar. Ben asma çubuğu yakarım.",
+   "BİBO: Fark eder mi?",
+   "DEDE TOHUM: Bir dene de gör."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 64,
+  "t": "İLK KÖFTE",
+  "l": [
+   "MAYIS: Kömürden başka bir koku geliyor!",
+   "NİNE: Bu kokuyu biliyorum. Zeynep pazar sabahları böyle yakardı."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 65,
+  "t": "ŞEF ATEŞ'İN ZİYARETİ",
+  "l": [
+   "ŞEF ATEŞ: Ne yakıyorsunuz siz?",
+   "BİBO: Asma çubuğu.",
+   "ŞEF ATEŞ: ...Bunu büyük şehirde bin liraya satıyorlar."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 66,
+  "t": "TEKLİF",
+  "l": [
+   "ŞEF ATEŞ: Tarifini satın alayım.",
+   "BİBO: Tarif değil ki bu. Sadece asma çubuğu.",
+   "ŞEF ATEŞ: Her şeyin bir fiyatı vardır.",
+   "BİBO: Olmayanı da vardır."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 67,
+  "t": "YANGIN",
+  "l": [
+   "PIXEL: KARŞIDA YANGIN VAR!",
+   "KOKO: Su! Herkes su taşısın!"
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 68,
+  "t": "SÖNDÜRME",
+  "l": [
+   "BİBO: Şef, iyi misiniz?",
+   "ŞEF ATEŞ: Dükkânım... on yıllık birikimim...",
+   "BİBO: Bu gece bizde kalırsınız."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 69,
+  "t": "SABAH",
+  "l": [
+   "ŞEF ATEŞ: Neden yardım ettiniz? Ben size hoş geldin bile demedim.",
+   "KOKO: Bu kasabada komşu yanarken kimse ekmek yemez."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 70,
+  "t": "YANIK SAYFALAR",
+  "l": [
+   "ŞEF ATEŞ: Enkazda bunlar vardı. Benim değiller.",
+   "BİBO: Bunlar... nine'min sayfaları! Kenarları yanmış.",
+   "ŞEF ATEŞ: Dükkânı satın aldığımda tavan arasındaydılar."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 71,
+  "t": "DÖRT SAYFA DAHA",
+  "l": [
+   "MAYIS: sf. 9, 11, 12, 15. Yanık ama okunuyor.",
+   "BİBO: Onlar da şifreli."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 72,
+  "t": "ŞEF ATEŞ KALIYOR",
+  "l": [
+   "ŞEF ATEŞ: Gidecek yerim yok. Izgaranızın başına geçebilir miyim?",
+   "KOKO: Ortaklık dörde bölünür o zaman.",
+   "ŞEF ATEŞ: Ben pay istemiyorum. Sadece ateş istiyorum."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 73,
+  "t": "İKİ USTA",
+  "l": [
+   "ŞEF ATEŞ: Sen etin suyunu kaçırıyorsun.",
+   "KOKO: Sen hamurun havasını kaçırıyorsun.",
+   "MAYIS: İkiniz de haklısınız ve ikiniz de sinir bozucusunuz."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 74,
+  "t": "MARİNE",
+  "l": [
+   "ŞEF ATEŞ: Nine'nizin marinesini denedim. Sirke yok, nar ekşisi yok.",
+   "BİBO: Ne var peki?",
+   "ŞEF ATEŞ: Sabır. Sadece sabır."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 75,
+  "t": "BÜYÜK ŞEHİRDEN MEKTUP",
+  "l": [
+   "PIXEL: Şef'e bir mektup var. Eski restoranından.",
+   "ŞEF ATEŞ: Geri çağırıyorlar. Baş şef olarak."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 76,
+  "t": "KARAR",
+  "l": [
+   "BİBO: Gitmelisiniz. Böyle bir teklif ikinci kez gelmez.",
+   "ŞEF ATEŞ: Gelmez. Ama burada bir şey öğreniyorum ve o da ikinci kez gelmez."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 77,
+  "t": "MEKTUBA CEVAP",
+  "l": [
+   "ŞEF ATEŞ: Yazdım: 'Teşekkür ederim, ben kendi ateşimi buldum.'",
+   "MAYIS: Bu bir tarif gibi konuştunuz.",
+   "ŞEF ATEŞ: Sus da kömürü çevir."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 78,
+  "t": "ONBİR SAYFA",
+  "l": [
+   "BİBO: Elimizde on bir sayfa var. Yedisi şifreli.",
+   "MAYIS: Anahtar hâlâ yok."
+  ]
+ },
+ {
+  "bolge": 3,
+  "sira": 79,
+  "t": "LİMANA GEMİ GELDİ",
+  "l": [
+   "PIXEL: Limana bir gemi yanaştı. Kaptan seni soruyormuş.",
+   "BİBO: Beni mi? Ben hayatımda denize gitmedim.",
+   "PIXEL: Kaptan öyle demiyor."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 80,
+  "t": "KAPTAN DENİZ",
+  "l": [
+   "KAPTAN DENİZ: Zeynep'in torunu sen misin?",
+   "BİBO: Nine'mi herkes tanıyor galiba.",
+   "KAPTAN DENİZ: Herkes değil. Ben onunla üç kez denize açıldım."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 81,
+  "t": "İNANMIYORUM",
+  "l": [
+   "BİBO: Nine'm kasabadan hiç çıkmadı ki.",
+   "KAPTAN DENİZ: Sana öyle demiş. Bana da 'torunuma söyleme' demişti."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 82,
+  "t": "GEMİDEKİ SANDIK",
+  "l": [
+   "KAPTAN DENİZ: Bu sandığı otuz yıldır taşıyorum. Onundu.",
+   "BİBO: Neden şimdi getirdiniz?",
+   "KAPTAN DENİZ: 'Dükkânı açtığında getir' demişti."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 83,
+  "t": "SANDIĞIN İÇİ",
+  "l": [
+   "BİBO: Baharatlar... hiç görmediğim baharatlar.",
+   "MAYIS: Ve bir defter kapağı! Ama içi boş."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 84,
+  "t": "BOŞ KAPAK",
+  "l": [
+   "BİBO: Demek defterin kapağı buradaymış.",
+   "KOKO: Kapak var, sayfalar dağınık. Bu tesadüf olamaz."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 85,
+  "t": "UZAK TARİFLER",
+  "l": [
+   "KAPTAN DENİZ: Bu balığı doğuda böyle keserler.",
+   "ŞEF ATEŞ: Ben on yıl büyük şehirde bunu öğrenemedim."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 86,
+  "t": "PİRİNÇ",
+  "l": [
+   "KAPTAN DENİZ: Pirinci yıkamayacaksın. Nişastası tutkaldır.",
+   "MAYIS: Ama annem hep yıkardı.",
+   "KAPTAN DENİZ: Annen pilav yapıyordu. Biz top yapıyoruz."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 87,
+  "t": "İLK SUŞİ",
+  "l": [
+   "MUHTAR: Bu ne şimdi? Çiğ balık mı?",
+   "BİBO: Bir tadın.",
+   "MUHTAR: ...Bunu kasabaya nasıl anlatacağız?"
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 88,
+  "t": "KASABANIN TEPKİSİ",
+  "l": [
+   "NİNE: Millet 'Bibo çiğ balık satıyor' diye konuşuyor.",
+   "BİBO: Ne yapayım?",
+   "NİNE: Bedava dağıt. Korku ancak tadılınca geçer."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 89,
+  "t": "BEDAVA GÜN",
+  "l": [
+   "KOKO: Bütün kasaba geldi.",
+   "ŞEF ATEŞ: Bedava olduğu için geldiler.",
+   "KOKO: Ama ikinci kez parayla gelecekler."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 90,
+  "t": "BUHAR",
+  "l": [
+   "KAPTAN DENİZ: Buharda pişen yemek yalan söylemez.",
+   "BİBO: Nasıl yani?",
+   "KAPTAN DENİZ: Yağ hatayı saklar. Buhar saklamaz."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 91,
+  "t": "DENİZ'İN ANISI",
+  "l": [
+   "KAPTAN DENİZ: Zeynep bir limanda bir aşçıdan tarif istemişti.",
+   "BİBO: Vermiş mi?",
+   "KAPTAN DENİZ: Vermemiş. Zeynep de üç gün onun mutfağında bulaşık yıkamış."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 92,
+  "t": "ÜÇ GÜN",
+  "l": [
+   "BİBO: Üç gün bulaşık mı?",
+   "KAPTAN DENİZ: Dördüncü gün adam tarifi kendisi anlatmış. 'Sen artık misafir değilsin' demiş."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 93,
+  "t": "İKİ SAYFA DAHA",
+  "l": [
+   "MAYIS: Sandığın astarında iki sayfa var! sf. 1 ve sf. 2.",
+   "BİBO: Başlangıç sayfaları. Bunlar şifresiz."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 94,
+  "t": "BİRİNCİ SAYFA",
+  "l": [
+   "BİBO: 'Bu defter benim değil. Okuyanın.'",
+   "KOKO: ...Zeynep."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 95,
+  "t": "İKİNCİ SAYFA",
+  "l": [
+   "BİBO: 'Şifreyi çözemezsen kimseye sorma. Birlikte otur, kahve iç, konuş. Cevap konuşmanın içinde.'",
+   "MAYIS: Bu bir ipucu mu, öğüt mü?",
+   "BİBO: Galiba ikisi de."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 96,
+  "t": "KAHVE",
+  "l": [
+   "ŞEF ATEŞ: Kasabada doğru dürüst kahve yapan yok.",
+   "KAPTAN DENİZ: Limanda bir kız var. Su. Ondan iyisi yok."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 97,
+  "t": "DAVET",
+  "l": [
+   "BİBO: Su'yu davet edelim.",
+   "PIXEL: Mektubu ben götürürüm. Postacıyım sonuçta."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 98,
+  "t": "KAPTAN GİDİYOR",
+  "l": [
+   "KAPTAN DENİZ: Gemi kalkıyor. Ama her mevsim uğrarım.",
+   "BİBO: Nine'm için teşekkür ederim.",
+   "KAPTAN DENİZ: Ona sen teşekkür etme. Sen devam et."
+  ]
+ },
+ {
+  "bolge": 4,
+  "sira": 99,
+  "t": "ONÜÇ SAYFA",
+  "l": [
+   "BİBO: On üç sayfa oldu. Kapak da elimizde.",
+   "MAYIS: Yedisi hâlâ şifreli.",
+   "BİBO: Ve bir kahvecimiz geliyor."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 100,
+  "t": "BARİSTA SU",
+  "l": [
+   "SU: Mektubunuzu aldım. Ama bir şartım var.",
+   "BİBO: Nedir?",
+   "SU: Kimse bana ne yapacağımı söylemeyecek."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 101,
+  "t": "ÜST KAT",
+  "l": [
+   "SU: Dükkânın üstü boş. Orayı istiyorum.",
+   "MUHTAR: Orası depo.",
+   "SU: Artık değil."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 102,
+  "t": "İLK KAHVE",
+  "l": [
+   "ŞEF ATEŞ: Ben kahveden anlarım.",
+   "SU: Anlamıyorsunuz. Bir yudum alın, sonra konuşun.",
+   "ŞEF ATEŞ: ...Özür dilerim."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 103,
+  "t": "SESSİZLİK KURALI",
+  "l": [
+   "SU: İlk yudumda konuşulmaz.",
+   "MAYIS: Neden?",
+   "SU: Çünkü ilk yudum senin, ikincisi sohbetin."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 104,
+  "t": "ÜST KAT DOLDU",
+  "l": [
+   "PIXEL: Yukarısı tıklım tıklım. İnsanlar saatlerce oturuyor.",
+   "KOKO: Oturup ne yapıyorlar?",
+   "PIXEL: Konuşuyorlar. Sadece konuşuyorlar."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 105,
+  "t": "İKİNCİ SAYFA'NIN ANLAMI",
+  "l": [
+   "BİBO: Nine 'birlikte otur, kahve iç, konuş' demişti.",
+   "SU: Şifreyi masaya koyun."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 106,
+  "t": "MASADAKİ SAYFALAR",
+  "l": [
+   "SU: Yedi sayfa, yedi sayı: 2, 5, 5, 3, 8, 1, 4.",
+   "MAYIS: Denemediğimiz kalmadı."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 107,
+  "t": "SU'NUN SORUSU",
+  "l": [
+   "SU: Nine'niz neyi severdi?",
+   "BİBO: ...Ne alaka?",
+   "SU: Şifreyi kuran insan, şifreyi sevdiği şeyden kurar."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 108,
+  "t": "KOKO HATIRLIYOR",
+  "l": [
+   "KOKO: Zeynep'in bir sözü vardı. Her sabah söylerdi.",
+   "BİBO: Neydi?",
+   "KOKO: 'Bir sofra kurmak için önce bir sandalye çekeceksin.'"
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 109,
+  "t": "SAYMAK",
+  "l": [
+   "MAYIS: BİR-SOF-RA... İkinci harf 'İ'. Beşinci harf...",
+   "SU: Sayıları harf sırası olarak okuyun."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 110,
+  "t": "ŞİFRE ÇÖZÜLDÜ",
+  "l": [
+   "MAYIS: ÇÖZÜLDÜ! Anahtar o cümle!",
+   "BİBO: Nine'm şifresini her sabah yüksek sesle söylemiş.",
+   "KOKO: Ve hiçbirimiz duymamışız."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 111,
+  "t": "YEDİ SAYFA AÇILIYOR",
+  "l": [
+   "BİBO: sf. 5: 'Tuzu en sona bırak. Tuz karar demektir.'",
+   "SU: Bu bir tarif değil.",
+   "BİBO: Farkındayım."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 112,
+  "t": "DEFTER NE?",
+  "l": [
+   "MAYIS: Hiçbir sayfada tam bir tarif yok. Hepsi tek cümle.",
+   "ŞEF ATEŞ: Tarif kitabı değil bu. Bir kurallar kitabı."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 113,
+  "t": "SU'NUN KAHVESİ",
+  "l": [
+   "SU: Ben de yazıyorum. Her müşteriden bir cümle.",
+   "BİBO: Kaç oldu?",
+   "SU: İki yüz on dört."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 114,
+  "t": "EKSİK SAYFALAR",
+  "l": [
+   "BİBO: 4, 6, 8, 10, 13 hâlâ yok.",
+   "PIXEL: Beş sayfa.",
+   "KOKO: Ve bir kişi kaldı."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 115,
+  "t": "USTA DEMİR",
+  "l": [
+   "NİNE: Zeynep'in tencerelerini kim yaptı sanıyorsunuz?",
+   "BİBO: Kim?",
+   "NİNE: Demir. Ama otuz yıldır kimseyle konuşmuyor."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 116,
+  "t": "NEDEN KONUŞMUYOR",
+  "l": [
+   "MUHTAR: Zeynep öldüğünde dükkânını kapattı. Bir daha açmadı.",
+   "SU: O zaman kahve götürün."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 117,
+  "t": "İKİ FİNCAN",
+  "l": [
+   "SU: Bir fincan götürürsen misafir olursun. İki götürürsen sohbet.",
+   "BİBO: Anladım."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 118,
+  "t": "KAPI",
+  "l": [
+   "BİBO: Usta Demir? Kahve getirdim. İki tane.",
+   "DEMİR: ...Zeynep de böyle gelirdi."
+  ]
+ },
+ {
+  "bolge": 5,
+  "sira": 119,
+  "t": "İÇERİ",
+  "l": [
+   "DEMİR: Gir. Ama ellerini yıka. Burası bir atölye, mutfak değil.",
+   "BİBO: Nine'm de öyle derdi.",
+   "DEMİR: Kimden öğrendi sanıyorsun?"
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 120,
+  "t": "ATÖLYE",
+  "l": [
+   "BİBO: Burada yüzlerce tencere var.",
+   "DEMİR: Hepsi onun içindi. Hiçbirini teslim edemedim."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 121,
+  "t": "OTUZ YIL",
+  "l": [
+   "BİBO: Neden?",
+   "DEMİR: Çünkü teslim edersem bitmiş olurdu. Ben bitmesini istemedim."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 122,
+  "t": "İLK TENCERE",
+  "l": [
+   "DEMİR: Bunu al. Dibi kalın, kenarı ince. Yavaş pişirir.",
+   "BİBO: Neden yavaş?",
+   "DEMİR: Çünkü acele eden çorba tuzlanır."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 123,
+  "t": "AYNI CÜMLE",
+  "l": [
+   "BİBO: Bu cümle on dördüncü sayfada yazıyor.",
+   "DEMİR: Ben söyledim, o yazdı. Ya da o söyledi ben öğrendim. Artık bilmiyorum."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 124,
+  "t": "NİNENİN MUTFAĞI",
+  "l": [
+   "DEMİR: Evinin mutfağı hâlâ duruyor. Anahtarı bende.",
+   "BİBO: Nine'min evi mi?",
+   "DEMİR: Senin evin. Sadece henüz girmedin."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 125,
+  "t": "KAPININ ÖNÜ",
+  "l": [
+   "BİBO: Elim titriyor.",
+   "KOKO: Bizim de. Gir hadi."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 126,
+  "t": "İÇERİDE",
+  "l": [
+   "BİBO: Her şey yerli yerinde. Sanki dün çıkmış.",
+   "MAYIS: Masada bir bardak var. Yarısı dolu."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 127,
+  "t": "RAF",
+  "l": [
+   "BİBO: Rafta beş defter daha var!",
+   "SU: Beş mi? Ama biz beş sayfa arıyorduk."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 128,
+  "t": "BEŞ DEFTER",
+  "l": [
+   "MAYIS: Bunlar boş. Hepsi bomboş.",
+   "DEMİR: Boş değil. Doldurulmamış."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 129,
+  "t": "KUTUDAKİ BEŞ",
+  "l": [
+   "BİBO: Beş eksik sayfa da burada, bir kutuda.",
+   "KOKO: Yani hiç saklanmamış. Sadece evinde durmuş."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 130,
+  "t": "SAYFA 4",
+  "l": [
+   "BİBO: 'Kimse tek başına sofra kuramaz.'",
+   "ŞEF ATEŞ: ...Bunu bana yazmış sanki."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 131,
+  "t": "SAYFA 6",
+  "l": [
+   "BİBO: 'Rakibin komşundur. Komşun ortağındır. Ortağın ailendir.'",
+   "ŞEF ATEŞ: Bu kesinlikle bana yazılmış."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 132,
+  "t": "SAYFA 8",
+  "l": [
+   "BİBO: 'Bir çırak al. Öğretmek, öğrenmenin ikinci yarısıdır.'",
+   "MAYIS: Koko usta, ağlıyor musunuz?",
+   "KOKO: Un kaçtı gözüme."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 133,
+  "t": "SAYFA 10",
+  "l": [
+   "BİBO: 'Uzak bir yere git. Dönünce mutfağın büyümüş olur.'",
+   "SU: Kaptan haklıymış demek."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 134,
+  "t": "ONBEŞİNCİ SAYFA",
+  "l": [
+   "BİBO: 'Son sayfayı sen yazacaksın.'",
+   "MAYIS: Son sayfa on üç mü?",
+   "BİBO: Hayır. On beş sayfa var. On dördü dolu."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 135,
+  "t": "DEMİR'İN İTİRAFI",
+  "l": [
+   "DEMİR: Defteri ben dağıttım.",
+   "BİBO: Siz mi?",
+   "DEMİR: O öyle istedi. 'Hepsini bir yere koyma. Aramazlarsa bulmazlar' dedi."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 136,
+  "t": "NEDEN",
+  "l": [
+   "BİBO: Neden böyle bir şey istesin?",
+   "DEMİR: Çünkü defteri bulmanı değil, dağıttığı insanları bulmanı istedi."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 137,
+  "t": "HERKES",
+  "l": [
+   "BİBO: Dede Tohum, Koko, Şef Ateş, Kaptan Deniz, Su, siz...",
+   "DEMİR: Ve Mayıs. Onu sen buldun. O senin sayfan."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 138,
+  "t": "DEFTER TAMAMLANDI",
+  "l": [
+   "MAYIS: Kapağı taktım. On dört sayfa yerinde.",
+   "BİBO: Bir sayfa boş."
+  ]
+ },
+ {
+  "bolge": 6,
+  "sira": 139,
+  "t": "ŞENLİK HAZIRLIĞI",
+  "l": [
+   "MUHTAR: Kasaba kış şenliği yapıyor. Meydanı size veriyoruz.",
+   "BİBO: Hepimize.",
+   "MUHTAR: Öyle dedim zaten."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 140,
+  "t": "MEYDAN",
+  "l": [
+   "PIXEL: Meydana yüz sandalye koyduk.",
+   "MUHTAR: Az. İki yüz koy."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 141,
+  "t": "KAR",
+  "l": [
+   "MAYIS: Kar başladı!",
+   "KOKO: Hamur soğukta daha iyi dinlenir. Kar bizden yana."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 142,
+  "t": "HERKES BURADA",
+  "l": [
+   "KAPTAN DENİZ: Gemiyi kışlığa çektim. Bu şenliği kaçırmam.",
+   "DEDE TOHUM: Ben zaten hiç gitmedim ki."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 143,
+  "t": "SOFRA",
+  "l": [
+   "BİBO: Tek bir uzun masa kuralım. Herkes aynı masada otursun.",
+   "MUHTAR: Kasabada böyle şey yapılmadı hiç.",
+   "BİBO: O zaman ilk biz yapalım."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 144,
+  "t": "KİM NE YAPACAK",
+  "l": [
+   "KOKO: Ekmek benden.",
+   "ŞEF ATEŞ: Ateş benden.",
+   "SU: Kahve benden.",
+   "DEDE TOHUM: Toprak benden."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 145,
+  "t": "BİBO NE YAPACAK",
+  "l": [
+   "MAYIS: Peki siz ne yapacaksınız Bibo abi?",
+   "BİBO: Ben sandalye çekeceğim."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 146,
+  "t": "İLK TABAK",
+  "l": [
+   "NİNE: Elli yıldır bu meydanda yemek yenmedi.",
+   "BİBO: Neden?",
+   "NİNE: Kimse ilk tabağı koymaya cesaret edemedi."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 147,
+  "t": "BOŞ SANDALYE",
+  "l": [
+   "BİBO: Masanın başına bir boş sandalye koydum.",
+   "DEMİR: Biliyorum kimin için."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 148,
+  "t": "ŞENLİK BAŞLIYOR",
+  "l": [
+   "MUHTAR: Kasabalılar! Bu sofrayı kuran tek bir kişi değil.",
+   "MUHTAR: Ve kimse aç kalkmayacak."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 149,
+  "t": "ÇOCUKLAR",
+  "l": [
+   "MAYIS: Çocuklar mutfağa girmek istiyor.",
+   "KOKO: Alsınlar önlükleri.",
+   "ŞEF ATEŞ: Ama ateşe yaklaşmasınlar. Ben bakarım."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 150,
+  "t": "İLK ÇIRAKLAR",
+  "l": [
+   "MAYIS: Bugün ben usta oldum galiba.",
+   "KOKO: Bir yılda mı?",
+   "MAYIS: Siz öğrettiniz.",
+   "KOKO: Hayır. Sen öğrendin. Farkı büyük."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 151,
+  "t": "SU'NUN DEFTERİ",
+  "l": [
+   "SU: İki yüz on dört cümle oldu. Hepsi müşterilerden.",
+   "BİBO: Bu da bir defter.",
+   "SU: Bu SENİN defterin değil ama."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 152,
+  "t": "KAPTANIN HEDİYESİ",
+  "l": [
+   "KAPTAN DENİZ: Bu sandık artık boş. Sen doldur.",
+   "BİBO: Neyle?",
+   "KAPTAN DENİZ: Gideceğin yerlerle."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 153,
+  "t": "DEDE TOHUM'UN SÖZÜ",
+  "l": [
+   "DEDE TOHUM: Sırası geldi.",
+   "BİBO: Neyin sırası?",
+   "DEDE TOHUM: Zeynep bana bir cümle söyletmişti: 'Ona söyle, borcumu ödedim.'"
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 154,
+  "t": "BORÇ",
+  "l": [
+   "BİBO: Ne borcu?",
+   "DEDE TOHUM: Gençken dükkânım battı. Zeynep üç yıl bedava un verdi.",
+   "DEDE TOHUM: Sana kasa taşıdım, borç ödedim sandım. Meğer o başlangıçmış."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 155,
+  "t": "BOŞ KALAN SAYFA",
+  "l": [
+   "MAYIS: Bibo abi, son sayfa hâlâ boş.",
+   "BİBO: Biliyorum. Ne yazacağımı da biliyorum."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 156,
+  "t": "BİBO YAZIYOR",
+  "l": [
+   "BİBO: 'Bu defter benim değil. Okuyanın.'",
+   "KOKO: Ama o birinci sayfada yazıyor.",
+   "BİBO: Evet. Defter böyle bitmiyor, böyle başlıyor."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 157,
+  "t": "DEFTER MEYDANDA",
+  "l": [
+   "BİBO: Defteri dükkâna koymuyorum. Meydana koyuyorum.",
+   "MUHTAR: Ya çalınırsa?",
+   "BİBO: Çalınamaz. Kopyalanır."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 158,
+  "t": "KOPYALAR",
+  "l": [
+   "PIXEL: On yedi kişi defteri elle kopyaladı.",
+   "SU: Yarın kırk olur.",
+   "DEMİR: Zeynep tam bunu istiyordu."
+  ]
+ },
+ {
+  "bolge": 7,
+  "sira": 159,
+  "t": "SON",
+  "l": [
+   "BİBO: Nine, dükkânı açtım.",
+   "BİBO: Ama asıl açtığım dükkân değilmiş.",
+   "BİBO: Sofraymış."
+  ]
+ }
+]

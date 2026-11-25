@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <title>Meme Dash Arena Premium Runner V2 Source</title>
+  <desc>Internal original vector source sheet for Umuty runner character, coin, and obstacle polish.</desc>
+  <rect width="1024" height="512" fill="#0d1118"/>
+  <g id="runner_front" transform="translate(96 82)">
+    <ellipse cx="120" cy="330" rx="92" ry="18" fill="#000000" opacity="0.28"/>
+    <rect x="72" y="118" width="96" height="154" fill="#b8ff65" stroke="#10141f" stroke-width="10"/>
+    <rect x="92" y="142" width="56" height="14" fill="#57e3ff"/>
+    <rect x="96" y="176" width="48" height="10" fill="#ffffff" opacity="0.22"/>
+    <rect x="56" y="138" width="24" height="104" rx="12" fill="#57e3ff" stroke="#10141f" stroke-width="8"/>
+    <rect x="160" y="146" width="24" height="112" rx="12" fill="#2dbfd7" stroke="#10141f" stroke-width="8"/>
+    <circle cx="120" cy="78" r="40" fill="#f5f7fc" stroke="#10141f" stroke-width="10"/>
+    <rect x="86" y="72" width="68" height="14" fill="#10141f" opacity="0.74"/>
+    <circle cx="104" cy="68" r="6" fill="#57e3ff"/>
+    <circle cx="136" cy="68" r="6" fill="#57e3ff"/>
+    <rect x="86" y="258" width="28" height="52" fill="#10141f"/>
+    <rect x="126" y="258" width="28" height="52" fill="#10141f"/>
+    <rect x="68" y="312" width="52" height="18" fill="#57e3ff" stroke="#10141f" stroke-width="6"/>
+    <rect x="122" y="312" width="52" height="18" fill="#57e3ff" stroke="#10141f" stroke-width="6"/>
+  </g>
+  <g id="coin_premium" transform="translate(410 146)">
+    <circle cx="96" cy="96" r="78" fill="#ffc857" opacity="0.22"/>
+    <path d="M96 10 L118 60 L172 48 L136 92 L180 128 L124 124 L96 180 L68 124 L12 128 L56 92 L20 48 L74 60 Z" fill="#ffc857" opacity="0.24"/>
+    <circle cx="96" cy="96" r="48" fill="#ffc857" stroke="#10141f" stroke-width="8"/>
+    <circle cx="96" cy="96" r="30" fill="none" stroke="#fff7d6" stroke-width="6" opacity="0.55"/>
+    <path d="M68 78 H124" stroke="#fff7d6" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g id="blocker_premium" transform="translate(670 74)">
+    <rect x="52" y="44" width="144" height="220" fill="#ff5fd2" stroke="#10141f" stroke-width="10"/>
+    <path d="M70 66 L178 242 M98 50 L196 210 M52 132 L138 264" stroke="#ffc857" stroke-width="10" opacity="0.34"/>
+    <rect x="78" y="80" width="92" height="24" fill="#10141f"/>
+    <rect x="86" y="146" width="76" height="14" fill="#ffc857" opacity="0.45"/>
+    <circle cx="92" cy="212" r="8" fill="#10141f"/>
+    <circle cx="156" cy="212" r="8" fill="#10141f"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "locales": {
+    "en": {
+      "common.locale.en": "English",
+      "common.locale.tr": "Turkish",
+      "common.language_toggle": "Lang: {locale}",
+      "common.none": "none",
+      "common.locked": "LOCK",
+      "common.button.start_stage": "Start Stage",
+      "common.button.start_mission": "Start Mission",
+      "common.button.retry": "Retry",
+      "common.button.reset_mission": "Reset Mission"
+    },
+    "tr": {
+      "common.locale.en": "Ingilizce",
+      "common.locale.tr": "Turkce",
+      "common.language_toggle": "Dil: {locale}",
+      "common.none": "yok",
+      "common.locked": "KILIT",
+      "common.button.start_stage": "Bolumu Baslat",
+      "common.button.start_mission": "Gorevi Baslat",
+      "common.button.retry": "Tekrar Dene",
+      "common.button.reset_mission": "Gorevi Sifirla"
+    }
+  }
+}

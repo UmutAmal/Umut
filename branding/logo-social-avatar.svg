@@ -1,0 +1,13 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Umuty social avatar">
+  <defs>
+    <radialGradient id="avatarGrad" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#57E3FF"/>
+      <stop offset="100%" stop-color="#FF6B57"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="512" fill="#10141F"/>
+  <rect x="162" y="162" width="700" height="700" rx="210" fill="url(#avatarGrad)"/>
+  <path d="M312 312 L312 638 Q312 756 427 756 Q542 756 542 638 L542 312 L463 312 L463 635 Q463 676 427 676 Q391 676 391 635 L391 312 Z" fill="#10141F"/>
+  <path d="M620 312 L620 756 L698 756 L698 312 Z" fill="#10141F"/>
+  <circle cx="659" cy="248" r="34" fill="#10141F"/>
+</svg>

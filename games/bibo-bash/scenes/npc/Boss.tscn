@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bibobashboss01"]
+
+[ext_resource type="Script" path="res://scripts/entities/boss_actor.gd" id="1_boss"]
+
+[sub_resource type="CapsuleShape3D" id="shape_boss"]
+radius = 0.5
+height = 1.8
+
+[node name="Boss" type="CharacterBody3D"]
+script = ExtResource("1_boss")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+shape = SubResource("shape_boss")

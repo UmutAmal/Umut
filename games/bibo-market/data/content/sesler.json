@@ -1,0 +1,266 @@
+[
+ {
+  "zincir": 0,
+  "aile": "impactSoft_heavy",
+  "dosyalar": [
+   "res://assets/audio/impact/impactSoft_heavy_000.ogg",
+   "res://assets/audio/impact/impactSoft_heavy_001.ogg",
+   "res://assets/audio/impact/impactSoft_heavy_002.ogg",
+   "res://assets/audio/impact/impactSoft_heavy_003.ogg",
+   "res://assets/audio/impact/impactSoft_heavy_004.ogg"
+  ]
+ },
+ {
+  "zincir": 1,
+  "aile": "footstep_grass",
+  "dosyalar": [
+   "res://assets/audio/impact/footstep_grass_000.ogg",
+   "res://assets/audio/impact/footstep_grass_001.ogg",
+   "res://assets/audio/impact/footstep_grass_002.ogg",
+   "res://assets/audio/impact/footstep_grass_003.ogg",
+   "res://assets/audio/impact/footstep_grass_004.ogg"
+  ]
+ },
+ {
+  "zincir": 2,
+  "aile": "impactSoft_medium",
+  "dosyalar": [
+   "res://assets/audio/impact/impactSoft_medium_000.ogg",
+   "res://assets/audio/impact/impactSoft_medium_001.ogg",
+   "res://assets/audio/impact/impactSoft_medium_002.ogg",
+   "res://assets/audio/impact/impactSoft_medium_003.ogg",
+   "res://assets/audio/impact/impactSoft_medium_004.ogg"
+  ]
+ },
+ {
+  "zincir": 3,
+  "aile": "impactGeneric_light",
+  "dosyalar": [
+   "res://assets/audio/impact/impactGeneric_light_000.ogg",
+   "res://assets/audio/impact/impactGeneric_light_001.ogg",
+   "res://assets/audio/impact/impactGeneric_light_002.ogg",
+   "res://assets/audio/impact/impactGeneric_light_003.ogg",
+   "res://assets/audio/impact/impactGeneric_light_004.ogg"
+  ]
+ },
+ {
+  "zincir": 4,
+  "aile": "impactPlank_medium",
+  "dosyalar": [
+   "res://assets/audio/impact/impactPlank_medium_000.ogg",
+   "res://assets/audio/impact/impactPlank_medium_001.ogg",
+   "res://assets/audio/impact/impactPlank_medium_002.ogg",
+   "res://assets/audio/impact/impactPlank_medium_003.ogg",
+   "res://assets/audio/impact/impactPlank_medium_004.ogg"
+  ]
+ },
+ {
+  "zincir": 5,
+  "aile": "impactWood_light",
+  "dosyalar": [
+   "res://assets/audio/impact/impactWood_light_000.ogg",
+   "res://assets/audio/impact/impactWood_light_001.ogg",
+   "res://assets/audio/impact/impactWood_light_002.ogg",
+   "res://assets/audio/impact/impactWood_light_003.ogg",
+   "res://assets/audio/impact/impactWood_light_004.ogg"
+  ]
+ },
+ {
+  "zincir": 6,
+  "aile": "impactPlate_light",
+  "dosyalar": [
+   "res://assets/audio/impact/impactPlate_light_000.ogg",
+   "res://assets/audio/impact/impactPlate_light_001.ogg",
+   "res://assets/audio/impact/impactPlate_light_002.ogg",
+   "res://assets/audio/impact/impactPlate_light_003.ogg",
+   "res://assets/audio/impact/impactPlate_light_004.ogg"
+  ]
+ },
+ {
+  "zincir": 7,
+  "aile": "impactPunch_medium",
+  "dosyalar": [
+   "res://assets/audio/impact/impactPunch_medium_000.ogg",
+   "res://assets/audio/impact/impactPunch_medium_001.ogg",
+   "res://assets/audio/impact/impactPunch_medium_002.ogg",
+   "res://assets/audio/impact/impactPunch_medium_003.ogg",
+   "res://assets/audio/impact/impactPunch_medium_004.ogg"
+  ]
+ },
+ {
+  "zincir": 8,
+  "aile": "impactGlass_light",
+  "dosyalar": [
+   "res://assets/audio/impact/impactGlass_light_000.ogg",
+   "res://assets/audio/impact/impactGlass_light_001.ogg",
+   "res://assets/audio/impact/impactGlass_light_002.ogg",
+   "res://assets/audio/impact/impactGlass_light_003.ogg",
+   "res://assets/audio/impact/impactGlass_light_004.ogg"
+  ]
+ },
+ {
+  "zincir": 9,
+  "aile": "impactPunch_heavy",
+  "dosyalar": [
+   "res://assets/audio/impact/impactPunch_heavy_000.ogg",
+   "res://assets/audio/impact/impactPunch_heavy_001.ogg",
+   "res://assets/audio/impact/impactPunch_heavy_002.ogg",
+   "res://assets/audio/impact/impactPunch_heavy_003.ogg",
+   "res://assets/audio/impact/impactPunch_heavy_004.ogg"
+  ]
+ },
+ {
+  "zincir": 10,
+  "aile": "impactPlate_medium",
+  "dosyalar": [
+   "res://assets/audio/impact/impactPlate_medium_000.ogg",
+   "res://assets/audio/impact/impactPlate_medium_001.ogg",
+   "res://assets/audio/impact/impactPlate_medium_002.ogg",
+   "res://assets/audio/impact/impactPlate_medium_003.ogg",
+   "res://assets/audio/impact/impactPlate_medium_004.ogg"
+  ]
+ },
+ {
+  "zincir": 11,
+  "aile": "impactTin_medium",
+  "dosyalar": [
+   "res://assets/audio/impact/impactTin_medium_000.ogg",
+   "res://assets/audio/impact/impactTin_medium_001.ogg",
+   "res://assets/audio/impact/impactTin_medium_002.ogg",
+   "res://assets/audio/impact/impactTin_medium_003.ogg",
+   "res://assets/audio/impact/impactTin_medium_004.ogg"
+  ]
+ },
+ {
+  "zincir": 12,
+  "aile": "impactWood_medium",
+  "dosyalar": [
+   "res://assets/audio/impact/impactWood_medium_000.ogg",
+   "res://assets/audio/impact/impactWood_medium_001.ogg",
+   "res://assets/audio/impact/impactWood_medium_002.ogg",
+   "res://assets/audio/impact/impactWood_medium_003.ogg",
+   "res://assets/audio/impact/impactWood_medium_004.ogg"
+  ]
+ },
+ {
+  "zincir": 13,
+  "aile": "footstep_wood",
+  "dosyalar": [
+   "res://assets/audio/impact/footstep_wood_000.ogg",
+   "res://assets/audio/impact/footstep_wood_001.ogg",
+   "res://assets/audio/impact/footstep_wood_002.ogg",
+   "res://assets/audio/impact/footstep_wood_003.ogg",
+   "res://assets/audio/impact/footstep_wood_004.ogg"
+  ]
+ },
+ {
+  "zincir": 14,
+  "aile": "impactGlass_medium",
+  "dosyalar": [
+   "res://assets/audio/impact/impactGlass_medium_000.ogg",
+   "res://assets/audio/impact/impactGlass_medium_001.ogg",
+   "res://assets/audio/impact/impactGlass_medium_002.ogg",
+   "res://assets/audio/impact/impactGlass_medium_003.ogg",
+   "res://assets/audio/impact/impactGlass_medium_004.ogg"
+  ]
+ },
+ {
+  "zincir": 15,
+  "aile": "impactGlass_heavy",
+  "dosyalar": [
+   "res://assets/audio/impact/impactGlass_heavy_000.ogg",
+   "res://assets/audio/impact/impactGlass_heavy_001.ogg",
+   "res://assets/audio/impact/impactGlass_heavy_002.ogg",
+   "res://assets/audio/impact/impactGlass_heavy_003.ogg",
+   "res://assets/audio/impact/impactGlass_heavy_004.ogg"
+  ]
+ },
+ {
+  "zincir": 16,
+  "aile": "impactBell_heavy",
+  "dosyalar": [
+   "res://assets/audio/impact/impactBell_heavy_000.ogg",
+   "res://assets/audio/impact/impactBell_heavy_001.ogg",
+   "res://assets/audio/impact/impactBell_heavy_002.ogg",
+   "res://assets/audio/impact/impactBell_heavy_003.ogg",
+   "res://assets/audio/impact/impactBell_heavy_004.ogg"
+  ]
+ },
+ {
+  "zincir": 17,
+  "aile": "impactMining",
+  "dosyalar": [
+   "res://assets/audio/impact/impactMining_000.ogg",
+   "res://assets/audio/impact/impactMining_001.ogg",
+   "res://assets/audio/impact/impactMining_002.ogg",
+   "res://assets/audio/impact/impactMining_003.ogg",
+   "res://assets/audio/impact/impactMining_004.ogg"
+  ]
+ },
+ {
+  "zincir": 18,
+  "aile": "impactMetal_light",
+  "dosyalar": [
+   "res://assets/audio/impact/impactMetal_light_000.ogg",
+   "res://assets/audio/impact/impactMetal_light_001.ogg",
+   "res://assets/audio/impact/impactMetal_light_002.ogg",
+   "res://assets/audio/impact/impactMetal_light_003.ogg",
+   "res://assets/audio/impact/impactMetal_light_004.ogg"
+  ]
+ },
+ {
+  "zincir": 19,
+  "aile": "impactMetal_medium",
+  "dosyalar": [
+   "res://assets/audio/impact/impactMetal_medium_000.ogg",
+   "res://assets/audio/impact/impactMetal_medium_001.ogg",
+   "res://assets/audio/impact/impactMetal_medium_002.ogg",
+   "res://assets/audio/impact/impactMetal_medium_003.ogg",
+   "res://assets/audio/impact/impactMetal_medium_004.ogg"
+  ]
+ },
+ {
+  "zincir": 20,
+  "aile": "impactPlate_heavy",
+  "dosyalar": [
+   "res://assets/audio/impact/impactPlate_heavy_000.ogg",
+   "res://assets/audio/impact/impactPlate_heavy_001.ogg",
+   "res://assets/audio/impact/impactPlate_heavy_002.ogg",
+   "res://assets/audio/impact/impactPlate_heavy_003.ogg",
+   "res://assets/audio/impact/impactPlate_heavy_004.ogg"
+  ]
+ },
+ {
+  "zincir": 21,
+  "aile": "impactWood_heavy",
+  "dosyalar": [
+   "res://assets/audio/impact/impactWood_heavy_000.ogg",
+   "res://assets/audio/impact/impactWood_heavy_001.ogg",
+   "res://assets/audio/impact/impactWood_heavy_002.ogg",
+   "res://assets/audio/impact/impactWood_heavy_003.ogg",
+   "res://assets/audio/impact/impactWood_heavy_004.ogg"
+  ]
+ },
+ {
+  "zincir": 22,
+  "aile": "footstep_snow",
+  "dosyalar": [
+   "res://assets/audio/impact/footstep_snow_000.ogg",
+   "res://assets/audio/impact/footstep_snow_001.ogg",
+   "res://assets/audio/impact/footstep_snow_002.ogg",
+   "res://assets/audio/impact/footstep_snow_003.ogg",
+   "res://assets/audio/impact/footstep_snow_004.ogg"
+  ]
+ },
+ {
+  "zincir": 23,
+  "aile": "impactMetal_heavy",
+  "dosyalar": [
+   "res://assets/audio/impact/impactMetal_heavy_000.ogg",
+   "res://assets/audio/impact/impactMetal_heavy_001.ogg",
+   "res://assets/audio/impact/impactMetal_heavy_002.ogg",
+   "res://assets/audio/impact/impactMetal_heavy_003.ogg",
+   "res://assets/audio/impact/impactMetal_heavy_004.ogg"
+  ]
+ }
+]

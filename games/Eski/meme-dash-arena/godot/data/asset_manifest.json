@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "game_id": "meme_dash_arena",
+  "public_name": "Meme Dash Arena",
+  "runtime_roots": [
+    "games/meme-dash-arena/godot/assets",
+    "games/meme-dash-arena/godot/audio"
+  ],
+  "allowed_license_status": [
+    "internal_original",
+    "cc0_1_0",
+    "public_domain",
+    "ofl_1_1"
+  ],
+  "banned_material": [
+    "brand_logos",
+    "real_meme_faces",
+    "celebrity_or_streamer_likeness",
+    "song_clips",
+    "fan_art",
+    "social_media_screenshots",
+    "unclear_no_copyright_claims"
+  ],
+  "external_sources": [],
+  "assets": [
+    {
+      "asset_id": "meme_dash_production_atlas_v1",
+      "source_path": "games/meme-dash-arena/godot/data/atlas_sources/meme_dash_production_atlas_v1.json",
+      "export_target": "games/meme-dash-arena/godot/assets/generated/meme_dash_production_atlas_v1.png",
+      "license_status": "internal_original",
+      "usage": "production_sprite_atlas_seed"
+    }
+  ],
+  "audio": [
+    {
+      "asset_id": "meme_dash_arena_audio_ui_select",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_select.ogg",
+      "export_target": "games/meme-dash-arena/godot/audio/cc0/kenney/common/ui_select.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_ui_confirm",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_confirm.ogg",
+      "export_target": "games/meme-dash-arena/godot/audio/cc0/kenney/common/ui_confirm.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_ui_back",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_back.ogg",
+      "export_target": "games/meme-dash-arena/godot/audio/cc0/kenney/common/ui_back.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_dash_jump",
+      "source_path": "audio/rendered/cc0/kenney/meme-dash-arena/dash_jump.ogg",
+      "export_target": "games/meme-dash-arena/godot/audio/cc0/kenney/meme-dash-arena/dash_jump.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_dash_coin",
+      "source_path": "audio/rendered/cc0/kenney/meme-dash-arena/dash_coin.ogg",
+      "export_target": "games/meme-dash-arena/godot/audio/cc0/kenney/meme-dash-arena/dash_coin.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_dash_clear",
+      "source_path": "audio/rendered/cc0/kenney/meme-dash-arena/dash_clear.ogg",
+      "export_target": "games/meme-dash-arena/godot/audio/cc0/kenney/meme-dash-arena/dash_clear.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_dash_fail",
+      "source_path": "audio/rendered/cc0/kenney/meme-dash-arena/dash_fail.ogg",
+      "export_target": "games/meme-dash-arena/godot/audio/cc0/kenney/meme-dash-arena/dash_fail.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_meme_loop",
+      "source_path": "audio/rendered/meme-dash-arena/meme_loop.wav",
+      "export_target": "games/meme-dash-arena/godot/audio/meme-dash-arena/meme_loop.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_jump_v01",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_jump_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_jump/dash_jump_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_jump_v02",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_jump_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_jump/dash_jump_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_jump_v03",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_jump_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_jump/dash_jump_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_coin_v01",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_coin_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_coin/dash_coin_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_coin_v02",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_coin_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_coin/dash_coin_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_coin_v03",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_coin_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_coin/dash_coin_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_near_miss_v01",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_near_miss_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_near_miss/dash_near_miss_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_near_miss_v02",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_near_miss_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_near_miss/dash_near_miss_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_near_miss_v03",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_near_miss_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_near_miss/dash_near_miss_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_world_event_v01",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_world_event_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_world_event/dash_world_event_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_world_event_v02",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_world_event_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_world_event/dash_world_event_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_world_event_v03",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_world_event_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_world_event/dash_world_event_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_clear_v01",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_clear_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_clear/dash_clear_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_clear_v02",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_clear_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_clear/dash_clear_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_clear_v03",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_clear_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_clear/dash_clear_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_fail_v01",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_fail_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_fail/dash_fail_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_fail_v02",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_fail_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_fail/dash_fail_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "meme_dash_arena_audio_variant_dash_fail_v03",
+      "source_path": "games/meme-dash-arena/godot/data/audio_sources/dash_fail_variants.json",
+      "export_target": "games/meme-dash-arena/godot/audio/internal/variants/dash_fail/dash_fail_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    }
+  ]
+}

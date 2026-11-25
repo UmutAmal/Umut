@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "asset_id": "chaos_fail_variants",
+  "generator": "scripts/generate_sfx_variants.py",
+  "sample_rate": 24000,
+  "license_status": "internal_original",
+  "base_frequency": 170.0,
+  "duration_seconds": 0.28,
+  "bend": -140.0,
+  "synthesis_profile": "tone",
+  "variants": [
+    {
+      "variant_id": "chaos_fail_v01",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_fail/chaos_fail_v01.wav"
+    },
+    {
+      "variant_id": "chaos_fail_v02",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_fail/chaos_fail_v02.wav"
+    },
+    {
+      "variant_id": "chaos_fail_v03",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_fail/chaos_fail_v03.wav"
+    }
+  ]
+}

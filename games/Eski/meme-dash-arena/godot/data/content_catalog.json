@@ -1,0 +1,1301 @@
+{
+  "schema_version": 1,
+  "game_id": "meme_dash_arena",
+  "target_stage_count": 360,
+  "group_structure": "18 worlds x 20 stages",
+  "status": "production_backlog",
+  "catalogs": {
+    "obstacle_variants": [
+      {
+        "id": "meme_obstacle_001",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_002",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_003",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_004",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_005",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_006",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_007",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_008",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_009",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_010",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_011",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_012",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_013",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_014",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_015",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_016",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_017",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_018",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_019",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_020",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_021",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_022",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_023",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_024",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_025",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_026",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_027",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_028",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_029",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_030",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_031",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_032",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_033",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_034",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_035",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_obstacle_036",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      }
+    ],
+    "mutator_cards": [
+      {
+        "id": "meme_mutator_001",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_002",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_003",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_004",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_005",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_006",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_007",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_008",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_009",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_010",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_011",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_012",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_013",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_014",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_015",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_016",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_017",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_018",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_019",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_020",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_021",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_022",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_023",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_024",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_025",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_026",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_027",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_028",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_029",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_mutator_030",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      }
+    ],
+    "cosmetics": [
+      {
+        "id": "meme_cosmetic_001",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_002",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_003",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_004",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_005",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_006",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_007",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_008",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_009",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_010",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_011",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_012",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_013",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_014",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_015",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_016",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_017",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_018",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_019",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_020",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_021",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_022",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_023",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_024",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_025",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_026",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_027",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_028",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_029",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_030",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_031",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_032",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_033",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_034",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_035",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_036",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_037",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_038",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_039",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_040",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_041",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_042",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_043",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_044",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_045",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_046",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_047",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_048",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_049",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_050",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_051",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_052",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_053",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_054",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_055",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_056",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_057",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_058",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_059",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_060",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_061",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_062",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_063",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_064",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_065",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_066",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_067",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_068",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_069",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_070",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_071",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_072",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_073",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_074",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_075",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_076",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_077",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_078",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_079",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_080",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_081",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_082",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_083",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_084",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_085",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_086",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_087",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_088",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_089",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_090",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_091",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_092",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_093",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_094",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_095",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_096",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_097",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_098",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_099",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_cosmetic_100",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      }
+    ],
+    "audio_variants": [
+      {
+        "id": "meme_sfx_001",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_002",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_003",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_004",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_005",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_006",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_007",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_008",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_009",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_010",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_011",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_012",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_013",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_014",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_015",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_016",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_017",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_018",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_019",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_020",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_021",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_022",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_023",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_024",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_025",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_026",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_027",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_028",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_029",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_030",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_031",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_032",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_033",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_034",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_035",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_036",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_037",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_038",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_039",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_040",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_041",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_042",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_043",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_044",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_045",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_046",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_047",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      },
+      {
+        "id": "meme_sfx_048",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "meme_dash_production_atlas_v1"
+      }
+    ]
+  }
+}

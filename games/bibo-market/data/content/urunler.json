@@ -1,0 +1,1644 @@
+[
+ {
+  "id": "gida_0",
+  "zincir": 0,
+  "kademe": 0,
+  "ad": "Havuç",
+  "model": "res://assets/models/food/carrot.glb"
+ },
+ {
+  "id": "gida_1",
+  "zincir": 0,
+  "kademe": 1,
+  "ad": "Elma",
+  "model": "res://assets/models/food/apple.glb"
+ },
+ {
+  "id": "gida_2",
+  "zincir": 0,
+  "kademe": 2,
+  "ad": "Portakal",
+  "model": "res://assets/models/food/orange.glb"
+ },
+ {
+  "id": "gida_3",
+  "zincir": 0,
+  "kademe": 3,
+  "ad": "Ananas",
+  "model": "res://assets/models/food/pineapple.glb"
+ },
+ {
+  "id": "gida_4",
+  "zincir": 0,
+  "kademe": 4,
+  "ad": "Karpuz",
+  "model": "res://assets/models/food/watermelon.glb"
+ },
+ {
+  "id": "gida_5",
+  "zincir": 0,
+  "kademe": 5,
+  "ad": "Burger",
+  "model": "res://assets/models/food/burger.glb"
+ },
+ {
+  "id": "gida_6",
+  "zincir": 0,
+  "kademe": 6,
+  "ad": "Pizza",
+  "model": "res://assets/models/food/pizza.glb"
+ },
+ {
+  "id": "gida_7",
+  "zincir": 0,
+  "kademe": 7,
+  "ad": "Doğum Günü Pastası",
+  "model": "res://assets/models/food/cake-birthday.glb"
+ },
+ {
+  "id": "gida_8",
+  "zincir": 0,
+  "kademe": 8,
+  "ad": "Ziyafet Tepsisi"
+ },
+ {
+  "id": "gida_9",
+  "zincir": 0,
+  "kademe": 9,
+  "ad": "Altın Ziyafet"
+ },
+ {
+  "id": "cicek_0",
+  "zincir": 1,
+  "kademe": 0,
+  "ad": "Tohum"
+ },
+ {
+  "id": "cicek_1",
+  "zincir": 1,
+  "kademe": 1,
+  "ad": "Filiz"
+ },
+ {
+  "id": "cicek_2",
+  "zincir": 1,
+  "kademe": 2,
+  "ad": "Tomurcuk"
+ },
+ {
+  "id": "cicek_3",
+  "zincir": 1,
+  "kademe": 3,
+  "ad": "Papatya"
+ },
+ {
+  "id": "cicek_4",
+  "zincir": 1,
+  "kademe": 4,
+  "ad": "Lale"
+ },
+ {
+  "id": "cicek_5",
+  "zincir": 1,
+  "kademe": 5,
+  "ad": "Gül"
+ },
+ {
+  "id": "cicek_6",
+  "zincir": 1,
+  "kademe": 6,
+  "ad": "Orkide"
+ },
+ {
+  "id": "cicek_7",
+  "zincir": 1,
+  "kademe": 7,
+  "ad": "Çiçek Sepeti"
+ },
+ {
+  "id": "cicek_8",
+  "zincir": 1,
+  "kademe": 8,
+  "ad": "Çiçek Tacı"
+ },
+ {
+  "id": "cicek_9",
+  "zincir": 1,
+  "kademe": 9,
+  "ad": "Muhteşem Buket"
+ },
+ {
+  "id": "zanaat_0",
+  "zincir": 2,
+  "kademe": 0,
+  "ad": "Yumak"
+ },
+ {
+  "id": "zanaat_1",
+  "zincir": 2,
+  "kademe": 1,
+  "ad": "Kumaş Topu"
+ },
+ {
+  "id": "zanaat_2",
+  "zincir": 2,
+  "kademe": 2,
+  "ad": "Şapka"
+ },
+ {
+  "id": "zanaat_3",
+  "zincir": 2,
+  "kademe": 3,
+  "ad": "Çanta"
+ },
+ {
+  "id": "zanaat_4",
+  "zincir": 2,
+  "kademe": 4,
+  "ad": "Sepet"
+ },
+ {
+  "id": "zanaat_5",
+  "zincir": 2,
+  "kademe": 5,
+  "ad": "Halı"
+ },
+ {
+  "id": "zanaat_6",
+  "zincir": 2,
+  "kademe": 6,
+  "ad": "Vazo"
+ },
+ {
+  "id": "zanaat_7",
+  "zincir": 2,
+  "kademe": 7,
+  "ad": "Fener"
+ },
+ {
+  "id": "zanaat_8",
+  "zincir": 2,
+  "kademe": 8,
+  "ad": "Heykelcik"
+ },
+ {
+  "id": "zanaat_9",
+  "zincir": 2,
+  "kademe": 9,
+  "ad": "Altın Saat"
+ },
+ {
+  "id": "meyve_0",
+  "zincir": 3,
+  "kademe": 0,
+  "ad": "Çilek",
+  "model": "res://assets/models/food2/strawberry.glb"
+ },
+ {
+  "id": "meyve_1",
+  "zincir": 3,
+  "kademe": 1,
+  "ad": "Kiraz",
+  "model": "res://assets/models/food2/cherries.glb"
+ },
+ {
+  "id": "meyve_2",
+  "zincir": 3,
+  "kademe": 2,
+  "ad": "Limon",
+  "model": "res://assets/models/food2/lemon.glb"
+ },
+ {
+  "id": "meyve_3",
+  "zincir": 3,
+  "kademe": 3,
+  "ad": "Armut",
+  "model": "res://assets/models/food2/pear.glb"
+ },
+ {
+  "id": "meyve_4",
+  "zincir": 3,
+  "kademe": 4,
+  "ad": "Muz",
+  "model": "res://assets/models/food2/banana.glb"
+ },
+ {
+  "id": "meyve_5",
+  "zincir": 3,
+  "kademe": 5,
+  "ad": "Avokado",
+  "model": "res://assets/models/food2/avocado.glb"
+ },
+ {
+  "id": "meyve_6",
+  "zincir": 3,
+  "kademe": 6,
+  "ad": "Üzüm",
+  "model": "res://assets/models/food2/grapes.glb"
+ },
+ {
+  "id": "meyve_7",
+  "zincir": 3,
+  "kademe": 7,
+  "ad": "Hindistan Cevizi",
+  "model": "res://assets/models/food2/coconut.glb"
+ },
+ {
+  "id": "meyve_8",
+  "zincir": 3,
+  "kademe": 8,
+  "ad": "Bal Kabağı",
+  "model": "res://assets/models/food2/pumpkin.glb"
+ },
+ {
+  "id": "meyve_9",
+  "zincir": 3,
+  "kademe": 9,
+  "ad": "Meyve Sepeti"
+ },
+ {
+  "id": "sebze_0",
+  "zincir": 4,
+  "kademe": 0,
+  "ad": "Turp",
+  "model": "res://assets/models/food2/radish.glb"
+ },
+ {
+  "id": "sebze_1",
+  "zincir": 4,
+  "kademe": 1,
+  "ad": "Domates",
+  "model": "res://assets/models/food2/tomato.glb"
+ },
+ {
+  "id": "sebze_2",
+  "zincir": 4,
+  "kademe": 2,
+  "ad": "Soğan",
+  "model": "res://assets/models/food2/onion.glb"
+ },
+ {
+  "id": "sebze_3",
+  "zincir": 4,
+  "kademe": 3,
+  "ad": "Pancar",
+  "model": "res://assets/models/food2/beet.glb"
+ },
+ {
+  "id": "sebze_4",
+  "zincir": 4,
+  "kademe": 4,
+  "ad": "Biber",
+  "model": "res://assets/models/food2/paprika.glb"
+ },
+ {
+  "id": "sebze_5",
+  "zincir": 4,
+  "kademe": 5,
+  "ad": "Mısır",
+  "model": "res://assets/models/food2/corn.glb"
+ },
+ {
+  "id": "sebze_6",
+  "zincir": 4,
+  "kademe": 6,
+  "ad": "Brokoli",
+  "model": "res://assets/models/food2/broccoli.glb"
+ },
+ {
+  "id": "sebze_7",
+  "zincir": 4,
+  "kademe": 7,
+  "ad": "Karnabahar",
+  "model": "res://assets/models/food2/cauliflower.glb"
+ },
+ {
+  "id": "sebze_8",
+  "zincir": 4,
+  "kademe": 8,
+  "ad": "Patlıcan",
+  "model": "res://assets/models/food2/eggplant.glb"
+ },
+ {
+  "id": "sebze_9",
+  "zincir": 4,
+  "kademe": 9,
+  "ad": "Sebze Kasası"
+ },
+ {
+  "id": "yesillik_0",
+  "zincir": 5,
+  "kademe": 0,
+  "ad": "Kereviz Sapı",
+  "model": "res://assets/models/food2/celery-stick.glb"
+ },
+ {
+  "id": "yesillik_1",
+  "zincir": 5,
+  "kademe": 1,
+  "ad": "Mantar",
+  "model": "res://assets/models/food2/mushroom.glb"
+ },
+ {
+  "id": "yesillik_2",
+  "zincir": 5,
+  "kademe": 2,
+  "ad": "Pırasa",
+  "model": "res://assets/models/food2/leek.glb"
+ },
+ {
+  "id": "yesillik_3",
+  "zincir": 5,
+  "kademe": 3,
+  "ad": "Lahana",
+  "model": "res://assets/models/food2/cabbage.glb"
+ },
+ {
+  "id": "yesillik_4",
+  "zincir": 5,
+  "kademe": 4,
+  "ad": "Salata",
+  "model": "res://assets/models/food2/salad.glb"
+ },
+ {
+  "id": "yesillik_5",
+  "zincir": 5,
+  "kademe": 5,
+  "ad": "Zeytinyağı",
+  "model": "res://assets/models/food2/bottle-oil.glb"
+ },
+ {
+  "id": "yesillik_6",
+  "zincir": 5,
+  "kademe": 6,
+  "ad": "Kesme Tahtası",
+  "model": "res://assets/models/food2/cutting-board.glb"
+ },
+ {
+  "id": "yesillik_7",
+  "zincir": 5,
+  "kademe": 7,
+  "ad": "Yuvarlak Tahta",
+  "model": "res://assets/models/food2/cutting-board-round.glb"
+ },
+ {
+  "id": "yesillik_8",
+  "zincir": 5,
+  "kademe": 8,
+  "ad": "Şiş Sebze",
+  "model": "res://assets/models/food2/skewer-vegetables.glb"
+ },
+ {
+  "id": "yesillik_9",
+  "zincir": 5,
+  "kademe": 9,
+  "ad": "Bahçe Tabağı"
+ },
+ {
+  "id": "hamur_0",
+  "zincir": 6,
+  "kademe": 0,
+  "ad": "Kurabiye",
+  "model": "res://assets/models/food2/cookie.glb"
+ },
+ {
+  "id": "hamur_1",
+  "zincir": 6,
+  "kademe": 1,
+  "ad": "Çikolatalı Kurabiye",
+  "model": "res://assets/models/food2/cookie-chocolate.glb"
+ },
+ {
+  "id": "hamur_2",
+  "zincir": 6,
+  "kademe": 2,
+  "ad": "Kruvasan",
+  "model": "res://assets/models/food2/croissant.glb"
+ },
+ {
+  "id": "hamur_3",
+  "zincir": 6,
+  "kademe": 3,
+  "ad": "Muffin",
+  "model": "res://assets/models/food2/muffin.glb"
+ },
+ {
+  "id": "hamur_4",
+  "zincir": 6,
+  "kademe": 4,
+  "ad": "Kapkek",
+  "model": "res://assets/models/food2/cupcake.glb"
+ },
+ {
+  "id": "hamur_5",
+  "zincir": 6,
+  "kademe": 5,
+  "ad": "Donut",
+  "model": "res://assets/models/food2/donut.glb"
+ },
+ {
+  "id": "hamur_6",
+  "zincir": 6,
+  "kademe": 6,
+  "ad": "Çikolatalı Donut",
+  "model": "res://assets/models/food2/donut-chocolate.glb"
+ },
+ {
+  "id": "hamur_7",
+  "zincir": 6,
+  "kademe": 7,
+  "ad": "Şekerli Donut",
+  "model": "res://assets/models/food2/donut-sprinkles.glb"
+ },
+ {
+  "id": "hamur_8",
+  "zincir": 6,
+  "kademe": 8,
+  "ad": "Pasta",
+  "model": "res://assets/models/food2/cake.glb"
+ },
+ {
+  "id": "hamur_9",
+  "zincir": 6,
+  "kademe": 9,
+  "ad": "Fırın Tepsisi"
+ },
+ {
+  "id": "ekmek_0",
+  "zincir": 7,
+  "kademe": 0,
+  "ad": "Dilim Ekmek",
+  "model": "res://assets/models/food2/bread.glb"
+ },
+ {
+  "id": "ekmek_1",
+  "zincir": 7,
+  "kademe": 1,
+  "ad": "Somun",
+  "model": "res://assets/models/food2/loaf.glb"
+ },
+ {
+  "id": "ekmek_2",
+  "zincir": 7,
+  "kademe": 2,
+  "ad": "Yuvarlak Somun",
+  "model": "res://assets/models/food2/loaf-round.glb"
+ },
+ {
+  "id": "ekmek_3",
+  "zincir": 7,
+  "kademe": 3,
+  "ad": "Baget",
+  "model": "res://assets/models/food2/loaf-baguette.glb"
+ },
+ {
+  "id": "ekmek_4",
+  "zincir": 7,
+  "kademe": 4,
+  "ad": "Sandviç",
+  "model": "res://assets/models/food2/sandwich.glb"
+ },
+ {
+  "id": "ekmek_5",
+  "zincir": 7,
+  "kademe": 5,
+  "ad": "Sub",
+  "model": "res://assets/models/food2/sub.glb"
+ },
+ {
+  "id": "ekmek_6",
+  "zincir": 7,
+  "kademe": 6,
+  "ad": "Taco",
+  "model": "res://assets/models/food2/taco.glb"
+ },
+ {
+  "id": "ekmek_7",
+  "zincir": 7,
+  "kademe": 7,
+  "ad": "Krep",
+  "model": "res://assets/models/food2/pancakes.glb"
+ },
+ {
+  "id": "ekmek_8",
+  "zincir": 7,
+  "kademe": 8,
+  "ad": "Waffle",
+  "model": "res://assets/models/food2/waffle.glb"
+ },
+ {
+  "id": "ekmek_9",
+  "zincir": 7,
+  "kademe": 9,
+  "ad": "Ekmek Sepeti"
+ },
+ {
+  "id": "tatli_0",
+  "zincir": 8,
+  "kademe": 0,
+  "ad": "Lolipop",
+  "model": "res://assets/models/food2/lollypop.glb"
+ },
+ {
+  "id": "tatli_1",
+  "zincir": 8,
+  "kademe": 1,
+  "ad": "Çikolata",
+  "model": "res://assets/models/food2/chocolate.glb"
+ },
+ {
+  "id": "tatli_2",
+  "zincir": 8,
+  "kademe": 2,
+  "ad": "Bar",
+  "model": "res://assets/models/food2/candy-bar.glb"
+ },
+ {
+  "id": "tatli_3",
+  "zincir": 8,
+  "kademe": 3,
+  "ad": "Buzlu Çubuk",
+  "model": "res://assets/models/food2/popsicle.glb"
+ },
+ {
+  "id": "tatli_4",
+  "zincir": 8,
+  "kademe": 4,
+  "ad": "Çikolatalı Çubuk",
+  "model": "res://assets/models/food2/popsicle-chocolate.glb"
+ },
+ {
+  "id": "tatli_5",
+  "zincir": 8,
+  "kademe": 5,
+  "ad": "Dondurma",
+  "model": "res://assets/models/food2/ice-cream.glb"
+ },
+ {
+  "id": "tatli_6",
+  "zincir": 8,
+  "kademe": 6,
+  "ad": "Külahlı Dondurma",
+  "model": "res://assets/models/food2/ice-cream-cne.glb"
+ },
+ {
+  "id": "tatli_7",
+  "zincir": 8,
+  "kademe": 7,
+  "ad": "Kâseli Dondurma",
+  "model": "res://assets/models/food2/ice-cream-cup.glb"
+ },
+ {
+  "id": "tatli_8",
+  "zincir": 8,
+  "kademe": 8,
+  "ad": "Sundae",
+  "model": "res://assets/models/food2/sundae.glb"
+ },
+ {
+  "id": "tatli_9",
+  "zincir": 8,
+  "kademe": 9,
+  "ad": "Tatlı Şöleni"
+ },
+ {
+  "id": "et_0",
+  "zincir": 9,
+  "kademe": 0,
+  "ad": "Kıyma",
+  "model": "res://assets/models/food2/mincemeat-pie.glb"
+ },
+ {
+  "id": "et_1",
+  "zincir": 9,
+  "kademe": 1,
+  "ad": "Çiğ Et",
+  "model": "res://assets/models/food2/meat-raw.glb"
+ },
+ {
+  "id": "et_2",
+  "zincir": 9,
+  "kademe": 2,
+  "ad": "Köfte",
+  "model": "res://assets/models/food2/meat-patty.glb"
+ },
+ {
+  "id": "et_3",
+  "zincir": 9,
+  "kademe": 3,
+  "ad": "Sosis",
+  "model": "res://assets/models/food2/sausage.glb"
+ },
+ {
+  "id": "et_4",
+  "zincir": 9,
+  "kademe": 4,
+  "ad": "Çiğ Pastırma",
+  "model": "res://assets/models/food2/bacon-raw.glb"
+ },
+ {
+  "id": "et_5",
+  "zincir": 9,
+  "kademe": 5,
+  "ad": "Pastırma",
+  "model": "res://assets/models/food2/bacon.glb"
+ },
+ {
+  "id": "et_6",
+  "zincir": 9,
+  "kademe": 6,
+  "ad": "Kaburga",
+  "model": "res://assets/models/food2/meat-ribs.glb"
+ },
+ {
+  "id": "et_7",
+  "zincir": 9,
+  "kademe": 7,
+  "ad": "Pişmiş Et",
+  "model": "res://assets/models/food2/meat-cooked.glb"
+ },
+ {
+  "id": "et_8",
+  "zincir": 9,
+  "kademe": 8,
+  "ad": "Hindi",
+  "model": "res://assets/models/food2/turkey.glb"
+ },
+ {
+  "id": "et_9",
+  "zincir": 9,
+  "kademe": 9,
+  "ad": "Bütün Jambon",
+  "model": "res://assets/models/food2/whole-ham.glb"
+ },
+ {
+  "id": "burger_0",
+  "zincir": 10,
+  "kademe": 0,
+  "ad": "Peynir Dilimi",
+  "model": "res://assets/models/food2/cheese-cut.glb"
+ },
+ {
+  "id": "burger_1",
+  "zincir": 10,
+  "kademe": 1,
+  "ad": "Peynir",
+  "model": "res://assets/models/food2/cheese.glb"
+ },
+ {
+  "id": "burger_2",
+  "zincir": 10,
+  "kademe": 2,
+  "ad": "Sosisli",
+  "model": "res://assets/models/food2/hot-dog.glb"
+ },
+ {
+  "id": "burger_3",
+  "zincir": 10,
+  "kademe": 3,
+  "ad": "Çiğ Sosisli",
+  "model": "res://assets/models/food2/hot-dog-raw.glb"
+ },
+ {
+  "id": "burger_4",
+  "zincir": 10,
+  "kademe": 4,
+  "ad": "Mısır Sosisli",
+  "model": "res://assets/models/food2/corn-dog.glb"
+ },
+ {
+  "id": "burger_5",
+  "zincir": 10,
+  "kademe": 5,
+  "ad": "Frikandel",
+  "model": "res://assets/models/food2/frikandel-speciaal.glb"
+ },
+ {
+  "id": "burger_6",
+  "zincir": 10,
+  "kademe": 6,
+  "ad": "Peynirli Burger",
+  "model": "res://assets/models/food2/burger-cheese.glb"
+ },
+ {
+  "id": "burger_7",
+  "zincir": 10,
+  "kademe": 7,
+  "ad": "Duble Burger",
+  "model": "res://assets/models/food2/burger-double.glb"
+ },
+ {
+  "id": "burger_8",
+  "zincir": 10,
+  "kademe": 8,
+  "ad": "Duble Peynirli",
+  "model": "res://assets/models/food2/burger-cheese-double.glb"
+ },
+ {
+  "id": "burger_9",
+  "zincir": 10,
+  "kademe": 9,
+  "ad": "Burger Menü"
+ },
+ {
+  "id": "kizartma_0",
+  "zincir": 11,
+  "kademe": 0,
+  "ad": "Boş Kutu",
+  "model": "res://assets/models/food2/fries-empty.glb"
+ },
+ {
+  "id": "kizartma_1",
+  "zincir": 11,
+  "kademe": 1,
+  "ad": "Patates",
+  "model": "res://assets/models/food2/fries.glb"
+ },
+ {
+  "id": "kizartma_2",
+  "zincir": 11,
+  "kademe": 2,
+  "ad": "Ketçap",
+  "model": "res://assets/models/food2/bottle-ketchup.glb"
+ },
+ {
+  "id": "kizartma_3",
+  "zincir": 11,
+  "kademe": 3,
+  "ad": "Hardal",
+  "model": "res://assets/models/food2/bottle-musterd.glb"
+ },
+ {
+  "id": "kizartma_4",
+  "zincir": 11,
+  "kademe": 4,
+  "ad": "Soda Kutusu",
+  "model": "res://assets/models/food2/soda-can.glb"
+ },
+ {
+  "id": "kizartma_5",
+  "zincir": 11,
+  "kademe": 5,
+  "ad": "Ezik Kutu",
+  "model": "res://assets/models/food2/soda-can-crushed.glb"
+ },
+ {
+  "id": "kizartma_6",
+  "zincir": 11,
+  "kademe": 6,
+  "ad": "Köpük Kutu",
+  "model": "res://assets/models/food2/styrofoam.glb"
+ },
+ {
+  "id": "kizartma_7",
+  "zincir": 11,
+  "kademe": 7,
+  "ad": "Köpük Tabak",
+  "model": "res://assets/models/food2/styrofoam-dinner.glb"
+ },
+ {
+  "id": "kizartma_8",
+  "zincir": 11,
+  "kademe": 8,
+  "ad": "Pizza Kutusu",
+  "model": "res://assets/models/food2/pizza-box.glb"
+ },
+ {
+  "id": "kizartma_9",
+  "zincir": 11,
+  "kademe": 9,
+  "ad": "Paket Servis"
+ },
+ {
+  "id": "deniz_0",
+  "zincir": 12,
+  "kademe": 0,
+  "ad": "Kılçık",
+  "model": "res://assets/models/food2/fish-bones.glb"
+ },
+ {
+  "id": "deniz_1",
+  "zincir": 12,
+  "kademe": 1,
+  "ad": "Midye",
+  "model": "res://assets/models/food2/mussel.glb"
+ },
+ {
+  "id": "deniz_2",
+  "zincir": 12,
+  "kademe": 2,
+  "ad": "Açık Midye",
+  "model": "res://assets/models/food2/mussel-open.glb"
+ },
+ {
+  "id": "deniz_3",
+  "zincir": 12,
+  "kademe": 3,
+  "ad": "Balık",
+  "model": "res://assets/models/food2/fish.glb"
+ },
+ {
+  "id": "deniz_4",
+  "zincir": 12,
+  "kademe": 4,
+  "ad": "Şiş",
+  "model": "res://assets/models/food2/skewer.glb"
+ },
+ {
+  "id": "deniz_5",
+  "zincir": 12,
+  "kademe": 5,
+  "ad": "Sebzeli Maki",
+  "model": "res://assets/models/food2/maki-vegetable.glb"
+ },
+ {
+  "id": "deniz_6",
+  "zincir": 12,
+  "kademe": 6,
+  "ad": "Somonlu Maki",
+  "model": "res://assets/models/food2/maki-salmon.glb"
+ },
+ {
+  "id": "deniz_7",
+  "zincir": 12,
+  "kademe": 7,
+  "ad": "Havyarlı Maki",
+  "model": "res://assets/models/food2/maki-roe.glb"
+ },
+ {
+  "id": "deniz_8",
+  "zincir": 12,
+  "kademe": 8,
+  "ad": "Yumurtalı Suşi",
+  "model": "res://assets/models/food2/sushi-egg.glb"
+ },
+ {
+  "id": "deniz_9",
+  "zincir": 12,
+  "kademe": 9,
+  "ad": "Somonlu Suşi",
+  "model": "res://assets/models/food2/sushi-salmon.glb"
+ },
+ {
+  "id": "asya_0",
+  "zincir": 13,
+  "kademe": 0,
+  "ad": "Çubuk",
+  "model": "res://assets/models/food2/chopstick.glb"
+ },
+ {
+  "id": "asya_1",
+  "zincir": 13,
+  "kademe": 1,
+  "ad": "Süslü Çubuk",
+  "model": "res://assets/models/food2/chopstic-decorative.glb"
+ },
+ {
+  "id": "asya_2",
+  "zincir": 13,
+  "kademe": 2,
+  "ad": "Soya",
+  "model": "res://assets/models/food2/soy.glb"
+ },
+ {
+  "id": "asya_3",
+  "zincir": 13,
+  "kademe": 3,
+  "ad": "Pirinç Topu",
+  "model": "res://assets/models/food2/rice-ball.glb"
+ },
+ {
+  "id": "asya_4",
+  "zincir": 13,
+  "kademe": 4,
+  "ad": "Dim Sum",
+  "model": "res://assets/models/food2/dim-sum.glb"
+ },
+ {
+  "id": "asya_5",
+  "zincir": 13,
+  "kademe": 5,
+  "ad": "Çin Kutusu",
+  "model": "res://assets/models/food2/chinese.glb"
+ },
+ {
+  "id": "asya_6",
+  "zincir": 13,
+  "kademe": 6,
+  "ad": "Buharlı Tencere",
+  "model": "res://assets/models/food2/steamer.glb"
+ },
+ {
+  "id": "asya_7",
+  "zincir": 13,
+  "kademe": 7,
+  "ad": "Et Suyu",
+  "model": "res://assets/models/food2/bowl-broth.glb"
+ },
+ {
+  "id": "asya_8",
+  "zincir": 13,
+  "kademe": 8,
+  "ad": "Çorba",
+  "model": "res://assets/models/food2/bowl-soup.glb"
+ },
+ {
+  "id": "asya_9",
+  "zincir": 13,
+  "kademe": 9,
+  "ad": "Asya Ziyafeti"
+ },
+ {
+  "id": "kahvalti_0",
+  "zincir": 14,
+  "kademe": 0,
+  "ad": "Yumurta",
+  "model": "res://assets/models/food2/egg.glb"
+ },
+ {
+  "id": "kahvalti_1",
+  "zincir": 14,
+  "kademe": 1,
+  "ad": "Yarım Yumurta",
+  "model": "res://assets/models/food2/egg-half.glb"
+ },
+ {
+  "id": "kahvalti_2",
+  "zincir": 14,
+  "kademe": 2,
+  "ad": "Haşlanmış",
+  "model": "res://assets/models/food2/egg-cooked.glb"
+ },
+ {
+  "id": "kahvalti_3",
+  "zincir": 14,
+  "kademe": 3,
+  "ad": "Yumurtalık",
+  "model": "res://assets/models/food2/egg-cup.glb"
+ },
+ {
+  "id": "kahvalti_4",
+  "zincir": 14,
+  "kademe": 4,
+  "ad": "Gevrek",
+  "model": "res://assets/models/food2/bowl-cereal.glb"
+ },
+ {
+  "id": "kahvalti_5",
+  "zincir": 14,
+  "kademe": 5,
+  "ad": "Bal",
+  "model": "res://assets/models/food2/honey.glb"
+ },
+ {
+  "id": "kahvalti_6",
+  "zincir": 14,
+  "kademe": 6,
+  "ad": "Fıstık Ezmesi",
+  "model": "res://assets/models/food2/peanut-butter.glb"
+ },
+ {
+  "id": "kahvalti_7",
+  "zincir": 14,
+  "kademe": 7,
+  "ad": "Kahve",
+  "model": "res://assets/models/food2/cup-coffee.glb"
+ },
+ {
+  "id": "kahvalti_8",
+  "zincir": 14,
+  "kademe": 8,
+  "ad": "Çay",
+  "model": "res://assets/models/food2/cup-tea.glb"
+ },
+ {
+  "id": "kahvalti_9",
+  "zincir": 14,
+  "kademe": 9,
+  "ad": "Kahvaltı Tepsisi"
+ },
+ {
+  "id": "sicak_0",
+  "zincir": 15,
+  "kademe": 0,
+  "ad": "Bardak",
+  "model": "res://assets/models/food2/cup.glb"
+ },
+ {
+  "id": "sicak_1",
+  "zincir": 15,
+  "kademe": 1,
+  "ad": "Kupa",
+  "model": "res://assets/models/food2/mug.glb"
+ },
+ {
+  "id": "sicak_2",
+  "zincir": 15,
+  "kademe": 2,
+  "ad": "Fincan Tabağı",
+  "model": "res://assets/models/food2/cup-saucer.glb"
+ },
+ {
+  "id": "sicak_3",
+  "zincir": 15,
+  "kademe": 3,
+  "ad": "Cezve",
+  "model": "res://assets/models/food2/pot.glb"
+ },
+ {
+  "id": "sicak_4",
+  "zincir": 15,
+  "kademe": 4,
+  "ad": "Kapaklı Cezve",
+  "model": "res://assets/models/food2/pot-lid.glb"
+ },
+ {
+  "id": "sicak_5",
+  "zincir": 15,
+  "kademe": 5,
+  "ad": "Frape",
+  "model": "res://assets/models/food2/frappe.glb"
+ },
+ {
+  "id": "sicak_6",
+  "zincir": 15,
+  "kademe": 6,
+  "ad": "Karton Bardak",
+  "model": "res://assets/models/food2/carton-small.glb"
+ },
+ {
+  "id": "sicak_7",
+  "zincir": 15,
+  "kademe": 7,
+  "ad": "Karton",
+  "model": "res://assets/models/food2/carton.glb"
+ },
+ {
+  "id": "sicak_8",
+  "zincir": 15,
+  "kademe": 8,
+  "ad": "Kahve Torbası",
+  "model": "res://assets/models/food2/bag.glb"
+ },
+ {
+  "id": "sicak_9",
+  "zincir": 15,
+  "kademe": 9,
+  "ad": "Kahve Servisi"
+ },
+ {
+  "id": "soguk_0",
+  "zincir": 16,
+  "kademe": 0,
+  "ad": "Cam Bardak",
+  "model": "res://assets/models/food2/glass.glb"
+ },
+ {
+  "id": "soguk_1",
+  "zincir": 16,
+  "kademe": 1,
+  "ad": "Soda",
+  "model": "res://assets/models/food2/soda.glb"
+ },
+ {
+  "id": "soguk_2",
+  "zincir": 16,
+  "kademe": 2,
+  "ad": "Soda Bardağı",
+  "model": "res://assets/models/food2/soda-glass.glb"
+ },
+ {
+  "id": "soguk_3",
+  "zincir": 16,
+  "kademe": 3,
+  "ad": "Soda Şişesi",
+  "model": "res://assets/models/food2/soda-bottle.glb"
+ },
+ {
+  "id": "soguk_4",
+  "zincir": 16,
+  "kademe": 4,
+  "ad": "Kutu",
+  "model": "res://assets/models/food2/can.glb"
+ },
+ {
+  "id": "soguk_5",
+  "zincir": 16,
+  "kademe": 5,
+  "ad": "Açık Kutu",
+  "model": "res://assets/models/food2/can-open.glb"
+ },
+ {
+  "id": "soguk_6",
+  "zincir": 16,
+  "kademe": 6,
+  "ad": "Küçük Kutu",
+  "model": "res://assets/models/food2/can-small.glb"
+ },
+ {
+  "id": "soguk_7",
+  "zincir": 16,
+  "kademe": 7,
+  "ad": "Kokteyl",
+  "model": "res://assets/models/food2/cocktail.glb"
+ },
+ {
+  "id": "soguk_8",
+  "zincir": 16,
+  "kademe": 8,
+  "ad": "Şarap Kadehi",
+  "model": "res://assets/models/food2/glass-wine.glb"
+ },
+ {
+  "id": "soguk_9",
+  "zincir": 16,
+  "kademe": 9,
+  "ad": "Buzluk"
+ },
+ {
+  "id": "sise_0",
+  "zincir": 17,
+  "kademe": 0,
+  "ad": "Tuzluk",
+  "model": "res://assets/models/food2/shaker-salt.glb"
+ },
+ {
+  "id": "sise_1",
+  "zincir": 17,
+  "kademe": 1,
+  "ad": "Biberlik",
+  "model": "res://assets/models/food2/shaker-pepper.glb"
+ },
+ {
+  "id": "sise_2",
+  "zincir": 17,
+  "kademe": 2,
+  "ad": "Karabiber",
+  "model": "res://assets/models/food2/pepper.glb"
+ },
+ {
+  "id": "sise_3",
+  "zincir": 17,
+  "kademe": 3,
+  "ad": "Biber Değirmeni",
+  "model": "res://assets/models/food2/pepper-mill.glb"
+ },
+ {
+  "id": "sise_4",
+  "zincir": 17,
+  "kademe": 4,
+  "ad": "Havan",
+  "model": "res://assets/models/food2/mortar.glb"
+ },
+ {
+  "id": "sise_5",
+  "zincir": 17,
+  "kademe": 5,
+  "ad": "Havan Eli",
+  "model": "res://assets/models/food2/mortar-pestle.glb"
+ },
+ {
+  "id": "sise_6",
+  "zincir": 17,
+  "kademe": 6,
+  "ad": "Şişe"
+ },
+ {
+  "id": "sise_7",
+  "zincir": 17,
+  "kademe": 7,
+  "ad": "Beyaz Şarap",
+  "model": "res://assets/models/food2/wine-white.glb"
+ },
+ {
+  "id": "sise_8",
+  "zincir": 17,
+  "kademe": 8,
+  "ad": "Kırmızı Şarap",
+  "model": "res://assets/models/food2/wine-red.glb"
+ },
+ {
+  "id": "sise_9",
+  "zincir": 17,
+  "kademe": 9,
+  "ad": "Baharat Rafı"
+ },
+ {
+  "id": "alet_0",
+  "zincir": 18,
+  "kademe": 0,
+  "ad": "Kaşık",
+  "model": "res://assets/models/food2/utensil-spoon.glb"
+ },
+ {
+  "id": "alet_1",
+  "zincir": 18,
+  "kademe": 1,
+  "ad": "Çatal",
+  "model": "res://assets/models/food2/utensil-fork.glb"
+ },
+ {
+  "id": "alet_2",
+  "zincir": 18,
+  "kademe": 2,
+  "ad": "Bıçak",
+  "model": "res://assets/models/food2/utensil-knife.glb"
+ },
+ {
+  "id": "alet_3",
+  "zincir": 18,
+  "kademe": 3,
+  "ad": "Çırpıcı",
+  "model": "res://assets/models/food2/whisk.glb"
+ },
+ {
+  "id": "alet_4",
+  "zincir": 18,
+  "kademe": 4,
+  "ad": "Tahta Kaşık",
+  "model": "res://assets/models/food2/cooking-spoon.glb"
+ },
+ {
+  "id": "alet_5",
+  "zincir": 18,
+  "kademe": 5,
+  "ad": "Spatula",
+  "model": "res://assets/models/food2/cooking-spatula.glb"
+ },
+ {
+  "id": "alet_6",
+  "zincir": 18,
+  "kademe": 6,
+  "ad": "Servis Çatalı",
+  "model": "res://assets/models/food2/cooking-fork.glb"
+ },
+ {
+  "id": "alet_7",
+  "zincir": 18,
+  "kademe": 7,
+  "ad": "Şef Bıçağı",
+  "model": "res://assets/models/food2/cooking-knife.glb"
+ },
+ {
+  "id": "alet_8",
+  "zincir": 18,
+  "kademe": 8,
+  "ad": "Oklava",
+  "model": "res://assets/models/food2/rollingPin.glb"
+ },
+ {
+  "id": "alet_9",
+  "zincir": 18,
+  "kademe": 9,
+  "ad": "Bıçaklık",
+  "model": "res://assets/models/food2/knife-block.glb"
+ },
+ {
+  "id": "tencere_0",
+  "zincir": 19,
+  "kademe": 0,
+  "ad": "Tava",
+  "model": "res://assets/models/food2/pan.glb"
+ },
+ {
+  "id": "tencere_1",
+  "zincir": 19,
+  "kademe": 1,
+  "ad": "Kızartma Tavası",
+  "model": "res://assets/models/food2/frying-pan.glb"
+ },
+ {
+  "id": "tencere_2",
+  "zincir": 19,
+  "kademe": 2,
+  "ad": "Kapaklı Tava",
+  "model": "res://assets/models/food2/frying-pan-lid.glb"
+ },
+ {
+  "id": "tencere_3",
+  "zincir": 19,
+  "kademe": 3,
+  "ad": "Güveç",
+  "model": "res://assets/models/food2/pan-stew.glb"
+ },
+ {
+  "id": "tencere_4",
+  "zincir": 19,
+  "kademe": 4,
+  "ad": "Tencere",
+  "model": "res://assets/models/food2/pot-stew.glb"
+ },
+ {
+  "id": "tencere_5",
+  "zincir": 19,
+  "kademe": 5,
+  "ad": "Kapaklı Tencere",
+  "model": "res://assets/models/food2/pot-stew-lid.glb"
+ },
+ {
+  "id": "tencere_6",
+  "zincir": 19,
+  "kademe": 6,
+  "ad": "Tajin",
+  "model": "res://assets/models/food2/tajine.glb"
+ },
+ {
+  "id": "tencere_7",
+  "zincir": 19,
+  "kademe": 7,
+  "ad": "Kapaklı Tajin",
+  "model": "res://assets/models/food2/tajine-lid.glb"
+ },
+ {
+  "id": "tencere_8",
+  "zincir": 19,
+  "kademe": 8,
+  "ad": "Fıçı",
+  "model": "res://assets/models/food2/barrel.glb"
+ },
+ {
+  "id": "tencere_9",
+  "zincir": 19,
+  "kademe": 9,
+  "ad": "Mutfak Seti"
+ },
+ {
+  "id": "sofra_0",
+  "zincir": 20,
+  "kademe": 0,
+  "ad": "Tabak",
+  "model": "res://assets/models/food2/plate.glb"
+ },
+ {
+  "id": "sofra_1",
+  "zincir": 20,
+  "kademe": 1,
+  "ad": "Derin Tabak",
+  "model": "res://assets/models/food2/plate-deep.glb"
+ },
+ {
+  "id": "sofra_2",
+  "zincir": 20,
+  "kademe": 2,
+  "ad": "Yemek Tabağı",
+  "model": "res://assets/models/food2/plate-dinner.glb"
+ },
+ {
+  "id": "sofra_3",
+  "zincir": 20,
+  "kademe": 3,
+  "ad": "Dikdörtgen Tabak",
+  "model": "res://assets/models/food2/plate-rectangle.glb"
+ },
+ {
+  "id": "sofra_4",
+  "zincir": 20,
+  "kademe": 4,
+  "ad": "Kâse",
+  "model": "res://assets/models/food2/bowl.glb"
+ },
+ {
+  "id": "sofra_5",
+  "zincir": 20,
+  "kademe": 5,
+  "ad": "Lahana Turşusu",
+  "model": "res://assets/models/food2/plate-sauerkraut.glb"
+ },
+ {
+  "id": "sofra_6",
+  "zincir": 20,
+  "kademe": 6,
+  "ad": "Japon Tahtası",
+  "model": "res://assets/models/food2/cutting-board-japanese.glb"
+ },
+ {
+  "id": "sofra_7",
+  "zincir": 20,
+  "kademe": 7,
+  "ad": "Peynir Bıçağı",
+  "model": "res://assets/models/food2/cheese-slicer.glb"
+ },
+ {
+  "id": "sofra_8",
+  "zincir": 20,
+  "kademe": 8,
+  "ad": "Pasta Bıçağı",
+  "model": "res://assets/models/food2/cake-slicer.glb"
+ },
+ {
+  "id": "sofra_9",
+  "zincir": 20,
+  "kademe": 9,
+  "ad": "Sofra Takımı"
+ },
+ {
+  "id": "hediye_0",
+  "zincir": 21,
+  "kademe": 0,
+  "ad": "Küçük Kutu",
+  "model": "res://assets/models/festive/present-a-cube.glb"
+ },
+ {
+  "id": "hediye_1",
+  "zincir": 21,
+  "kademe": 1,
+  "ad": "Yuvarlak Kutu",
+  "model": "res://assets/models/festive/present-a-round.glb"
+ },
+ {
+  "id": "hediye_2",
+  "zincir": 21,
+  "kademe": 2,
+  "ad": "Uzun Kutu",
+  "model": "res://assets/models/festive/present-a-rectangle.glb"
+ },
+ {
+  "id": "hediye_3",
+  "zincir": 21,
+  "kademe": 3,
+  "ad": "Süslü Kutu",
+  "model": "res://assets/models/festive/present-b-cube.glb"
+ },
+ {
+  "id": "hediye_4",
+  "zincir": 21,
+  "kademe": 4,
+  "ad": "Süslü Yuvarlak",
+  "model": "res://assets/models/festive/present-b-round.glb"
+ },
+ {
+  "id": "hediye_5",
+  "zincir": 21,
+  "kademe": 5,
+  "ad": "Süslü Uzun",
+  "model": "res://assets/models/festive/present-b-rectangle.glb"
+ },
+ {
+  "id": "hediye_6",
+  "zincir": 21,
+  "kademe": 6,
+  "ad": "Kırmızı Çorap",
+  "model": "res://assets/models/festive/sock-red.glb"
+ },
+ {
+  "id": "hediye_7",
+  "zincir": 21,
+  "kademe": 7,
+  "ad": "Yeşil Çorap",
+  "model": "res://assets/models/festive/sock-green.glb"
+ },
+ {
+  "id": "hediye_8",
+  "zincir": 21,
+  "kademe": 8,
+  "ad": "Çelenk",
+  "model": "res://assets/models/festive/wreath.glb"
+ },
+ {
+  "id": "hediye_9",
+  "zincir": 21,
+  "kademe": 9,
+  "ad": "Süslü Çelenk",
+  "model": "res://assets/models/festive/wreath-decorated.glb"
+ },
+ {
+  "id": "kar_0",
+  "zincir": 22,
+  "kademe": 0,
+  "ad": "Kar Tanesi",
+  "model": "res://assets/models/festive/snowflake-a.glb"
+ },
+ {
+  "id": "kar_1",
+  "zincir": 22,
+  "kademe": 1,
+  "ad": "İkinci Tane",
+  "model": "res://assets/models/festive/snowflake-b.glb"
+ },
+ {
+  "id": "kar_2",
+  "zincir": 22,
+  "kademe": 2,
+  "ad": "Üçüncü Tane",
+  "model": "res://assets/models/festive/snowflake-c.glb"
+ },
+ {
+  "id": "kar_3",
+  "zincir": 22,
+  "kademe": 3,
+  "ad": "Kar Yığını",
+  "model": "res://assets/models/festive/snow-pile.glb"
+ },
+ {
+  "id": "kar_4",
+  "zincir": 22,
+  "kademe": 4,
+  "ad": "Kar Siperi",
+  "model": "res://assets/models/festive/snow-bunker.glb"
+ },
+ {
+  "id": "kar_5",
+  "zincir": 22,
+  "kademe": 5,
+  "ad": "Kardan Adam",
+  "model": "res://assets/models/festive/snowman.glb"
+ },
+ {
+  "id": "kar_6",
+  "zincir": 22,
+  "kademe": 6,
+  "ad": "Şapkalı Kardan Adam",
+  "model": "res://assets/models/festive/snowman-hat.glb"
+ },
+ {
+  "id": "kar_7",
+  "zincir": 22,
+  "kademe": 7,
+  "ad": "Kızak",
+  "model": "res://assets/models/festive/sled.glb"
+ },
+ {
+  "id": "kar_8",
+  "zincir": 22,
+  "kademe": 8,
+  "ad": "Uzun Kızak",
+  "model": "res://assets/models/festive/sled-long.glb"
+ },
+ {
+  "id": "kar_9",
+  "zincir": 22,
+  "kademe": 9,
+  "ad": "Ren Geyiği",
+  "model": "res://assets/models/festive/reindeer.glb"
+ },
+ {
+  "id": "tren_0",
+  "zincir": 23,
+  "kademe": 0,
+  "ad": "Düz Ray",
+  "model": "res://assets/models/festive/trainset-rail-straight.glb"
+ },
+ {
+  "id": "tren_1",
+  "zincir": 23,
+  "kademe": 1,
+  "ad": "Kavisli Ray",
+  "model": "res://assets/models/festive/trainset-rail-bend.glb"
+ },
+ {
+  "id": "tren_2",
+  "zincir": 23,
+  "kademe": 2,
+  "ad": "Köşe Ray",
+  "model": "res://assets/models/festive/trainset-rail-corner.glb"
+ },
+ {
+  "id": "tren_3",
+  "zincir": 23,
+  "kademe": 3,
+  "ad": "Kısa Platform",
+  "model": "res://assets/models/festive/train-wagon-flat-short.glb"
+ },
+ {
+  "id": "tren_4",
+  "zincir": 23,
+  "kademe": 4,
+  "ad": "Platform Vagon",
+  "model": "res://assets/models/festive/train-wagon-flat.glb"
+ },
+ {
+  "id": "tren_5",
+  "zincir": 23,
+  "kademe": 5,
+  "ad": "Kısa Vagon",
+  "model": "res://assets/models/festive/train-wagon-short.glb"
+ },
+ {
+  "id": "tren_6",
+  "zincir": 23,
+  "kademe": 6,
+  "ad": "Vagon",
+  "model": "res://assets/models/festive/train-wagon.glb"
+ },
+ {
+  "id": "tren_7",
+  "zincir": 23,
+  "kademe": 7,
+  "ad": "Kütük Vagonu",
+  "model": "res://assets/models/festive/train-wagon-logs.glb"
+ },
+ {
+  "id": "tren_8",
+  "zincir": 23,
+  "kademe": 8,
+  "ad": "Kömür Vagonu",
+  "model": "res://assets/models/festive/train-tender.glb"
+ },
+ {
+  "id": "tren_9",
+  "zincir": 23,
+  "kademe": 9,
+  "ad": "Lokomotif",
+  "model": "res://assets/models/festive/train-locomotive.glb"
+ }
+]

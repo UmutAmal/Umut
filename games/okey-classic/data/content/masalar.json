@@ -1,0 +1,84 @@
+{
+ "masalar": [
+  {
+   "id": "masa_0",
+   "ad": "Kahvehane",
+   "sira": 0,
+   "kadro": [
+    "bot_04",
+    "bot_08",
+    "bot_12"
+   ]
+  },
+  {
+   "id": "masa_1",
+   "ad": "Çay Bahçesi",
+   "sira": 1,
+   "kadro": [
+    "bot_00",
+    "bot_05",
+    "bot_16"
+   ]
+  },
+  {
+   "id": "masa_2",
+   "ad": "Emekli Kulübü",
+   "sira": 2,
+   "kadro": [
+    "bot_09",
+    "bot_13",
+    "bot_17"
+   ]
+  },
+  {
+   "id": "masa_3",
+   "ad": "Sahil Kıraathanesi",
+   "sira": 3,
+   "kadro": [
+    "bot_01",
+    "bot_06",
+    "bot_10"
+   ]
+  },
+  {
+   "id": "masa_4",
+   "ad": "Kışlık Salon",
+   "sira": 4,
+   "kadro": [
+    "bot_02",
+    "bot_14",
+    "bot_18"
+   ]
+  },
+  {
+   "id": "masa_5",
+   "ad": "Vapur Salonu",
+   "sira": 5,
+   "kadro": [
+    "bot_07",
+    "bot_11",
+    "bot_15"
+   ]
+  },
+  {
+   "id": "masa_6",
+   "ad": "Mahalle Odası",
+   "sira": 6,
+   "kadro": [
+    "bot_03",
+    "bot_19",
+    "bot_22"
+   ]
+  },
+  {
+   "id": "masa_7",
+   "ad": "Gece Masası",
+   "sira": 7,
+   "kadro": [
+    "bot_20",
+    "bot_21",
+    "bot_23"
+   ]
+  }
+ ]
+}

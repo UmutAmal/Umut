@@ -1,0 +1,14 @@
+Quaternius — CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Bu klasördeki 3B modeller Quaternius (quaternius.com) tarafından CC0 ile
+yayımlanmıştır: kişisel ve ticari projelerde serbestçe kullanılabilir,
+ATIF GEREKMEZ.
+
+Doğrulama: 2026-08-12'de resmî paket sayfasından teyit edildi.
+Kaynak: https://quaternius.com/packs/ultimatemodularcharacters.html
+
+NEDEN BU DOSYA VAR: depo kuralı "sevk edilen her üçüncü taraf varlığın lisans
+kaydında satırı olmalı" diyor. Bu klasör ve q_env klasörü kayda hiç girmemişti
+ve içlerinde lisans dosyası da yoktu — yani kullanım hakkı vardı ama KANITI
+yoktu. Denetimde bulunup eklendi.

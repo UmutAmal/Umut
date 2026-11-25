@@ -1,0 +1,10 @@
+{
+  "asset_id": "dash_coin",
+  "game": "meme-dash-arena",
+  "generator": "scripts/generate_audio_placeholders.py",
+  "sample_rate": 22050,
+  "base_frequency": 960.0,
+  "duration_seconds": 0.1,
+  "bend": 160.0,
+  "license_status": "internal_original"
+}

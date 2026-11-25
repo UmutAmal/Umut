@@ -1,0 +1,104 @@
+[gd_resource type="Theme" load_steps=7 format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/bangers/Bangers-Regular.ttf" id="Yuz"]
+
+[sub_resource type="StyleBoxFlat" id="Btn"]
+bg_color = Color(1.00000, 0.41961, 0.34118, 1.0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.67000, 0.24614, 0.18886, 1.0)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+content_margin_left = 32
+content_margin_right = 32
+content_margin_top = 8
+content_margin_bottom = 8
+
+[sub_resource type="StyleBoxFlat" id="BtnHov"]
+bg_color = Color(0.98500, 0.59054, 0.53723, 1.0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.67000, 0.24614, 0.18886, 1.0)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+content_margin_left = 32
+content_margin_right = 32
+content_margin_top = 8
+content_margin_bottom = 8
+
+[sub_resource type="StyleBoxFlat" id="BtnBas"]
+bg_color = Color(0.67000, 0.24614, 0.18886, 1.0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.67000, 0.24614, 0.18886, 1.0)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+content_margin_left = 32
+content_margin_right = 32
+content_margin_top = 8
+content_margin_bottom = 8
+
+[sub_resource type="StyleBoxFlat" id="Panel"]
+bg_color = Color(1.00000, 1.00000, 1.00000, 1.0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.46425, 0.46425, 0.46425, 1.0)
+corner_radius_top_left = 26
+corner_radius_top_right = 26
+corner_radius_bottom_right = 26
+corner_radius_bottom_left = 26
+content_margin_left = 32
+content_margin_right = 32
+content_margin_top = 8
+content_margin_bottom = 8
+
+[sub_resource type="StyleBoxFlat" id="Giris"]
+bg_color = Color(1.00000, 1.00000, 1.00000, 1.0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.46425, 0.46425, 0.46425, 1.0)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+content_margin_left = 32
+content_margin_right = 32
+content_margin_top = 8
+content_margin_bottom = 8
+
+[resource]
+default_font = ExtResource("Yuz")
+Button/colors/font_color = Color(0.14280, 0.14280, 0.14280, 1.0)
+Button/colors/font_hover_color = Color(0.14280, 0.14280, 0.14280, 1.0)
+Button/colors/font_pressed_color = Color(0.14280, 0.14280, 0.14280, 1.0)
+Button/colors/font_disabled_color = Color(0.35710, 0.35710, 0.35710, 1.0)
+Button/styles/normal = SubResource("Btn")
+Button/styles/hover = SubResource("BtnHov")
+Button/styles/pressed = SubResource("BtnBas")
+Button/styles/disabled = SubResource("Giris")
+Button/styles/focus = SubResource("BtnHov")
+Label/colors/font_color = Color(0.14280, 0.14280, 0.14280, 1.0)
+Label/colors/font_outline_color = Color(0.14280, 0.14280, 0.14280, 0.55)
+PanelContainer/styles/panel = SubResource("Panel")
+Panel/styles/panel = SubResource("Panel")
+PopupPanel/styles/panel = SubResource("Panel")
+LineEdit/styles/normal = SubResource("Giris")
+LineEdit/colors/font_color = Color(0.14280, 0.14280, 0.14280, 1.0)
+ProgressBar/styles/background = SubResource("Giris")
+ProgressBar/styles/fill = SubResource("Btn")

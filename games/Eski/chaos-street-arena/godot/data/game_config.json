@@ -1,0 +1,23 @@
+{
+  "game_id": "chaos_street_arena",
+  "public_name": "Chaos Street Arena",
+  "map_count": 18,
+  "missions_per_map": 20,
+  "primary_stage_count": 360,
+  "target_orientation": "landscape",
+  "progression": {
+    "medals": [
+      "bronze",
+      "silver",
+      "gold"
+    ],
+    "currencies": [
+      "style_points"
+    ],
+    "unlock_tracks": [
+      "costumes",
+      "freeplay_spawns",
+      "boss_cards"
+    ]
+  }
+}

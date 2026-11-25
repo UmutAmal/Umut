@@ -1,0 +1,1529 @@
+{
+  "schema_version": 1,
+  "game_id": "chaos_street_arena",
+  "target_stage_count": 360,
+  "group_structure": "18 maps x 20 missions",
+  "status": "production_backlog",
+  "catalogs": {
+    "breakable_props": [
+      {
+        "id": "chaos_breakable_prop_001",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_002",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_003",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_004",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_005",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_006",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_007",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_008",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_009",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_010",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_011",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_012",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_013",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_014",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_015",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_016",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_017",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_018",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_019",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_020",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_021",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_022",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_023",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_024",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_025",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_026",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_027",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_028",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_029",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_030",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_031",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_032",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_033",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_034",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_035",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_036",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_037",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_038",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_039",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_040",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_041",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_042",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_043",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_044",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_045",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_046",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_047",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_048",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_049",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_050",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_051",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_052",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_053",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_054",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_055",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_056",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_057",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_058",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_059",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_060",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_061",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_062",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_063",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_064",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_065",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_066",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_067",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_068",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_069",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_070",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_071",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_072",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_073",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_074",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_075",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_076",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_077",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_078",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_079",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_080",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_081",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_082",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_083",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_084",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_085",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_086",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_087",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_088",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_089",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_090",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_091",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_092",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_093",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_094",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_095",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_096",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_097",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_098",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_099",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_100",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_101",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_102",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_103",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_104",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_105",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_106",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_107",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_108",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_109",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_110",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_111",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_112",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_113",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_114",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_115",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_116",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_117",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_118",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_119",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_breakable_prop_120",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      }
+    ],
+    "npc_archetypes": [
+      {
+        "id": "chaos_npc_archetype_001",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_002",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_003",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_004",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_005",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_006",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_007",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_008",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_009",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_010",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_011",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_012",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_013",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_014",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_015",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_016",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_017",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_018",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_019",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_020",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_021",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_022",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_023",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_npc_archetype_024",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      }
+    ],
+    "boss_phase_cards": [
+      {
+        "id": "chaos_boss_phase_001",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_002",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_003",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_004",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_005",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_006",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_007",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_008",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_009",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_010",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_011",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_012",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_013",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_014",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_015",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_016",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_017",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_018",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_019",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_020",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_021",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_022",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_023",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_024",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_025",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_026",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_027",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_028",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_029",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_030",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_031",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_032",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_033",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_034",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_035",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_boss_phase_036",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      }
+    ],
+    "audio_variants": [
+      {
+        "id": "chaos_sfx_001",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_002",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_003",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_004",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_005",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_006",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_007",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_008",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_009",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_010",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_011",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_012",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_013",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_014",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_015",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_016",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_017",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_018",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_019",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_020",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_021",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_022",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_023",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_024",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_025",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_026",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_027",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_028",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_029",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_030",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_031",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_032",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_033",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_034",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_035",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_036",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_037",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_038",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_039",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_040",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_041",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_042",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_043",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_044",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_045",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_046",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_047",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_048",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_049",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_050",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_051",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_052",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_053",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_054",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_055",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_056",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_057",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_058",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_059",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_060",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_061",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_062",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_063",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_064",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_065",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_066",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_067",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_068",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_069",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_070",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_071",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      },
+      {
+        "id": "chaos_sfx_072",
+        "status": "atlas_seeded",
+        "license_status": "internal_original_or_vetted_cc0",
+        "atlas_id": "chaos_street_production_atlas_v1"
+      }
+    ]
+  }
+}

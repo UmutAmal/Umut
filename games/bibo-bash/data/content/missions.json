@@ -1,0 +1,119 @@
+{
+  "mission_types": [
+    {
+      "type": "destruction",
+      "goal": "Break enough props before the timer runs out to hit the Hype target — pure smash-the-block chaos.",
+      "win_condition": "props_broken >= target_props (each break fires HypeSystem.add_break = 50 x combo). Mission clears the instant the count is met.",
+      "fail_condition": "time_remaining <= 0 with props_broken < target_props. No lose-on-damage; Bibo cannot die here.",
+      "target_range": [
+        8,
+        40
+      ],
+      "time_limit_sec": [
+        45,
+        120
+      ],
+      "medal_multipliers": {
+        "bronze": 1,
+        "silver": 1.5,
+        "gold": 2.2
+      }
+    },
+    {
+      "type": "combo",
+      "goal": "Chain breaks and NPC bops without ever letting the 2.0s COMBO_WINDOW expire, driving the combo counter as high as possible.",
+      "win_condition": "peak combo value (HypeSystem.combo) >= target_combo before time runs out. One punch can hit every prop+NPC in the 2.2 range/arc at once, so crowds are combo fuel.",
+      "fail_condition": "time_remaining <= 0 with peak_combo < target_combo. Letting _combo_timer decay to 0 resets combo but does not fail the run — it just costs progress.",
+      "target_range": [
+        6,
+        30
+      ],
+      "time_limit_sec": [
+        40,
+        90
+      ],
+      "medal_multipliers": {
+        "bronze": 1,
+        "silver": 1.6,
+        "gold": 2.5
+      }
+    },
+    {
+      "type": "survive",
+      "goal": "Stay upright inside a shrinking safe zone while Tidy Bots flood in, keeping Hype flowing until the clock empties.",
+      "win_condition": "time_remaining reaches 0 while player_hp > 0. Survive the full duration; bopping bots (add_bop = 20 x combo) both scores and thins the crowd.",
+      "fail_condition": "player_hp <= 0 (drained by Tidy Bot contact) before the timer ends.",
+      "target_range": [
+        3,
+        12
+      ],
+      "time_limit_sec": [
+        60,
+        150
+      ],
+      "medal_multipliers": {
+        "bronze": 1,
+        "silver": 1.4,
+        "gold": 2
+      }
+    },
+    {
+      "type": "escape",
+      "goal": "Cause a set amount of chaos, then sprint to the marked exit before the pursuing Tidy Bot pack corners Bibo.",
+      "win_condition": "reach exit_marker after chaos_quota (breaks+bops) >= target_quota. Bibo's move_speed 6.0 outpaces NPC 4.5, so the escape is a clean kite if you don't get boxed in.",
+      "fail_condition": "caught (bot contact for > grab_hold_sec while inside panic_radius 5.0) OR time_remaining <= 0 before reaching the exit.",
+      "target_range": [
+        10,
+        35
+      ],
+      "time_limit_sec": [
+        50,
+        100
+      ],
+      "medal_multipliers": {
+        "bronze": 1,
+        "silver": 1.5,
+        "gold": 2.3
+      }
+    },
+    {
+      "type": "boss",
+      "goal": "Wear down a single heavy Foreman Bot — a fortified NPC with inflated max_health and knock-resistance — using props and punches.",
+      "win_condition": "boss_health <= 0. Boss takes 1 damage per landed hit (like props) but ships with max_health in the target_range and a longer 1.2s knock recovery; thrown props deal bonus damage.",
+      "fail_condition": "player_hp <= 0 from boss slams, OR time_remaining <= 0 with boss_health > 0.",
+      "target_range": [
+        8,
+        24
+      ],
+      "time_limit_sec": [
+        70,
+        140
+      ],
+      "medal_multipliers": {
+        "bronze": 1,
+        "silver": 1.5,
+        "gold": 2.4
+      }
+    },
+    {
+      "type": "brawl",
+      "goal": "Clear the block of an active hostile Tidy Bot faction — bop every marked enemy while they fight back and call reinforcements.",
+      "win_condition": "enemies_remaining == 0 (each cleared via take_hit knockout after add_bop). Reinforcement waves add to the count mid-fight; the last bot standing ends it.",
+      "fail_condition": "player_hp <= 0 from massed bot contact, OR time_remaining <= 0 with enemies_remaining > 0.",
+      "target_range": [
+        6,
+        28
+      ],
+      "time_limit_sec": [
+        55,
+        120
+      ],
+      "medal_multipliers": {
+        "bronze": 1,
+        "silver": 1.5,
+        "gold": 2.2
+      }
+    }
+  ],
+  "curve_note": "Across the 20 missions of an arena, difficulty escalates by remixing only real engine parameters — never by inventing systems. The 20 slots follow a fixed rotation of the 6 types: missions 1-5 are teaching beats (destruction, combo, survive, escape, brawl) at the LOW end of each target_range with the HIGH end of each time_limit_sec, so early clears are near-guaranteed; mission 5 is the first boss. Every 5th mission (5, 10, 15, 20) is a boss with rising max_health (8 -> 14 -> 19 -> 24). The remaining slots cycle the five non-boss types twice more, ramping four knobs in lockstep: (1) TARGETS climb from the floor toward the ceiling of each range along a ~1.12x-per-appearance geometric step (e.g. destruction 8 -> 12 -> 18 -> 26 -> 34 -> 40); (2) TIMERS tighten from the high end toward the low end of each time_limit_sec, roughly -8% per appearance, so the same goal must be hit faster; (3) NPC DENSITY scales off the base 3-NPC / 6-prop scene — prop count rises ~1.3x per destruction mission (6 -> 8 -> 11 -> 15 -> 20) and hostile-bot count rises +1-2 per brawl/survive step (3 -> 5 -> 7 -> 9 -> 12), which for combo missions is a benefit (more crowd = easier chains) but for survive/brawl is pressure; (4) HAZARDS layer in from mission 8 onward — starting with 1 always-on hazard (e.g. a sweeping cleanup roller dealing player_hp damage), adding a second by mission 12 and a third by mission 16, plus tightening the survive safe-zone shrink and lowering the escape grab_hold_sec (1.2s -> 0.7s) so bots corner Bibo faster. Medal multipliers stay constant per type (they reward skill, not difficulty), but because Hype = base x combo, the tightening timers and denser crowds naturally raise the score ceiling each mission, so the same gold multiplier demands cleaner combo chains later. Net effect: mission 1 is a relaxed smash at the easy end of every knob; mission 20 is a max-health boss fought amid three live hazards and peak bot density on the shortest timer — same six rule-sets, every value a number the destruction/combo/survive/escape/boss/brawl logic already reads.\""
+}

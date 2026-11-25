@@ -1,0 +1,10 @@
+{
+  "asset_id": "merge_pop",
+  "game": "merge-meme-market",
+  "generator": "scripts/generate_audio_placeholders.py",
+  "sample_rate": 22050,
+  "base_frequency": 740.0,
+  "duration_seconds": 0.16,
+  "bend": 90.0,
+  "license_status": "internal_original"
+}

@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "game_id": "chaos_street_arena",
+  "public_name": "Chaos Street Arena",
+  "runtime_roots": [
+    "games/chaos-street-arena/godot/assets",
+    "games/chaos-street-arena/godot/audio"
+  ],
+  "allowed_license_status": [
+    "internal_original",
+    "cc0_1_0",
+    "public_domain",
+    "ofl_1_1"
+  ],
+  "banned_material": [
+    "brand_logos",
+    "real_meme_faces",
+    "celebrity_or_streamer_likeness",
+    "song_clips",
+    "fan_art",
+    "social_media_screenshots",
+    "unclear_no_copyright_claims"
+  ],
+  "external_sources": [],
+  "assets": [
+    {
+      "asset_id": "chaos_street_production_atlas_v1",
+      "source_path": "games/chaos-street-arena/godot/data/atlas_sources/chaos_street_production_atlas_v1.json",
+      "export_target": "games/chaos-street-arena/godot/assets/generated/chaos_street_production_atlas_v1.png",
+      "license_status": "internal_original",
+      "usage": "production_sprite_atlas_seed"
+    }
+  ],
+  "audio": [
+    {
+      "asset_id": "chaos_street_arena_audio_ui_select",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_select.ogg",
+      "export_target": "games/chaos-street-arena/godot/audio/cc0/kenney/common/ui_select.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_ui_confirm",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_confirm.ogg",
+      "export_target": "games/chaos-street-arena/godot/audio/cc0/kenney/common/ui_confirm.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_ui_back",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_back.ogg",
+      "export_target": "games/chaos-street-arena/godot/audio/cc0/kenney/common/ui_back.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_chaos_hit",
+      "source_path": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_hit.ogg",
+      "export_target": "games/chaos-street-arena/godot/audio/cc0/kenney/chaos-street-arena/chaos_hit.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_chaos_throw",
+      "source_path": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_throw.ogg",
+      "export_target": "games/chaos-street-arena/godot/audio/cc0/kenney/chaos-street-arena/chaos_throw.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_chaos_break",
+      "source_path": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_break.ogg",
+      "export_target": "games/chaos-street-arena/godot/audio/cc0/kenney/chaos-street-arena/chaos_break.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_chaos_alarm",
+      "source_path": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_alarm.ogg",
+      "export_target": "games/chaos-street-arena/godot/audio/cc0/kenney/chaos-street-arena/chaos_alarm.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_chaos_clear",
+      "source_path": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_clear.ogg",
+      "export_target": "games/chaos-street-arena/godot/audio/cc0/kenney/chaos-street-arena/chaos_clear.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_chaos_fail",
+      "source_path": "audio/rendered/cc0/kenney/chaos-street-arena/chaos_fail.ogg",
+      "export_target": "games/chaos-street-arena/godot/audio/cc0/kenney/chaos-street-arena/chaos_fail.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_chaos_loop",
+      "source_path": "audio/rendered/chaos-street-arena/chaos_loop.wav",
+      "export_target": "games/chaos-street-arena/godot/audio/chaos-street-arena/chaos_loop.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_hit_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_hit_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_hit/chaos_hit_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_hit_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_hit_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_hit/chaos_hit_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_hit_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_hit_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_hit/chaos_hit_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_throw_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_throw_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_throw/chaos_throw_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_throw_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_throw_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_throw/chaos_throw_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_throw_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_throw_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_throw/chaos_throw_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_break_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_break/chaos_break_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_break_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_break/chaos_break_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_break_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_break/chaos_break_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_alarm_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_alarm_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_alarm/chaos_alarm_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_alarm_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_alarm_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_alarm/chaos_alarm_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_alarm_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_alarm_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_alarm/chaos_alarm_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_style_rank_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_style_rank_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_style_rank/chaos_style_rank_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_style_rank_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_style_rank_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_style_rank/chaos_style_rank_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_style_rank_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_style_rank_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_style_rank/chaos_style_rank_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_traversal_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_traversal_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_traversal/chaos_traversal_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_traversal_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_traversal_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_traversal/chaos_traversal_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_traversal_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_traversal_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_traversal/chaos_traversal_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_clear_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_clear_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_clear/chaos_clear_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_clear_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_clear_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_clear/chaos_clear_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_clear_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_clear_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_clear/chaos_clear_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_fail_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_fail_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_fail/chaos_fail_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_fail_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_fail_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_fail/chaos_fail_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_fail_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_fail_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_fail/chaos_fail_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_wood_break_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_wood_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_wood_break/chaos_wood_break_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_wood_break_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_wood_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_wood_break/chaos_wood_break_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_wood_break_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_wood_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_wood_break/chaos_wood_break_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_metal_break_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_metal_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_metal_break/chaos_metal_break_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_metal_break_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_metal_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_metal_break/chaos_metal_break_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_metal_break_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_metal_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_metal_break/chaos_metal_break_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_glass_break_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_glass_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_glass_break/chaos_glass_break_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_glass_break_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_glass_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_glass_break/chaos_glass_break_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_glass_break_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_glass_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_glass_break/chaos_glass_break_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_rubber_break_v01",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_rubber_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_rubber_break/chaos_rubber_break_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_rubber_break_v02",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_rubber_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_rubber_break/chaos_rubber_break_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "chaos_street_arena_audio_variant_chaos_rubber_break_v03",
+      "source_path": "games/chaos-street-arena/godot/data/audio_sources/chaos_rubber_break_variants.json",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_rubber_break/chaos_rubber_break_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    }
+  ]
+}

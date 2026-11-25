@@ -1,0 +1,5 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Meme Dash Arena icon">
+  <rect width="512" height="512" rx="108" fill="#10141F"/>
+  <rect x="72" y="72" width="368" height="368" rx="92" fill="#B8FF65"/>
+  <path d="M132 318 L132 168 L194 168 L238 244 L282 168 L344 168 L344 318 L286 318 L286 254 L245 312 L231 312 L190 254 L190 318 Z" fill="#10141F"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Meme Dash runner hero">
+  <rect width="512" height="512" rx="112" fill="#10141F"/>
+  <circle cx="260" cy="132" r="64" fill="#B8FF65"/>
+  <rect x="204" y="196" width="112" height="142" rx="36" fill="#F5F7FC"/>
+  <rect x="148" y="230" width="66" height="32" rx="16" fill="#57E3FF"/>
+  <rect x="300" y="230" width="66" height="32" rx="16" fill="#57E3FF"/>
+  <rect x="196" y="344" width="38" height="106" rx="16" fill="#FF6B57"/>
+  <rect x="278" y="330" width="38" height="120" rx="16" fill="#FF6B57"/>
+</svg>

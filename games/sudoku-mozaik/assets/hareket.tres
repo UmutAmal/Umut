@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="Hareket" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/umuty_engine/scripts/hareket.gd" id="1"]
+
+; MOZAİK SUDOKU HAREKETİ
+; ======================
+; Depo süreleri korunuyor. Tek sapma `sarsinti_adim`: 0,04 → 0,03.
+;
+; NEDEN: sarsıntı bu oyunda YANLIŞ RAKAM uyarısıdır ve tek bir hücreye
+; uygulanır. Diğer oyunlarda sarsıntı kamerayı ya da büyük bir nesneyi
+; sallıyor; burada 88 px'lik bir karo sallanıyor. Aynı genlik küçük nesnede
+; daha şiddetli okunur — ceza gibi hissettirir. Bu oyun oyuncuyu
+; cezalandırmıyor, uyarıyor.
+
+[resource]
+script = ExtResource("1")
+anlik = 0.08
+kisa = 0.14
+orta = 0.24
+uzun = 0.4
+cok_uzun = 0.7
+devasa = 1.2
+sarsinti_adim = 0.03
+nefes = 1.6
+okuma_taban = 1.4
+okuma_karakter = 0.032
+haptik_hafif = 10
+haptik_orta = 20
+haptik_sert = 35
+haptik_agir = 45

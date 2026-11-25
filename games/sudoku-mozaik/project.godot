@@ -1,0 +1,47 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Mozaik Sudoku"
+config/description="On iki sudoku varyantı — Klasik, Parçalı, Köşegen, Kafes, Sandviç, Hiper, Çift-Tek, Ardışık, Termometre, Merkez, Mini 6×6 ve Dev 16×16. Pakete giren 1962 bulmacanın her birinin tek çözümü olduğu makineyle kanıtlandı. Zorluk ipucu sayısıyla değil çözüm yoluyla ölçülür. Çevrimdışı, reklamsız, beş dil."
+config/version="0.1.0"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.6")
+config/icon="res://icon.png"
+
+[autoload]
+
+SaveBus="*res://addons/umuty_engine/autoload/save_bus.gd"
+Loc="*res://scripts/systems/loc.gd"
+
+[audio]
+
+; Düzen ÖLÇÜMDEN üretilir (tools/qa/bus.py) — elle düzenlenmez.
+; Bus çalışma anında yaratılmamalı: varsayılan ayarlarla doğar ve ölçülmüş
+; trim ile Duck (SFX sidechain) atlanır.
+buses/default_bus_layout="res://default_bus_layout.tres"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+[gui]
+
+# Varsayılan tema yazı tipi: metin çizen her yer (Label, Button,
+# `ThemeDB.fallback_font` ile çizen özel `_draw`lar) buradan alır.
+# Space Grotesk — aurora-2048 ile aynı yazı tipi: yeni bir üçüncü taraf
+# varlık eklemeden tam Latin Genişletilmiş kapsamı (Türkçe ğ/ş/İ/ı dâhil,
+# fontTools ile doğrulandı) ve ayırt edici RAKAMLAR. Bu oyunda rakam
+# okunurluğu oyunun kendisidir.
+theme/custom_font="res://assets/fonts/spacegrotesk/SpaceGrotesk.ttf"

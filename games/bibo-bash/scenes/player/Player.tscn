@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bibobashplayer01"]
+
+[ext_resource type="Script" path="res://scripts/entities/player_controller.gd" id="1_pc"]
+
+[sub_resource type="CapsuleShape3D" id="shape_body"]
+radius = 0.4
+height = 1.4
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_pc")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+shape = SubResource("shape_body")
+
+[node name="Body" type="Node3D" parent="."]

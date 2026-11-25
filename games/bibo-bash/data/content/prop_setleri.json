@@ -1,0 +1,67 @@
+{
+ "setler": {
+  "fruit_signs": [
+   "prop_box",
+   "prop_box_large",
+   "prop_box_open",
+   "prop_box_large_open"
+  ],
+  "barrier_rows": [
+   "prop_chest",
+   "prop_barrel",
+   "prop_barrel_open",
+   "prop_bench"
+  ],
+  "tray_lights": [
+   "prop_bottle",
+   "prop_bottle_large",
+   "prop_cabin_window_a",
+   "prop_cabin_window_b"
+  ],
+  "spill_zone_crates": [
+   "prop_bench_short",
+   "prop_resource_planks",
+   "prop_resource_wood",
+   "prop_signpost"
+  ],
+  "mailbox_grid": [
+   "prop_metal_panel",
+   "prop_metal_panel_narrow",
+   "prop_metal_panel_screws",
+   "prop_metal_panel_screws_half"
+  ],
+  "party_rig": [
+   "prop_cabin_window_c",
+   "prop_cabin_window_large"
+  ],
+  "foam_mats": [
+   "prop_tent",
+   "prop_tent_canvas",
+   "prop_tent_canvas_half"
+  ],
+  "dumpster_lane": [
+   "prop_metal_panel_screws_narrow",
+   "prop_structure_metal",
+   "prop_structure_metal_wall",
+   "prop_structure_metal_roof"
+  ],
+  "cabinet_wall": [
+   "prop_structure_metal_floor",
+   "prop_structure_metal_doorway",
+   "prop_cash_register",
+   "prop_lantern"
+  ],
+  "cubicle_maze": [
+   "prop_signpost_single",
+   "prop_fence",
+   "prop_fence_doorway",
+   "prop_fence_fortified"
+  ],
+  "club_fronts": [
+   "prop_rock_a",
+   "prop_rock_b",
+   "prop_rock_c",
+   "prop_rocks_large"
+  ]
+ }
+}

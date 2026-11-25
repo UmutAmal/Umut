@@ -1,0 +1,8 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chaos Street Arena logo">
+  <rect width="1200" height="320" fill="#10141F"/>
+  <rect x="48" y="48" width="224" height="224" rx="52" fill="#57E3FF"/>
+  <path d="M118 224 L168 122 L202 176 L236 98 L198 98 L176 146 L146 98 L108 98 L108 224 Z" fill="#10141F"/>
+  <circle cx="212" cy="210" r="22" fill="#FF6B57"/>
+  <text x="320" y="136" fill="#F5F7FC" font-family="Helvetica, Arial, sans-serif" font-size="70" font-weight="900" letter-spacing="2">CHAOS STREET</text>
+  <text x="322" y="216" fill="#57E3FF" font-family="Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="6">ARENA</text>
+</svg>

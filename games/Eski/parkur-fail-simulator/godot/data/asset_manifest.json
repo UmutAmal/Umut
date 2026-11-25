@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "game_id": "parkour_fail_simulator",
+  "public_name": "Parkour Fail Simulator",
+  "runtime_roots": [
+    "games/parkur-fail-simulator/godot/assets",
+    "games/parkur-fail-simulator/godot/audio"
+  ],
+  "allowed_license_status": [
+    "internal_original",
+    "cc0_1_0",
+    "public_domain",
+    "ofl_1_1"
+  ],
+  "banned_material": [
+    "brand_logos",
+    "real_meme_faces",
+    "celebrity_or_streamer_likeness",
+    "song_clips",
+    "fan_art",
+    "social_media_screenshots",
+    "unclear_no_copyright_claims"
+  ],
+  "external_sources": [],
+  "assets": [
+    {
+      "asset_id": "parkour_fail_production_atlas_v1",
+      "source_path": "games/parkur-fail-simulator/godot/data/atlas_sources/parkour_fail_production_atlas_v1.json",
+      "export_target": "games/parkur-fail-simulator/godot/assets/generated/parkour_fail_production_atlas_v1.png",
+      "license_status": "internal_original",
+      "usage": "production_sprite_atlas_seed"
+    }
+  ],
+  "audio": [
+    {
+      "asset_id": "parkur_fail_simulator_audio_ui_select",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_select.ogg",
+      "export_target": "games/parkur-fail-simulator/godot/audio/cc0/kenney/common/ui_select.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "parkur_fail_simulator_audio_ui_confirm",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_confirm.ogg",
+      "export_target": "games/parkur-fail-simulator/godot/audio/cc0/kenney/common/ui_confirm.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "parkur_fail_simulator_audio_ui_back",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_back.ogg",
+      "export_target": "games/parkur-fail-simulator/godot/audio/cc0/kenney/common/ui_back.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "parkur_fail_simulator_audio_parkour_jump",
+      "source_path": "audio/rendered/cc0/kenney/parkour-fail-simulator/parkour_jump.ogg",
+      "export_target": "games/parkur-fail-simulator/godot/audio/cc0/kenney/parkour-fail-simulator/parkour_jump.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "parkur_fail_simulator_audio_parkour_fail",
+      "source_path": "audio/rendered/cc0/kenney/parkour-fail-simulator/parkour_fail.ogg",
+      "export_target": "games/parkur-fail-simulator/godot/audio/cc0/kenney/parkour-fail-simulator/parkour_fail.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "parkur_fail_simulator_audio_parkour_goal",
+      "source_path": "audio/rendered/cc0/kenney/parkour-fail-simulator/parkour_goal.ogg",
+      "export_target": "games/parkur-fail-simulator/godot/audio/cc0/kenney/parkour-fail-simulator/parkour_goal.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "parkur_fail_simulator_audio_parkour_loop",
+      "source_path": "audio/rendered/parkour-fail-simulator/parkour_loop.wav",
+      "export_target": "games/parkur-fail-simulator/godot/audio/parkour-fail-simulator/parkour_loop.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_jump_v01",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_jump_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_jump/parkour_jump_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_jump_v02",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_jump_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_jump/parkour_jump_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_jump_v03",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_jump_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_jump/parkour_jump_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_fail_v01",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_fail_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_fail/parkour_fail_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_fail_v02",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_fail_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_fail/parkour_fail_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_fail_v03",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_fail_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_fail/parkour_fail_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_clean_land_v01",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_clean_land_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_clean_land/parkour_clean_land_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_clean_land_v02",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_clean_land_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_clean_land/parkour_clean_land_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_clean_land_v03",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_clean_land_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_clean_land/parkour_clean_land_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_venue_v01",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_venue_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_venue/parkour_venue_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_venue_v02",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_venue_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_venue/parkour_venue_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_venue_v03",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_venue_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_venue/parkour_venue_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_goal_v01",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_goal_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_goal/parkour_goal_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_goal_v02",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_goal_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_goal/parkour_goal_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "parkour_fail_simulator_audio_variant_parkour_goal_v03",
+      "source_path": "games/parkur-fail-simulator/godot/data/audio_sources/parkour_goal_variants.json",
+      "export_target": "games/parkur-fail-simulator/godot/audio/internal/variants/parkour_goal/parkour_goal_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    }
+  ]
+}

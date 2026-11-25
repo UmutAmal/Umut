@@ -1,0 +1,122 @@
+[
+ {
+  "sira": 0,
+  "tur": "birlesme",
+  "hedef": 8,
+  "ad": "8 ürün birleştir",
+  "odul": {
+   "para": "coin",
+   "adet": 25
+  }
+ },
+ {
+  "sira": 1,
+  "tur": "servis",
+  "hedef": 3,
+  "ad": "3 müşteriye hizmet et",
+  "odul": {
+   "para": "malzeme",
+   "adet": 4
+  }
+ },
+ {
+  "sira": 2,
+  "tur": "satis",
+  "hedef": 4,
+  "ad": "4 ürün sat",
+  "odul": {
+   "para": "coin",
+   "adet": 40
+  }
+ },
+ {
+  "sira": 3,
+  "tur": "birlesme",
+  "hedef": 12,
+  "ad": "12 ürün birleştir",
+  "odul": {
+   "para": "elmas",
+   "adet": 1
+  }
+ },
+ {
+  "sira": 4,
+  "tur": "jenerator",
+  "hedef": 5,
+  "ad": "5 kez jeneratör kullan",
+  "odul": {
+   "para": "coin",
+   "adet": 25
+  }
+ },
+ {
+  "sira": 5,
+  "tur": "servis",
+  "hedef": 5,
+  "ad": "5 müşteriye hizmet et",
+  "odul": {
+   "para": "malzeme",
+   "adet": 4
+  }
+ },
+ {
+  "sira": 6,
+  "tur": "birlesme",
+  "hedef": 16,
+  "ad": "16 ürün birleştir",
+  "odul": {
+   "para": "coin",
+   "adet": 40
+  }
+ },
+ {
+  "sira": 7,
+  "tur": "satis",
+  "hedef": 6,
+  "ad": "6 ürün sat",
+  "odul": {
+   "para": "elmas",
+   "adet": 1
+  }
+ },
+ {
+  "sira": 8,
+  "tur": "kademe",
+  "hedef": 1,
+  "ad": "1 kez yeni kademe aç",
+  "odul": {
+   "para": "coin",
+   "adet": 25
+  }
+ },
+ {
+  "sira": 9,
+  "tur": "servis",
+  "hedef": 7,
+  "ad": "7 müşteriye hizmet et",
+  "odul": {
+   "para": "malzeme",
+   "adet": 4
+  }
+ },
+ {
+  "sira": 10,
+  "tur": "birlesme",
+  "hedef": 20,
+  "ad": "20 ürün birleştir",
+  "odul": {
+   "para": "coin",
+   "adet": 40
+  }
+ },
+ {
+  "sira": 11,
+  "tur": "jenerator",
+  "hedef": 8,
+  "ad": "8 kez jeneratör kullan",
+  "odul": {
+   "para": "elmas",
+   "adet": 1
+  }
+ }
+]

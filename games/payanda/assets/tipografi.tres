@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="Tipografi" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/umuty_engine/scripts/tipografi.gd" id="1"]
+
+; PAYANDA TİPOGRAFİSİ
+; ===================
+; ⚠ BU KÜNYE BİR KEZ YANLIŞTI — AYNI HATAYI TEKRARLAMA (düzeltildi 2026-11-21)
+; Dosya `games/sudoku-mozaik/assets/tipografi.tres`ten BİREBİR kopyalanmıştı:
+; değerler de, künye de. Üstünde "MOZAİK SUDOKU TİPOGRAFİSİ" yazıyordu ve
+; gerekçeler rakam tuş takımından, 6×6 / 9×9 / 16×16 tahtalardan söz
+; ediyordu. Payanda'da ne tuş takımı var ne de rakam tahtası. Yani dosya,
+; ÖLÇÜLMEMİŞ bir kararı ölçülmüş gibi gösteriyordu — bu depodaki en pahalı
+; yanılgı biçimi (`umuty-olculmus-karari-bozma` bunun tersini anlatır:
+; sabitin üstündeki yorumu oku, çoğu ölçülmüş bir takastır. Okunan yorum
+; BAŞKA OYUNUN ölçümüyse değeri korumak için hiçbir sebep kalmaz).
+;
+; ÖLÇÜLDÜ: payanda `punto()` merdiveninden yalnız ÜÇ rol kullanıyor
+; (`title` 1 · `caption` 5 · `body` 3) artı düzeltmeden sonra iki rol daha
+; (`panel_title` 1 · `value` 1). `micro`, `muted`, `label` payanda'da hiç
+; çağrılmıyor; onlar ortak ölçekten AYNEN geliyor ve bu bir eksiklik değil.
+;
+; SAPMALAR
+; --------
+; · `value` 46 → 42 (ORTAK ÖLÇEĞE GERİ). Sudoku'nun 46'sının sebebi
+;   "rakam oyunun kendisi"ydi; payanda'da `value` tek bir yerde kullanılıyor
+;   (bitiş perdesindeki "YENİ REKOR" satırı) ve orada perde başlığının (46)
+;   BİR KADEME ALTINDA olması gerekiyor — eşit olsaydı başlıkla yarışırdı.
+;   Yani 42 burada varsayılan olduğu için değil, ÖLÇÜLEN gerekçe 42 dediği
+;   için duruyor.
+; · `title` 72 → 64. Sudoku'nun gerekçesi ("başlık on iki karonun üstünde
+;   duruyor, 72 dikey alanı karolardan çalıyor") payanda'da GEÇERSİZ:
+;   salonun üst üçte biri boş gökyüzü, başlık hiçbir şeyi sıkıştırmıyor.
+;   Değer, salon karesine BAKILARAK 72 ile karşılaştırıldıktan sonra
+;   korundu/değiştirildi — ölçüm `docs/KALAN_ISLER.md` §0z-tip'te.
+;
+; ⚠ KULE GÖRÜNÜMÜ HİÇ YAZI ÇİZMEZ (ölçüldü: `kule_view.gd`de tek bir
+; `draw_string` yok). Oyun içi bütün sayılar HUD'da, `main.gd` içinde ve
+; `caption` (22) rolünde. Yani bu dosyadaki hiçbir değer tahtanın kendi
+; okunurluğunu etkilemiyor — yalnız çerçeveyi etkiliyor.
+
+[resource]
+script = ExtResource("1")
+micro = 18
+caption = 22
+muted = 22
+label = 26
+body = 30
+value = 42
+panel_title = 46
+title = 64
+dokunma_asgari = 88.0
+izgara = 8.0
+satir_sik = 1.15
+satir_genis = 1.4

@@ -1,0 +1,9 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Umuty UI kit">
+  <rect width="1024" height="1024" fill="#10141F"/>
+  <rect x="80" y="96" width="864" height="120" rx="34" fill="#FF6B57"/>
+  <rect x="80" y="270" width="420" height="120" rx="34" fill="#57E3FF"/>
+  <rect x="524" y="270" width="420" height="120" rx="34" fill="#B8FF65"/>
+  <rect x="80" y="444" width="280" height="280" rx="48" fill="#FFC857"/>
+  <rect x="392" y="444" width="280" height="280" rx="48" fill="#FF5FD2"/>
+  <rect x="704" y="444" width="240" height="280" rx="48" fill="#F5F7FC"/>
+</svg>

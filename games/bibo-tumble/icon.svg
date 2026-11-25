@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3E97E3"/>
+      <stop offset="1" stop-color="#BFE0F7"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3C4" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFF3C4" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="url(#sky)"/>
+
+  <!-- studio spotlight beam -->
+  <path d="M96 14 L164 14 L232 256 L28 256 Z" fill="url(#beam)"/>
+
+  <!-- platform steps (the course) -->
+  <rect x="14" y="182" width="88" height="34" rx="8" fill="#CBC5B4"/>
+  <rect x="14" y="176" width="88" height="12" rx="6" fill="#FFC857"/>
+  <rect x="154" y="202" width="88" height="34" rx="8" fill="#CBC5B4"/>
+  <rect x="154" y="196" width="88" height="12" rx="6" fill="#FFC857"/>
+  <!-- moving platform: cyan glowing edge, floating mid-air -->
+  <rect x="88" y="132" width="84" height="28" rx="8" fill="#CBC5B4"/>
+  <rect x="88" y="126" width="84" height="12" rx="6" fill="#57E3FF"/>
+
+  <!-- mini Bibo riding the mover -->
+  <ellipse cx="130" cy="102" rx="26" ry="27" fill="#FF6B57"/>
+  <circle cx="121" cy="96" r="6.5" fill="#F5F7FC"/>
+  <circle cx="139" cy="96" r="6.5" fill="#F5F7FC"/>
+  <circle cx="122" cy="97.5" r="3" fill="#10141F"/>
+  <circle cx="140" cy="97.5" r="3" fill="#10141F"/>
+  <path d="M120 113 q10 8 20 0" stroke="#10141F" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+  <!-- ON AIR show sign -->
+  <rect x="22" y="30" width="72" height="34" rx="10" fill="#FF3B30"/>
+  <circle cx="40" cy="47" r="7" fill="#FFF3E0"/>
+  <rect x="54" y="41" width="32" height="12" rx="6" fill="#FFF3E0"/>
+
+  <!-- gold medal -->
+  <circle cx="206" cy="60" r="28" fill="#FFC857" stroke="#E0A22E" stroke-width="5"/>
+  <circle cx="206" cy="60" r="13" fill="#FFF0B0"/>
+</svg>

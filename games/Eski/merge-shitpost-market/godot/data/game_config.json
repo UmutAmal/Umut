@@ -1,0 +1,25 @@
+{
+  "game_id": "merge_meme_market",
+  "public_name": "Merge Meme Market",
+  "district_count": 18,
+  "stages_per_district": 20,
+  "primary_stage_count": 360,
+  "target_orientation": "portrait",
+  "board": {
+    "width": 5,
+    "height": 5
+  },
+  "item_catalog_target": 180,
+  "progression": {
+    "currencies": [
+      "cash",
+      "tickets"
+    ],
+    "unlock_tracks": [
+      "board_skins",
+      "badge_frames",
+      "album_pages",
+      "shop_upgrades"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <title>Merge Meme Market Premium Item Icons V2 Source</title>
+  <desc>Internal original vector source sheet matching the runtime item icon language.</desc>
+  <rect width="1024" height="512" fill="#fff8f0"/>
+  <g id="icon_grid" transform="translate(56 70)" stroke="#10141f" stroke-width="8" stroke-linejoin="round">
+    <g transform="translate(0 0)">
+      <circle cx="80" cy="80" r="62" fill="#ff8f57"/>
+      <circle cx="58" cy="70" r="12" fill="#57e3ff"/>
+      <circle cx="102" cy="70" r="12" fill="#57e3ff"/>
+      <rect x="54" y="105" width="52" height="10" fill="#10141f"/>
+    </g>
+    <g transform="translate(170 0)">
+      <rect x="28" y="18" width="104" height="124" fill="#ffc857"/>
+      <rect x="18" y="6" width="124" height="18" fill="#57e3ff"/>
+      <rect x="48" y="74" width="64" height="14" fill="#ffffff" opacity="0.45" stroke="none"/>
+    </g>
+    <g transform="translate(340 0)">
+      <rect x="28" y="8" width="104" height="144" fill="#10141f"/>
+      <rect x="42" y="24" width="76" height="104" fill="#57e3ff" stroke="none"/>
+      <rect x="56" y="48" width="48" height="24" fill="#ffffff" opacity="0.2" stroke="none"/>
+      <circle cx="80" cy="138" r="6" fill="#fff8f0" stroke="none"/>
+    </g>
+    <g transform="translate(510 0)">
+      <rect x="18" y="36" width="124" height="96" fill="#b8ff65"/>
+      <path d="M18 70 H142 M80 36 V132" stroke="#57e3ff"/>
+    </g>
+    <g transform="translate(680 0)">
+      <path d="M80 8 L148 70 L112 150 H48 L12 70 Z" fill="#ff5fd2"/>
+      <path d="M34 72 H126" stroke="#ffffff" opacity="0.45"/>
+    </g>
+    <g transform="translate(850 0)">
+      <rect x="14" y="42" width="132" height="84" fill="#57e3ff"/>
+      <path d="M30 54 L120 116 M62 44 L146 104" stroke="#ffc857" opacity="0.6"/>
+    </g>
+  </g>
+</svg>

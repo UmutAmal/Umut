@@ -1,0 +1,220 @@
+{
+  "assets": [
+    {
+      "asset_id": "umuty_logo_primary",
+      "game": "brand",
+      "created_at": "2026-03-26",
+      "source_path": "branding/logo-primary.svg",
+      "export_target": "branding/logo-primary.svg",
+      "license_status": "internal_original",
+      "notes": "Primary Umuty wordmark."
+    },
+    {
+      "asset_id": "umuty_logo_mark",
+      "game": "brand",
+      "created_at": "2026-03-26",
+      "source_path": "branding/logo-mark.svg",
+      "export_target": "branding/logo-mark.svg",
+      "license_status": "internal_original",
+      "notes": "Primary Umuty icon mark."
+    },
+    {
+      "asset_id": "umuty_logo_app_icon",
+      "game": "brand",
+      "created_at": "2026-03-26",
+      "source_path": "branding/logo-app-icon.svg",
+      "export_target": "branding/logo-app-icon.svg",
+      "license_status": "internal_original",
+      "notes": "App icon base."
+    },
+    {
+      "asset_id": "umuty_ui_kit",
+      "game": "common",
+      "created_at": "2026-03-26",
+      "source_path": "assets/source/common/ui-kit.svg",
+      "export_target": "assets/source/common/ui-kit.svg",
+      "license_status": "internal_original",
+      "notes": "Shared UI shape language."
+    },
+    {
+      "asset_id": "umuty_ui_glyphs",
+      "game": "common",
+      "created_at": "2026-03-26",
+      "source_path": "assets/source/common/umuty-ui-glyphs.svg",
+      "export_target": "assets/source/common/umuty-ui-glyphs.svg",
+      "license_status": "internal_original",
+      "notes": "Custom glyph source sheet."
+    },
+    {
+      "asset_id": "runner_hero_source",
+      "game": "meme-dash-arena",
+      "created_at": "2026-03-26",
+      "source_path": "assets/source/meme-dash-arena/runner-hero.svg",
+      "export_target": "assets/source/meme-dash-arena/runner-hero.svg",
+      "license_status": "internal_original",
+      "notes": "Game 1 hero source."
+    },
+    {
+      "asset_id": "runner_theme_kit",
+      "game": "meme-dash-arena",
+      "created_at": "2026-04-19",
+      "source_path": "assets/source/meme-dash-arena/theme-kit.svg",
+      "export_target": "assets/source/meme-dash-arena/theme-kit.svg",
+      "license_status": "internal_original",
+      "notes": "Game 1 palette, skyline, and decal direction sheet."
+    },
+    {
+      "asset_id": "merge_item_sheet_source",
+      "game": "merge-meme-market",
+      "created_at": "2026-03-26",
+      "source_path": "assets/source/merge-meme-market/item-tier-sheet.svg",
+      "export_target": "assets/source/merge-meme-market/item-tier-sheet.svg",
+      "license_status": "internal_original",
+      "notes": "Game 2 item source sheet."
+    },
+    {
+      "asset_id": "merge_storefront_kit",
+      "game": "merge-meme-market",
+      "created_at": "2026-04-19",
+      "source_path": "assets/source/merge-meme-market/storefront-kit.svg",
+      "export_target": "assets/source/merge-meme-market/storefront-kit.svg",
+      "license_status": "internal_original",
+      "notes": "Game 2 district moodboard and UI prop sheet."
+    },
+    {
+      "asset_id": "parkour_hero_source",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-03-26",
+      "source_path": "assets/source/parkour-fail-simulator/parkour-hero.svg",
+      "export_target": "assets/source/parkour-fail-simulator/parkour-hero.svg",
+      "license_status": "internal_original",
+      "notes": "Game 3 hero source."
+    },
+    {
+      "asset_id": "parkour_zone_kit",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-04-19",
+      "source_path": "assets/source/parkour-fail-simulator/zone-kit.svg",
+      "export_target": "assets/source/parkour-fail-simulator/zone-kit.svg",
+      "license_status": "internal_original",
+      "notes": "Game 3 skyline, finish flag, and platform dressing source."
+    },
+    {
+      "asset_id": "chaos_arena_kit",
+      "game": "chaos-street-arena",
+      "created_at": "2026-04-19",
+      "source_path": "assets/source/chaos-street-arena/arena-kit.svg",
+      "export_target": "assets/source/chaos-street-arena/arena-kit.svg",
+      "license_status": "internal_original",
+      "notes": "Game 4 arena dressing and prop silhouette source."
+    },
+    {
+      "asset_id": "meme_dash_premium_runner_v2",
+      "game": "meme-dash-arena",
+      "created_at": "2026-05-11",
+      "source_path": "assets/source/meme-dash-arena/premium-runner-v2.svg",
+      "export_target": "assets/source/meme-dash-arena/premium-runner-v2.svg",
+      "license_status": "internal_original",
+      "notes": "Premium V2 runner, coin, and blocker source sheet created after the competitive-quality escalation."
+    },
+    {
+      "asset_id": "merge_market_premium_item_icons_v2",
+      "game": "merge-meme-market",
+      "created_at": "2026-05-11",
+      "source_path": "assets/source/merge-meme-market/premium-item-icons-v2.svg",
+      "export_target": "assets/source/merge-meme-market/premium-item-icons-v2.svg",
+      "license_status": "internal_original",
+      "notes": "Premium V2 merge item icon source sheet matching the runtime board icon language."
+    },
+    {
+      "asset_id": "parkour_fail_premium_parkour_v2",
+      "game": "parkour-fail-simulator",
+      "created_at": "2026-05-11",
+      "source_path": "assets/source/parkour-fail-simulator/premium-parkour-v2.svg",
+      "export_target": "assets/source/parkour-fail-simulator/premium-parkour-v2.svg",
+      "license_status": "internal_original",
+      "notes": "Premium V2 parkour hero, platform, checkpoint, and fail puff source sheet."
+    },
+    {
+      "asset_id": "chaos_street_premium_chaos_v2",
+      "game": "chaos-street-arena",
+      "created_at": "2026-05-11",
+      "source_path": "assets/source/chaos-street-arena/premium-chaos-v2.svg",
+      "export_target": "assets/source/chaos-street-arena/premium-chaos-v2.svg",
+      "license_status": "internal_original",
+      "notes": "Premium V2 brawler actors, NPC state, prop, and impact source sheet."
+    },
+    {
+      "asset_id": "kenney_ui_button_blue",
+      "game": "common",
+      "created_at": "2026-05-11",
+      "source_path": "shared/godot/umuty_core/assets/kenney/ui/button_rectangle_depth_gradient.png",
+      "export_target": "shared/godot/umuty_core/assets/kenney/ui/button_rectangle_depth_gradient.png",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney UI Pack button texture, official CC0 source: https://kenney.nl/assets/ui-pack"
+    },
+    {
+      "asset_id": "kenney_ui_button_yellow",
+      "game": "common",
+      "created_at": "2026-05-11",
+      "source_path": "shared/godot/umuty_core/assets/kenney/ui/button_rectangle_depth_gradient_yellow.png",
+      "export_target": "shared/godot/umuty_core/assets/kenney/ui/button_rectangle_depth_gradient_yellow.png",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney UI Pack button texture, official CC0 source: https://kenney.nl/assets/ui-pack"
+    },
+    {
+      "asset_id": "kenney_ui_button_red",
+      "game": "common",
+      "created_at": "2026-05-11",
+      "source_path": "shared/godot/umuty_core/assets/kenney/ui/button_rectangle_depth_gradient_red.png",
+      "export_target": "shared/godot/umuty_core/assets/kenney/ui/button_rectangle_depth_gradient_red.png",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney UI Pack button texture, official CC0 source: https://kenney.nl/assets/ui-pack"
+    },
+    {
+      "asset_id": "kenney_ui_button_green",
+      "game": "common",
+      "created_at": "2026-05-11",
+      "source_path": "shared/godot/umuty_core/assets/kenney/ui/button_rectangle_depth_gradient_green.png",
+      "export_target": "shared/godot/umuty_core/assets/kenney/ui/button_rectangle_depth_gradient_green.png",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney UI Pack button texture, official CC0 source: https://kenney.nl/assets/ui-pack"
+    },
+    {
+      "asset_id": "kenney_platformer_pixel_tilemap",
+      "game": "common",
+      "created_at": "2026-05-11",
+      "source_path": "shared/godot/umuty_core/assets/kenney/platformer/tilemap_packed.png",
+      "export_target": "shared/godot/umuty_core/assets/kenney/platformer/tilemap_packed.png",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Platformer Art Pixel tilemap, official CC0 source: https://kenney.nl/assets/platformer-art-pixel"
+    },
+    {
+      "asset_id": "kenney_platformer_pixel_backgrounds",
+      "game": "common",
+      "created_at": "2026-05-11",
+      "source_path": "shared/godot/umuty_core/assets/kenney/platformer/backgrounds.png",
+      "export_target": "shared/godot/umuty_core/assets/kenney/platformer/backgrounds.png",
+      "license_status": "cc0_1_0",
+      "notes": "Kenney Platformer Art Pixel backgrounds, official CC0 source: https://kenney.nl/assets/platformer-art-pixel"
+    },
+    {
+      "asset_id": "google_fonts_bungee_regular",
+      "game": "common",
+      "created_at": "2026-05-18",
+      "source_path": "shared/godot/umuty_core/assets/fonts/bungee/Bungee-Regular.ttf",
+      "export_target": "shared/godot/umuty_core/assets/fonts/bungee/Bungee-Regular.ttf",
+      "license_status": "ofl_1_1",
+      "notes": "Google Fonts Bungee font for display titles; SIL Open Font License 1.1 source: https://github.com/google/fonts/tree/main/ofl/bungee"
+    },
+    {
+      "asset_id": "google_fonts_fredoka_variable",
+      "game": "common",
+      "created_at": "2026-05-18",
+      "source_path": "shared/godot/umuty_core/assets/fonts/fredoka/Fredoka-wdth-wght.ttf",
+      "export_target": "shared/godot/umuty_core/assets/fonts/fredoka/Fredoka-wdth-wght.ttf",
+      "license_status": "ofl_1_1",
+      "notes": "Google Fonts Fredoka variable font for readable bilingual UI; SIL Open Font License 1.1 source: https://github.com/google/fonts/tree/main/ofl/fredoka"
+    }
+  ]
+}

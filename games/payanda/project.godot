@@ -1,0 +1,42 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Payanda"
+config/description="Sallanan vinçten bırakılan katlarla yıkılmadan bir bina dik. Puan yükseklik değil YAŞANABİLİR ALAN: mükemmel hizalama kuleyi geniş tutar. Üç kat işlevi (konut · asansör · su) dengelendikçe pencereler yanar. Çevrimdışı, reklamsız, beş dil."
+config/version="0.1.0"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.6")
+config/icon="res://icon.png"
+
+[autoload]
+
+SaveBus="*res://addons/umuty_engine/autoload/save_bus.gd"
+Loc="*res://scripts/systems/loc.gd"
+
+[audio]
+
+; Düzen ÖLÇÜMDEN üretilir (tools/qa/bus.py) — elle düzenlenmez.
+buses/default_bus_layout="res://default_bus_layout.tres"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+[gui]
+
+# Space Grotesk — aurora-2048 ve sudoku ile aynı yazı tipi: yeni bir
+# üçüncü taraf varlık eklemeden tam Latin Genişletilmiş kapsamı
+# (Türkçe ğ/ş/İ/ı dâhil) ve ayırt edici RAKAMLAR.
+theme/custom_font="res://assets/fonts/spacegrotesk/SpaceGrotesk.ttf"

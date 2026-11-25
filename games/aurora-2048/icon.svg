@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1350"/>
+      <stop offset="1" stop-color="#0a0820"/>
+    </linearGradient>
+    <linearGradient id="aur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7A2ED0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#2A9AE0" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="t0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8478F2"/><stop offset="1" stop-color="#5B4FD6"/></linearGradient>
+    <linearGradient id="t1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38C6D8"/><stop offset="1" stop-color="#1F97B4"/></linearGradient>
+    <linearGradient id="t2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EA5BC0"/><stop offset="1" stop-color="#C23A9E"/></linearGradient>
+    <linearGradient id="t3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFDE7A"/><stop offset="1" stop-color="#F5A623"/></linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="url(#bg)"/>
+  <path d="M0 158 Q70 118 128 146 T256 138 L256 256 L0 256 Z" fill="url(#aur)" opacity="0.45"/>
+
+  <!-- glow halos -->
+  <rect x="26" y="26" width="102" height="102" rx="26" fill="#B7ABFF" opacity="0.30"/>
+  <rect x="128" y="26" width="102" height="102" rx="26" fill="#7FEAF4" opacity="0.30"/>
+  <rect x="26" y="128" width="102" height="102" rx="26" fill="#FFA6E6" opacity="0.30"/>
+  <rect x="128" y="128" width="102" height="102" rx="26" fill="#FFF4B8" opacity="0.34"/>
+
+  <!-- jewel tiles -->
+  <rect x="32" y="32" width="90" height="90" rx="20" fill="url(#t0)"/>
+  <rect x="134" y="32" width="90" height="90" rx="20" fill="url(#t1)"/>
+  <rect x="32" y="134" width="90" height="90" rx="20" fill="url(#t2)"/>
+  <rect x="134" y="134" width="90" height="90" rx="20" fill="url(#t3)"/>
+
+  <!-- top gloss on each -->
+  <rect x="32" y="32" width="90" height="40" rx="20" fill="#ffffff" opacity="0.18"/>
+  <rect x="134" y="32" width="90" height="40" rx="20" fill="#ffffff" opacity="0.18"/>
+  <rect x="32" y="134" width="90" height="40" rx="20" fill="#ffffff" opacity="0.16"/>
+  <rect x="134" y="134" width="90" height="40" rx="20" fill="#ffffff" opacity="0.16"/>
+</svg>

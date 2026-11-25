@@ -1,0 +1,32 @@
+BU KLASÖRDEKİ MÜZİKLER — © Umuty, ÖZGÜN
+Lisans durumu: internal_original (üçüncü taraf lisansı YOK, atıf YÜKÜMLÜLÜĞÜ YOK)
+
+Parçalar `tools/assets/muzik.py` ile KODDAN bestelendi; her parçanın mod/kök/
+tempo kimliği oyuna özel. Hiçbiri üçüncü taraf bir kayıttan türetilmedi.
+
+  bash_theme.ogg            ana tema
+  bash_menu.ogg             ana menü
+  bash_boss.ogg             patron teması
+  bash_bolge_parti.ogg      bölge — günbatımı parti
+  bash_bolge_carsi.ogg      bölge — bulutlu çarşı
+  bash_bolge_gece.ogg       bölge — gece neon
+
+Oyun içi atıf: ⚙ → KREDİLER ekranında gösterilir.
+Tam kayıt: ../../LICENSES/README.md
+
+────────────────────────────────────────────────────────────────────────────
+BU DOSYA 2026-11-25'TE YENİDEN YAZILDI. Önceki sürüm ALTI adet `.mp3` dosyasını
+sayıyor ve onları Kevin MacLeod'a (incompetech.com, CC-BY 4.0) atfediyordu.
+İki yönden de yanlıştı:
+
+  1. Bu klasörde `.mp3` YOK. Dosyalar `.ogg` ve adları farklı
+     (`bash_bolge_carsi` · `bash_bolge_gece` · `bash_bolge_parti` ·
+     `bash_boss` · `bash_menu` · `bash_theme`).
+  2. Parçalar 2026-11-08'de Kevin MacLeod kayıtlarının yerini aldı ve
+     `tools/assets/muzik.py` ile ÜRETİLDİ. Yani metin, kendi özgün işimizi
+     başka bir sanatçıya atfediyordu — bu, atıf vermemekten daha ağır bir
+     lisans hatasıdır.
+
+Önemi: `export_presets.cfg` içinde `include_filter="*.txt"` olduğu için bu
+dosya UYGULAMANIN İÇİNE giriyor. Yanlış bilgi veren bir lisans dosyasını
+dağıtmak, hiç dağıtmamaktan kötüdür.

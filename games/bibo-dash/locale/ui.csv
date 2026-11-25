@@ -1,0 +1,237 @@
+keys,tr,en,de,es,fr
+SHELL_PLAY,OYNA ▶,PLAY ▶,SPIELEN ▶,JUGAR ▶,JOUER ▶
+SHELL_SETTINGS,AYARLAR,SETTINGS,EINSTELLUNGEN,AJUSTES,RÉGLAGES
+SHELL_CREDITS,KÜNYE,CREDITS,MITWIRKENDE,CRÉDITOS,CRÉDITS
+SHELL_PAUSE,DURAKLATILDI,PAUSED,PAUSE,PAUSA,PAUSE
+SHELL_RESUME,DEVAM ▶,RESUME ▶,WEITER ▶,CONTINUAR ▶,REPRENDRE ▶
+SHELL_RESTART,YENİDEN BAŞLAT,RESTART,NEU STARTEN,REINICIAR,RECOMMENCER
+SHELL_MENU,ANA MENÜ,MAIN MENU,HAUPTMENÜ,MENÚ PRINCIPAL,MENU PRINCIPAL
+SHELL_BACK,◀ GERİ,◀ BACK,◀ ZURÜCK,◀ ATRÁS,◀ RETOUR
+SHELL_MUSIC,MÜZİK,MUSIC,MUSIK,MÚSICA,MUSIQUE
+SHELL_SFX,SES EFEKTLERİ,SFX,SOUNDEFFEKTE,EFECTOS,EFFETS
+SHELL_HAPTIC,TİTREŞİM,VIBRATION,VIBRATION,VIBRACIÓN,VIBRATION
+SHELL_ON,AÇIK,ON,AN,SÍ,OUI
+SHELL_OFF,KAPALI,OFF,AUS,NO,NON
+SHELL_LANG,DİL / LANGUAGE,LANGUAGE,SPRACHE,IDIOMA,LANGUE
+SHELL_RESET,VERİLERİ SIFIRLA,RESET DATA,DATEN LÖSCHEN,BORRAR DATOS,RÉINITIALISER
+SHELL_RESET_ARM,EMİN MİSİN? (tekrar dokun),ARE YOU SURE? (tap again),SICHER? (erneut tippen),¿SEGURO? (toca otra vez),SÛR ? (retouchez)
+DSH_SUB,"altın saat koşusu — 227 engel, 8 bölge","the golden hour rush — 227 obstacles, 8 districts","Goldene-Stunde-Lauf — 227 Hindernisse, 8 Bezirke","carrera dorada — 227 obstáculos, 8 distritos","course dorée — 227 obstacles, 8 districts"
+DSH_AGAIN,TEKRAR KOŞ,RUN AGAIN,NOCHMAL LAUFEN,CORRER OTRA VEZ,RECOURIR
+DSH_MENU,ANA MENÜ,MENU,MENÜ,MENÚ,MENU
+DSH_CHARS,KARAKTERLER,CHARACTERS,CHARAKTERE,PERSONAJES,PERSONNAGES
+DSH_DAILY,GÜNLÜK KOŞU 📅,DAILY RUN 📅,TAGESLAUF 📅,CARRERA DIARIA 📅,COURSE DU JOUR 📅
+DSH_GIFT,GÜNLÜK HEDİYE 🍩,DAILY GIFT 🍩,TAGESGESCHENK 🍩,REGALO DIARIO 🍩,CADEAU DU JOUR 🍩
+ALTIN,ALTIN,GOLD,GOLD,ORO,OR
+SAĞA/SOLA KAYDIR → ŞERİT DEĞİŞTİR,SAĞA/SOLA KAYDIR → ŞERİT DEĞİŞTİR,SWIPE LEFT/RIGHT → CHANGE LANE,WISCHE LINKS/RECHTS → SPUR WECHSELN,DESLIZA IZQ/DER → CAMBIA DE CARRIL,GLISSE G/D → CHANGE DE VOIE
+YUKARI KAYDIR → ZIPLA!,YUKARI KAYDIR → ZIPLA!,SWIPE UP → JUMP!,WISCHE HOCH → SPRING!,DESLIZA ARRIBA → ¡SALTA!,GLISSE VERS LE HAUT → SAUTE !
+AŞAĞI KAYDIR → KAY!,AŞAĞI KAYDIR → KAY!,SWIPE DOWN → SLIDE!,WISCHE RUNTER → RUTSCH!,DESLIZA ABAJO → ¡DESLÍZATE!,GLISSE VERS LE BAS → GLISSE !
+ALACAKARANLIK ÇÖKÜYOR...,ALACAKARANLIK ÇÖKÜYOR...,DUSK IS FALLING...,DIE DÄMMERUNG KOMMT...,CAE EL CREPÚSCULO...,LE CRÉPUSCULE TOMBE...
+GECE IŞIKLARI YANDI ✨,GECE IŞIKLARI YANDI ✨,NIGHT LIGHTS ARE ON ✨,NACHTLICHTER AN ✨,LUCES NOCTURNAS ✨,LUMIÈRES DE NUIT ✨
+YAĞMUR BAŞLADI! ☔,YAĞMUR BAŞLADI! ☔,IT'S RAINING! ☔,ES REGNET! ☔,¡LLUEVE! ☔,IL PLEUT ! ☔
+ŞAFAK SÖKÜYOR 🌅,ŞAFAK SÖKÜYOR 🌅,DAWN IS BREAKING 🌅,DER MORGEN GRAUT 🌅,AMANECE 🌅,L'AUBE SE LÈVE 🌅
+FESTİVAL ZAMANI! 🎉,FESTİVAL ZAMANI! 🎉,FESTIVAL TIME! 🎉,FESTIVALZEIT! 🎉,¡HORA DE FIESTA! 🎉,C'EST LA FÊTE ! 🎉
+MIKNATIS! Çörekler sana koşuyor,MIKNATIS! Çörekler sana koşuyor,MAGNET! Donuts fly to you,MAGNET! Donuts fliegen zu dir,¡IMÁN! Los dónuts vuelan hacia ti,AIMANT ! Les donuts volent vers toi
+KALKAN! Bir darbe bedava,KALKAN! Bir darbe bedava,SHIELD! One free hit,SCHILD! Ein Treffer frei,¡ESCUDO! Un golpe gratis,BOUCLIER ! Un coup gratuit
+ROKET! Sokağın üstünden uç,ROKET! Sokağın üstünden uç,ROCKET! Fly over the street,RAKETE! Flieg über die Strasse,¡COHETE! Vuela sobre la calle,FUSÉE ! Vole au-dessus de la rue
+×2 SKOR! Her metre çift yazar,×2 SKOR! Her metre çift yazar,×2 SCORE! Every meter counts double,×2 PUNKTE! Jeder Meter zählt doppelt,¡×2 PUNTOS! Cada metro cuenta doble,SCORE ×2 ! Chaque mètre compte double
+GÜNLÜK KOŞU — bugünün pisti herkese aynı!,GÜNLÜK KOŞU — bugünün pisti herkese aynı!,DAILY RUN — today's track is the same for everyone!,TAGESLAUF — heute für alle dieselbe Strecke!,CARRERA DIARIA — ¡hoy la pista es igual para todos!,COURSE DU JOUR — même piste pour tous !
+KALKAN!,KALKAN!,SHIELD!,SCHILD!,¡ESCUDO!,BOUCLIER !
+SIYIR!,SIYIR!,CLOSE ONE!,KNAPP!,¡POR POCO!,DE JUSTESSE !
+YENİ REKOR!!,YENİ REKOR!!,NEW RECORD!!,NEUER REKORD!!,¡¡NUEVO RÉCORD!!,NOUVEAU RECORD !!
+WIPEOUT!,YERE ÇAKILDIN!,WIPEOUT!,HINGEFALLEN!,¡TE CAÍSTE!,CHUTE !
+DSH_SCORE_FMT,"SKOR %d   (REKOR %d)
+
+🍩 +%d  (toplam %d)","SCORE %d   (BEST %d)
+
+🍩 +%d  (total %d)","PUNKTE %d   (REKORD %d)
+
+🍩 +%d  (gesamt %d)","PUNTOS %d   (RÉCORD %d)
+
+🍩 +%d  (total %d)","SCORE %d   (RECORD %d)
+
+🍩 +%d  (total %d)"
+DSH_HUD_SCORE,SKOR %d,SCORE %d,PUNKTE %d,PUNTOS %d,SCORE %d
+DSH_HUD_COINS,ÇÖREK %d   REKOR %d,DONUTS %d   BEST %d,DONUTS %d   REKORD %d,DÓNUTS %d   RÉCORD %d,DONUTS %d   RECORD %d
+DSH_HUD_MISSIONS,GÖREVLER (Sv.%d),MISSIONS (Lv.%d),MISSIONEN (St.%d),MISIONES (Nv.%d),MISSIONS (Nv.%d)
+DSH_DAILY_FMT,"
+
+📅 GÜNLÜK KOŞU  —  SIRAN: #%d","
+
+📅 DAILY RUN  —  YOUR RANK: #%d","
+
+📅 TAGESLAUF  —  DEIN RANG: #%d","
+
+📅 CARRERA DIARIA  —  TU PUESTO: #%d","
+
+📅 COURSE DU JOUR  —  TON RANG : #%d"
+[SEÇİLİ],[SEÇİLİ],[EQUIPPED],[AKTIV],[EQUIPADO],[ÉQUIPÉ]
+SEÇ,SEÇ,EQUIP,WÄHLEN,EQUIPAR,CHOISIR
+ (yetmez), (yetmez), (not enough), (zu wenig), (no alcanza), (pas assez)
+DENGELİ,DENGELİ,BALANCED,AUSGEWOGEN,EQUILIBRADO,ÉQUILIBRÉ
+HER 10. ÇÖREK +1,HER 10. ÇÖREK +1,EVERY 10TH DONUT +1,JEDER 10. DONUT +1,CADA 10º DÓNUT +1,CHAQUE 10E DONUT +1
+MIKNATIS +3sn,MIKNATIS +3sn,MAGNET +3s,MAGNET +3s,IMÁN +3s,AIMANT +3s
+KALKANLA BAŞLAR,KALKANLA BAŞLAR,STARTS WITH SHIELD,STARTET MIT SCHILD,EMPIEZA CON ESCUDO,DÉBUTE AVEC BOUCLIER
+FEVER %15 HIZLI,FEVER %15 HIZLI,FEVER 15% FASTER,FEVER 15% SCHNELLER,FEVER 15% MÁS RÁPIDO,FEVER 15% PLUS VITE
+DAHA HIZLI KOŞAR,DAHA HIZLI KOŞAR,RUNS FASTER,LÄUFT SCHNELLER,CORRE MÁS RÁPIDO,COURT PLUS VITE
+ZANAAT,ZANAAT,CRAFTS,HANDWERK,ARTESANÍA,ARTISANAT
+Havuç,Havuç,Carrot,Karotte,Zanahoria,Carotte
+Elma,Elma,Apple,Apfel,Manzana,Pomme
+Tohum,Tohum,Seed,Samen,Semilla,Graine
+Lale,Lale,Tulip,Tulpe,Tulipán,Tulipe
+Gül,Gül,Rose,Rose,Rosa,Rose
+Şapka,Şapka,Hat,Hut,Sombrero,Chapeau
+Çanta,Çanta,Bag,Tasche,Bolso,Sac
+Halı,Halı,Rug,Teppich,Alfombra,Tapis
+Vazo,Vazo,Vase,Vase,Jarrón,Vase
+Heykelcik,Heykelcik,Figurine,Figur,Figurita,Figurine
+Altın Saat,Altın Saat,Golden Clock,Goldene Uhr,Reloj Dorado,Horloge Dorée
+SANDIK BOŞ — YARIN DOLAR,SANDIK BOŞ — YARIN DOLAR,CRATE EMPTY — REFILLS TOMORROW,KISTE LEER — MORGEN WIEDER VOLL,CAJA VACÍA — SE LLENA MAÑANA,CAISSE VIDE — PLEINE DEMAIN
+TEZGAH DOLU — bir ürünü SAT!,TEZGAH DOLU — bir ürünü SAT!,BOARD FULL — SELL something!,BRETT VOLL — VERKAUF etwas!,TABLERO LLENO — ¡VENDE algo!,PLATEAU PLEIN — VENDS un article !
+FİDE HAZIR! 🌱,FİDE HAZIR! 🌱,SPROUT READY! 🌱,SPROSS BEREIT! 🌱,¡BROTE LISTO! 🌱,POUSSE PRÊTE ! 🌱
+FİDE BÜYÜYOR — biraz bekle 🌱,FİDE BÜYÜYOR — biraz bekle 🌱,SPROUT GROWING — wait a bit 🌱,SPROSS WÄCHST — warte kurz 🌱,BROTE CRECIENDO — espera 🌱,ÇA POUSSE — patiente 🌱
+HAMLE YOK — bir ürünü SAT!,HAMLE YOK — bir ürünü SAT!,NO MOVES — SELL something!,KEIN ZUG — VERKAUF etwas!,SIN JUGADAS — ¡VENDE algo!,AUCUN COUP — VENDS un article !
+PAZAR GÜNÜ! Ödemeler 1.5× 🎪,PAZAR GÜNÜ! Ödemeler 1.5× 🎪,MARKET SUNDAY! Payments 1.5× 🎪,"MARKTSONNTAG! Zahlungen 1,5× 🎪","¡DOMINGO DE MERCADO! Pagos 1,5× 🎪","DIMANCHE DU MARCHÉ ! Paiements 1,5× 🎪"
+DÜKKÂN GÜZELLEŞTİ! ✨,DÜKKÂN GÜZELLEŞTİ! ✨,THE SHOP GOT PRETTIER! ✨,DER LADEN WURDE SCHÖNER! ✨,¡LA TIENDA ESTÁ MÁS BONITA! ✨,LA BOUTIQUE EMBELLIT ! ✨
+SAT,SAT,SELL,VERKAUF,VENDER,VENDRE
+ALBÜM,ALBÜM,ALBUM,ALBUM,ÁLBUM,ALBUM
+SON SAYFA,SON SAYFA,THE LAST PAGE,DIE LETZTE SEITE,LA ÚLTIMA PÁGINA,LA DERNIÈRE PAGE
+TEKRAR,TEKRAR,RETRY,NOCHMAL,OTRA VEZ,REJOUER
+YUMRUK USTASI +%25 güç,YUMRUK USTASI +%25 güç,PUNCH MASTER +25% power,FAUSTMEISTER +25% Kraft,PUÑO MAESTRO +25% fuerza,MAÎTRE DU POING +25% force
+KOŞUCU +%15 hız,KOŞUCU +%15 hız,RUNNER +15% speed,LÄUFER +15% Tempo,CORREDOR +15% velocidad,COUREUR +15% vitesse
+SAĞLAM +2 can,SAĞLAM +2 can,TANK +2 HP,ROBUST +2 LP,RESISTENTE +2 vidas,COSTAUD +2 PV
+ŞOVMEN combo penceresi +1sn,ŞOVMEN combo penceresi +1sn,SHOWMAN combo window +1s,SHOWMAN Combo-Fenster +1s,SHOWMAN ventana de combo +1s,SHOWMAN fenêtre de combo +1s
+YIKICI +%20 menzil,YIKICI +%20 menzil,WRECKER +20% range,ZERSTÖRER +20% Reichweite,DEMOLEDOR +20% alcance,DÉMOLISSEUR +20% portée
+SHELL_CLOSE,KAPAT,CLOSE,SCHLIESSEN,CERRAR,FERMER
+DSH_RUN,KOŞ!,RUN!,LOS!,¡CORRE!,COURS !
+DSH_TO_MENU,MENÜYE DÖN,BACK TO MENU,ZUM MENÜ,VOLVER AL MENÚ,RETOUR AU MENU
+DSH_GIFT_AMT,GÜNLÜK HEDİYE  🍩 +50,DAILY GIFT  🍩 +50,TAGESGESCHENK  🍩 +50,REGALO DIARIO  🍩 +50,CADEAU DU JOUR  🍩 +50
+DSH_MISSION_DONE,GÖREV TAMAM: %s,MISSION DONE: %s,MISSION ERFÜLLT: %s,MISIÓN CUMPLIDA: %s,MISSION ACCOMPLIE : %s
+DSH_LEVEL_UP,SEVİYE %d! ÇARPAN x%.1f,LEVEL %d! MULTIPLIER x%.1f,STUFE %d! MULTIPLIKATOR x%.1f,¡NIVEL %d! MULTIPLICADOR x%.1f,NIVEAU %d ! MULTIPLICATEUR x%.1f
+SHELL_CR_BY,Bir Umuty oyunu.,An Umuty game.,Ein Umuty-Spiel.,Un juego de Umuty.,Un jeu Umuty.
+SHELL_CR_MUSIC,— MÜZİK —,— MUSIC —,— MUSIK —,— MÚSICA —,— MUSIQUE —
+SHELL_CR_ART,— SANAT & SES —,— ART & SOUND —,— GRAFIK & TON —,— ARTE Y SONIDO —,— ART & SON —
+SHELL_CR_ART_1,"Kenney (kenney.nl) — CC0 karakterler, modeller ve ses efektleri","Kenney (kenney.nl) — CC0 characters, models and sound effects","Kenney (kenney.nl) — CC0-Figuren, Modelle und Soundeffekte","Kenney (kenney.nl) — personajes, modelos y efectos de sonido CC0","Kenney (kenney.nl) — personnages, modèles et effets sonores CC0"
+SHELL_CR_ART_2,Prosedürel doku ve sahneler: Umuty,Procedural textures and scenes: Umuty,Prozedurale Texturen und Szenen: Umuty,Texturas y escenas procedurales: Umuty,Textures et scènes procédurales : Umuty
+SHELL_CR_FONTS,— YAZI TİPLERİ —,— FONTS —,— SCHRIFTARTEN —,— TIPOGRAFÍAS —,— POLICES —
+SHELL_CR_ENGINE,— MOTOR —,— ENGINE —,— ENGINE —,— MOTOR —,— MOTEUR —
+SHELL_CR_THANKS,Teşekkürler: seyircilerimize. 📺,Thanks: to our audience. 📺,Danke: an unser Publikum. 📺,Gracias: a nuestro público. 📺,Merci : à notre public. 📺
+SHELL_PRIVACY,GİZLİLİK,PRIVACY,DATENSCHUTZ,PRIVACIDAD,CONFIDENTIALITÉ
+SHELL_PRIVACY_1,Bu oyun HİÇBİR kişisel veri toplamaz.,This game collects NO personal data.,Dieses Spiel sammelt KEINE personenbezogenen Daten.,Este juego NO recopila datos personales.,Ce jeu ne collecte AUCUNE donnée personnelle.
+SHELL_PRIVACY_2,İnternet bağlantısı kullanılmaz; reklam ve analiz yoktur.,No internet connection is used; there are no ads or analytics.,"Keine Internetverbindung; keine Werbung, keine Analyse.",No se usa conexión a internet; sin anuncios ni analíticas.,Aucune connexion internet ; ni publicité ni analyse.
+SHELL_PRIVACY_3,Kayıtlarınız yalnız cihazınızda tutulur ve oyunu silince gider.,Your saves stay on your device and are removed with the game.,Spielstände bleiben auf dem Gerät und werden mit dem Spiel gelöscht.,Tus partidas quedan en el dispositivo y se borran con el juego.,Vos sauvegardes restent sur l'appareil et disparaissent avec le jeu.
+SHELL_PRIVACY_4,Veri sorumlusu: Umut Amal · Türkiye · umutamalusa@gmail.com,Data controller: Umut Amal · Türkiye · umutamalusa@gmail.com,Verantwortlicher: Umut Amal · Türkiye · umutamalusa@gmail.com,Responsable: Umut Amal · Türkiye · umutamalusa@gmail.com,Responsable du traitement : Umut Amal · Türkiye · umutamalusa@gmail.com
+SHELL_NOADS,REKLAMSIZ SÜRÜM,REMOVE ADS,WERBEFREI,SIN ANUNCIOS,SANS PUBLICITÉ
+SHELL_NOADS_OWNED,✓ REKLAMSIZ — TEŞEKKÜRLER,✓ AD-FREE — THANK YOU,✓ WERBEFREI — DANKE,✓ SIN ANUNCIOS — GRACIAS,✓ SANS PUB — MERCI
+SHELL_RESTORE,Satın alımı geri yükle,Restore purchase,Kauf wiederherstellen,Restaurar compra,Restaurer l'achat
+TEKRAR KOŞ,TEKRAR KOŞ,RUN AGAIN,NOCHMAL LAUFEN,CORRER OTRA VEZ,RECOURIR
+KAT %d  ×%.1f,KAT %d  ×%.1f,TIER %d  ×%.1f,STUFE %d  ×%.1f,NIVEL %d  ×%.1f,PALIER %d  ×%.1f
+COŞKU!!,COŞKU!!,FEVER!!,FIEBER!!,¡FIEBRE!,FIÈVRE !!
+CAN,CAN,HP,LP,PV,PV
+altın saat koşusu,altın saat koşusu,the golden hour rush,der Lauf zur goldenen Stunde,la carrera de la hora dorada,la course de l'heure dorée
+KARAKTERLER,KARAKTERLER,CHARACTERS,CHARAKTERE,PERSONAJES,PERSONNAGES
+ZİYAFET,ZİYAFET,FEAST,FESTMAHL,FESTÍN,FESTIN
+%d donut topla,%d donut topla,Collect %d donuts,Sammle %d Donuts,Recoge %d donuts,Ramasse %d donuts
+%d kez sıyır (near-miss),%d kez sıyır (near-miss),Graze %d times (near-miss),%d Mal knapp vorbei,Roza %d veces,Frôle %d fois
+%d kasanın üstünden atla,%d kasanın üstünden atla,Jump over %d crates,Springe über %d Kisten,Salta sobre %d cajas,Saute par-dessus %d caisses
+%d bariyer altından kay,%d bariyer altından kay,Slide under %d barriers,Rutsche unter %d Barrieren,Deslízate bajo %d barreras,Glisse sous %d barrières
+Tek koşuda %dm koş,Tek koşuda %dm koş,Run %dm in one go,Laufe %dm am Stück,Corre %dm de una vez,Cours %dm d'affilée
+%d kez yeteneğini harca,%d kez yeteneğini harca,Spend your ability %d times,Setze deine Fähigkeit %d Mal ein,Usa tu habilidad %d veces,Utilise ta capacité %d fois
+DSH_STATS,REKOR %d  ·  🍩 %d,RECORD %d  ·  🍩 %d,REKORD %d  ·  🍩 %d,RÉCORD %d  ·  🍩 %d,RECORD %d  ·  🍩 %d
+%d engel parçalandı,%d engel parçalandı,%d obstacles smashed,%d Hindernisse zertrümmert,%d obstáculos destrozados,%d obstacles fracassés
+ATILIM,ATILIM,BREAKTHROUGH,DURCHBRUCH,EMBESTIDA,PERCÉE
+ATILIM! Engelleri parçala,ATILIM! Engelleri parçala,BREAKTHROUGH! Smash the obstacles,DURCHBRUCH! Zertrümmere die Hindernisse,¡EMBESTIDA! Destroza los obstáculos,PERCÉE ! Fracasse les obstacles
+KAT %d! Güç birikiyor — harcamadan bekle,KAT %d! Güç birikiyor — harcamadan bekle,TIER %d! Power is building — hold before spending,STUFE %d! Kraft wächst — warte mit dem Einsatz,NIVEL %d! El poder crece — espera antes de gastar,PALIER %d ! La puissance monte — attends avant de dépenser
+ZİYAFET! Çekim + çift skor — ama korumasız,ZİYAFET! Çekim + çift skor — ama korumasız,FEAST! Magnet + double score — but no shield,FESTMAHL! Magnet + doppelte Punkte — aber ungeschützt,¡FESTÍN! Imán + doble puntuación — pero sin escudo,FESTIN ! Aimant + score double — mais sans bouclier
+DAHA YÜKSEK ZIPLAR,DAHA YÜKSEK ZIPLAR,JUMPS HIGHER,SPRINGT HÖHER,SALTA MÁS ALTO,SAUTE PLUS HAUT
+ÇOK YÜKSEK ZIPLAR,ÇOK YÜKSEK ZIPLAR,JUMPS MUCH HIGHER,SPRINGT VIEL HÖHER,SALTA MUCHO MÁS ALTO,SAUTE BIEN PLUS HAUT
+DAHA UZUN KAYAR,DAHA UZUN KAYAR,SLIDES LONGER,RUTSCHT LÄNGER,SE DESLIZA MÁS,GLISSE PLUS LOIN
+ÇOK UZUN KAYAR,ÇOK UZUN KAYAR,SLIDES MUCH LONGER,RUTSCHT VIEL LÄNGER,SE DESLIZA MUCHO MÁS,GLISSE BIEN PLUS LOIN
++1 KALP,+1 KALP,+1 HEART,+1 HERZ,+1 CORAZÓN,+1 CŒUR
++2 KALP,+2 KALP,+2 HEARTS,+2 HERZEN,+2 CORAZONES,+2 CŒURS
+GÜÇLER %35 UZUN,GÜÇLER %35 UZUN,POWERS LAST 35% LONGER,KRÄFTE 35% LÄNGER,POTENCIADORES 35% MÁS,BONUS 35% PLUS LONGS
+GÜÇLER %70 UZUN,GÜÇLER %70 UZUN,POWERS LAST 70% LONGER,KRÄFTE 70% LÄNGER,POTENCIADORES 70% MÁS,BONUS 70% PLUS LONGS
+GÜÇLER SIK DÜŞER,GÜÇLER SIK DÜŞER,POWERS DROP OFTEN,KRÄFTE FALLEN OFT,POTENCIADORES FRECUENTES,BONUS PLUS FRÉQUENTS
+GÜÇLER ÇOK SIK DÜŞER,GÜÇLER ÇOK SIK DÜŞER,POWERS DROP VERY OFTEN,KRÄFTE FALLEN SEHR OFT,POTENCIADORES MUY FRECUENTES,BONUS TRÈS FRÉQUENTS
+HER 5. ÇÖREK +1,HER 5. ÇÖREK +1,EVERY 5TH DONUT +1,JEDER 5. DONUT +1,CADA 5º DÓNUT +1,1 DONUT SUR 5 : +1
+PUAN %10 FAZLA,PUAN %10 FAZLA,+10% SCORE,+10% PUNKTE,+10% PUNTOS,+10% DE POINTS
+PUAN %22 FAZLA,PUAN %22 FAZLA,+22% SCORE,+22% PUNKTE,+22% PUNTOS,+22% DE POINTS
+COŞKU %15 HIZLI,COŞKU %15 HIZLI,FEVER BUILDS 15% FASTER,FIEBER 15% SCHNELLER,FIEBRE 15% MÁS RÁPIDA,FIÈVRE 15% PLUS VITE
+COŞKU %35 HIZLI,COŞKU %35 HIZLI,FEVER BUILDS 35% FASTER,FIEBER 35% SCHNELLER,FIEBRE 35% MÁS RÁPIDA,FIÈVRE 35% PLUS VITE
+SIYIRMA YARIM KAT,SIYIRMA YARIM KAT,NEAR MISS +50%,KNAPP VORBEI +50%,POR POCO +50%,FRÔLÉ +50%
+SIYIRMA İKİ KAT,SIYIRMA İKİ KAT,NEAR MISS DOUBLED,KNAPP VORBEI DOPPELT,POR POCO DOBLE,FRÔLÉ DOUBLÉ
+İKİ KALKANLA BAŞLAR,İKİ KALKANLA BAŞLAR,STARTS WITH TWO SHIELDS,STARTET MIT ZWEI SCHILDEN,EMPIEZA CON DOS ESCUDOS,DÉMARRE AVEC DEUX BOUCLIERS
+HIZLI BAŞLAR,HIZLI BAŞLAR,FAST START,SCHNELLER START,INICIO RÁPIDO,DÉPART RAPIDE
+ÇOK HIZLI BAŞLAR,ÇOK HIZLI BAŞLAR,VERY FAST START,SEHR SCHNELLER START,INICIO MUY RÁPIDO,DÉPART TRÈS RAPIDE
+MIKNATIS,MIKNATIS,MAGNET,MAGNET,IMÁN,AIMANT
+KALKAN,KALKAN,SHIELD,SCHILD,ESCUDO,BOUCLIER
+×2 SKOR,×2 SKOR,×2 SCORE,×2 PUNKTE,×2 PUNTOS,×2 POINTS
+ROKET,ROKET,ROCKET,RAKETE,COHETE,FUSÉE
+HIZ,HIZ,SPEED,TEMPO,VELOCIDAD,VITESSE
+ZIPLAMA,ZIPLAMA,JUMP,SPRUNG,SALTO,SAUT
+Şimşek Kaykay,Şimşek Kaykay,Lightning Board,Blitzbrett,Tabla Relámpago,Planche Éclair
+Kıvılcım Uçan Tahta,Kıvılcım Uçan Tahta,Spark Hoverboard,Funken-Hoverboard,Aerotabla Chispa,Hoverboard Étincelle
+Kuyruklu Paten,Kuyruklu Paten,Comet Skates,Kometen-Skates,Patines Cometa,Patins Comète
+Bulut Tek Teker,Bulut Tek Teker,Cloud Unicycle,Wolken-Einrad,Monociclo Nube,Monocycle Nuage
+Fırtına Kaykay,Fırtına Kaykay,Storm Board,Sturmbrett,Tabla Tormenta,Planche Tempête
+Gölge Uçan Tahta,Gölge Uçan Tahta,Shadow Hoverboard,Schatten-Hoverboard,Aerotabla Sombra,Hoverboard Ombre
+Mercan Paten,Mercan Paten,Coral Skates,Korallen-Skates,Patines Coral,Patins Corail
+Zümrüt Tek Teker,Zümrüt Tek Teker,Emerald Unicycle,Smaragd-Einrad,Monociclo Esmeralda,Monocycle Émeraude
+Safir Kaykay,Safir Kaykay,Sapphire Board,Saphirbrett,Tabla Zafiro,Planche Saphir
+Kehribar Uçan Tahta,Kehribar Uçan Tahta,Amber Hoverboard,Bernstein-Hoverboard,Aerotabla Ámbar,Hoverboard Ambre
+Lav Paten,Lav Paten,Lava Skates,Lava-Skates,Patines Lava,Patins Lave
+Buzul Tek Teker,Buzul Tek Teker,Glacier Unicycle,Gletscher-Einrad,Monociclo Glaciar,Monocycle Glacier
+Pusula Kaykay,Pusula Kaykay,Compass Board,Kompassbrett,Tabla Brújula,Planche Boussole
+Kanat Uçan Tahta,Kanat Uçan Tahta,Wing Hoverboard,Flügel-Hoverboard,Aerotabla Ala,Hoverboard Aile
+Yıldız Paten,Yıldız Paten,Star Skates,Sternen-Skates,Patines Estrella,Patins Étoile
+Rüzgâr Tek Teker,Rüzgâr Tek Teker,Wind Unicycle,Wind-Einrad,Monociclo Viento,Monocycle Vent
+Alev Kaykay,Alev Kaykay,Flame Board,Flammenbrett,Tabla Llama,Planche Flamme
+Kar Uçan Tahta,Kar Uçan Tahta,Snow Hoverboard,Schnee-Hoverboard,Aerotabla Nieve,Hoverboard Neige
+Nane Paten,Nane Paten,Mint Skates,Minz-Skates,Patines Menta,Patins Menthe
+Karamel Tek Teker,Karamel Tek Teker,Caramel Unicycle,Karamell-Einrad,Monociclo Caramelo,Monocycle Caramel
+Vişne Kaykay,Vişne Kaykay,Cherry Board,Kirschbrett,Tabla Cereza,Planche Cerise
+Limon Uçan Tahta,Limon Uçan Tahta,Lemon Hoverboard,Zitronen-Hoverboard,Aerotabla Limón,Hoverboard Citron
+Gece Paten,Gece Paten,Midnight Skates,Mitternacht-Skates,Patines Medianoche,Patins Minuit
+Şafak Tek Teker,Şafak Tek Teker,Dawn Unicycle,Morgen-Einrad,Monociclo Alba,Monocycle Aube
+Bibo,Bibo,Bibo,Bibo,Bibo,Bibo
+Bibo Usta,Bibo Usta,Bibo Pro,Bibo Meister,Bibo Maestro,Bibo Maître
+Zıpzıp,Zıpzıp,Hopper,Hüpfer,Saltarín,Sauteur
+Zıpzıp Pro,Zıpzıp Pro,Hopper Pro,Hüpfer Pro,Saltarín Pro,Sauteur Pro
+Kayık,Kayık,Glider,Gleiter,Deslizador,Glisseur
+Kayık Kral,Kayık Kral,Glide King,Gleitkönig,Rey Deslizador,Roi Glisseur
+Yürek,Yürek,Heart,Herz,Corazón,Cœur
+Çift Yürek,Çift Yürek,Twin Heart,Doppelherz,Doble Corazón,Double Cœur
+Pixel,Pixel,Pixel,Pixel,Pixel,Pixel
+Pixel Plus,Pixel Plus,Pixel Plus,Pixel Plus,Pixel Plus,Pixel Plus
+Şans,Şans,Lucky,Glückspilz,Suerte,Chance
+Bol Şans,Bol Şans,Extra Lucky,Extra Glück,Mucha Suerte,Grande Chance
+Koko,Koko,Koko,Koko,Koko,Koko
+Koko Lüks,Koko Lüks,Koko Deluxe,Koko Deluxe,Koko Deluxe,Koko Deluxe
+Sayı,Sayı,Scorer,Punkter,Puntos,Marqueur
+Sayı Ustası,Sayı Ustası,Score Master,Punktemeister,Maestro de Puntos,Maître du Score
+Dizzy,Dizzy,Dizzy,Dizzy,Dizzy,Dizzy
+Dizzy Fever,Dizzy Fever,Dizzy Fever,Dizzy Fever,Dizzy Fever,Dizzy Fever
+Sıyrık,Sıyrık,Grazer,Streifer,Rozador,Frôleur
+Sıyrık Kral,Sıyrık Kral,Graze King,Streifkönig,Rey Rozador,Roi du Frôlement
+Mango,Mango,Mango,Mango,Mango,Mango
+Mango Zırh,Mango Zırh,Mango Armor,Mango Panzer,Mango Armadura,Mango Armure
+Turbo,Turbo,Turbo,Turbo,Turbo,Turbo
+Turbo Jet,Turbo Jet,Turbo Jet,Turbo Jet,Turbo Jet,Turbo Jet
+SHELL_CR_MUSIC_OWN,"Müzik © Umuty — özgün, kod ile bestelendi.","Music © Umuty — original, composed in code.","Musik © Umuty — original, im Code komponiert.","Música © Umuty — original, compuesta en código.","Musique © Umuty — originale, composée en code."
+KALKAN! Bir vuruş bedava,KALKAN! Bir vuruş bedava,SHIELD! One hit is free,SCHILD! Ein Treffer ist frei,¡ESCUDO! Un golpe gratis,BOUCLIER ! Un coup offert
+ROKET! Sokağın üstündesin,ROKET! Sokağın üstündesin,ROCKET! You're above the street,RAKETE! Du bist über der Strasse,¡COHETE! Estás sobre la calle,FUSÉE ! Tu es au-dessus de la rue
+ÇİFT PUAN! Her metre iki sayıyor,ÇİFT PUAN! Her metre iki sayıyor,DOUBLE POINTS! Every metre counts twice,DOPPELTE PUNKTE! Jeder Meter zählt doppelt,¡PUNTOS DOBLES! Cada metro cuenta doble,POINTS DOUBLES ! Chaque mètre compte double
+AĞIR ÇEKİM! Her şey yavaşladı,AĞIR ÇEKİM! Her şey yavaşladı,SLOW MOTION! Everything slowed down,ZEITLUPE! Alles wurde langsamer,¡CÁMARA LENTA! Todo va más despacio,RALENTI ! Tout ralentit
+ATILIM! İçinden geçiyorsun,ATILIM! İçinden geçiyorsun,DASH! You burst straight through,SPURT! Du brichst mitten durch,¡EMBESTIDA! Atraviesas todo,RUÉE ! Tu traverses tout
+ÇÖREK YAĞMURU!,ÇÖREK YAĞMURU!,DONUT RAIN!,DONUT-REGEN!,¡LLUVIA DE DÓNUTS!,PLUIE DE DONUTS !
+HAYALET! Engel sana dokunmuyor,HAYALET! Engel sana dokunmuyor,GHOST! Obstacles pass through you,GEIST! Hindernisse gehen durch dich,¡FANTASMA! Los obstáculos te atraviesan,FANTÔME ! Les obstacles te traversent
+YAY! Daha yükseğe zıplıyorsun,YAY! Daha yükseğe zıplıyorsun,SPRING! You jump higher,SPRUNGFEDER! Du springst höher,¡RESORTE! Saltas más alto,RESSORT ! Tu sautes plus haut
+ŞERİT KİLİDİ! Şeridin boşaldı,ŞERİT KİLİDİ! Şeridin boşaldı,LANE LOCK! Your lane is clear,SPURSPERRE! Deine Spur ist frei,¡CARRIL LIBRE! Tu carril está despejado,VOIE LIBRE ! Ta voie est dégagée
+CAN! Bir kalp geri geldi,CAN! Bir kalp geri geldi,LIFE! One heart is back,LEBEN! Ein Herz ist zurück,¡VIDA! Recuperas un corazón,VIE ! Un cœur revient
+COŞKU! Ateş başlıyor,COŞKU! Ateş başlıyor,HYPE! The streak begins,HYPE! Die Serie beginnt,¡EUFORIA! Empieza la racha,FIÈVRE ! La série commence
+DSH_HUD_SERI,SERİ %d,STREAK %d,SERIE %d,RACHA %d,SÉRIE %d
+DSH_SERI_ODUL,%d GÜNLÜK SERİ! 🎉,%d-DAY STREAK! 🎉,%d TAGE SERIE! 🎉,¡RACHA DE %d DÍAS! 🎉,SÉRIE DE %d JOURS ! 🎉
+DSH_SERI_DONDURMA,DONDURMA KAZANDIN ★,YOU EARNED A FREEZE ★,EINFRIEREN ERHALTEN ★,GANASTE UN CONGELADO ★,GEL GAGNÉ ★
+DSH_SERI_DONDU,SERİ KORUNDU: %d ★,STREAK SAVED: %d ★,SERIE GERETTET: %d ★,RACHA SALVADA: %d ★,SÉRIE SAUVÉE : %d ★
+DSH_ETKINLIK_TAMAM,HAFTANIN GÖREVİ TAMAM! ★,WEEKLY MISSION DONE! ★,WOCHENAUFGABE GESCHAFFT! ★,¡MISIÓN SEMANAL HECHA! ★,MISSION DE LA SEMAINE RÉUSSIE ! ★
+DSH_ETKINLIK_ODUL,HAFTALIK ÖDÜL: +%d 🍩,WEEKLY REWARD: +%d 🍩,WOCHENBELOHNUNG: +%d 🍩,PREMIO SEMANAL: +%d 🍩,RÉCOMPENSE HEBDOMADAIRE : +%d 🍩
+SHELL_SHAKE,SARSINTI,SCREEN SHAKE,BILDSCHIRMWACKELN,SACUDIDA,SECOUSSE

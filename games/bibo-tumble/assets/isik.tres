@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Isik" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/umuty_engine/scripts/isik.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+tonemap = 2
+pozlama = 0.46
+beyaz_nokta = 1.0
+gunes_enerji = 1.05
+ambient_enerji = 0.32
+pozlama_alt = 0.42
+pozlama_ust = 0.82
+oran_alt = 3.0
+oran_ust = 4.4
+glow = true
+glow_siddet = 0.28
+doygunluk = 1.40
+doygunluk_alt = 1.30
+doygunluk_ust = 1.55

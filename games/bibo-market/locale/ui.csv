@@ -1,0 +1,1020 @@
+keys,tr,en,de,es,fr
+SHELL_PLAY,OYNA ▶,PLAY ▶,SPIELEN ▶,JUGAR ▶,JOUER ▶
+SHELL_SETTINGS,AYARLAR,SETTINGS,EINSTELLUNGEN,AJUSTES,RÉGLAGES
+SHELL_CREDITS,KÜNYE,CREDITS,MITWIRKENDE,CRÉDITOS,CRÉDITS
+SHELL_PAUSE,DURAKLATILDI,PAUSED,PAUSE,PAUSA,PAUSE
+SHELL_RESUME,DEVAM ▶,RESUME ▶,WEITER ▶,CONTINUAR ▶,REPRENDRE ▶
+SHELL_RESTART,YENİDEN BAŞLAT,RESTART,NEU STARTEN,REINICIAR,RECOMMENCER
+SHELL_MENU,ANA MENÜ,MAIN MENU,HAUPTMENÜ,MENÚ PRINCIPAL,MENU PRINCIPAL
+SHELL_BACK,◀ GERİ,◀ BACK,◀ ZURÜCK,◀ ATRÁS,◀ RETOUR
+SHELL_MUSIC,MÜZİK,MUSIC,MUSIK,MÚSICA,MUSIQUE
+SHELL_SFX,SES EFEKTLERİ,SFX,SOUNDEFFEKTE,EFECTOS,EFFETS
+SHELL_HAPTIC,TİTREŞİM,VIBRATION,VIBRATION,VIBRACIÓN,VIBRATION
+SHELL_ON,AÇIK,ON,AN,SÍ,OUI
+SHELL_OFF,KAPALI,OFF,AUS,NO,NON
+SHELL_LANG,DİL / LANGUAGE,LANGUAGE,SPRACHE,IDIOMA,LANGUE
+SHELL_RESET,VERİLERİ SIFIRLA,RESET DATA,DATEN LÖSCHEN,BORRAR DATOS,RÉINITIALISER
+SHELL_RESET_ARM,EMİN MİSİN? (tekrar dokun),ARE YOU SURE? (tap again),SICHER? (erneut tippen),¿SEGURO? (toca otra vez),SÛR ? (retouchez)
+MKT_SUB,"ninenin dükkânı — 24 zincir, 240 ürün","grandma's shop — 24 chains, 240 items","Omas Laden — 24 Ketten, 240 Waren","la tienda de la abuela — 24 cadenas, 240 productos","la boutique de mamie — 24 chaînes, 240 articles"
+MKT_ALBUM_BTN,ALBÜM 📔,ALBUM 📔,ALBUM 📔,ÁLBUM 📔,ALBUM 📔
+MKT_ALBUM,KOLEKSİYON ALBÜMÜ,COLLECTION ALBUM,SAMMELALBUM,ÁLBUM DE COLECCIÓN,ALBUM DE COLLECTION
+MKT_CLOSE,KAPAT,CLOSE,SCHLIESSEN,CERRAR,FERMER
+MKT_STORY_NEXT,DEVAM ▶,CONTINUE ▶,WEITER ▶,CONTINUAR ▶,CONTINUER ▶
+MKT_CHAPTER,BÖLÜM %d — %s,CHAPTER %d — %s,KAPITEL %d — %s,CAPÍTULO %d — %s,CHAPITRE %d — %s
+ALTIN,ALTIN,GOLD,GOLD,ORO,OR
+KALKAN! Bir darbe bedava,KALKAN! Bir darbe bedava,SHIELD! One free hit,SCHILD! Ein Treffer frei,¡ESCUDO! Un golpe gratis,BOUCLIER ! Un coup gratuit
+ROKET! Sokağın üstünden uç,ROKET! Sokağın üstünden uç,ROCKET! Fly over the street,RAKETE! Flieg über die Straße,¡COHETE! Vuela sobre la calle,FUSÉE ! Vole au-dessus de la rue
+×2 SKOR! Her metre çift yazar,×2 SKOR! Her metre çift yazar,×2 SCORE! Every meter counts double,×2 PUNKTE! Jeder Meter zählt doppelt,¡×2 PUNTOS! Cada metro cuenta doble,SCORE ×2 ! Chaque mètre compte double
+SEÇ,SEÇ,EQUIP,WÄHLEN,EQUIPAR,CHOISIR
+GIDA,GIDA,FOOD,ESSEN,COMIDA,NOURRITURE
+ÇİÇEK,ÇİÇEK,FLOWERS,BLUMEN,FLORES,FLEURS
+ZANAAT,ZANAAT,CRAFTS,HANDWERK,ARTESANÍA,ARTISANAT
+Havuç,Havuç,Carrot,Karotte,Zanahoria,Carotte
+Elma,Elma,Apple,Apfel,Manzana,Pomme
+Portakal,Portakal,Orange,Orange,Naranja,Orange
+Ananas,Ananas,Pineapple,Ananas,Piña,Ananas
+Karpuz,Karpuz,Watermelon,Wassermelone,Sandía,Pastèque
+Burger,Burger,Burger,Burger,Hamburguesa,Burger
+Pizza,Pizza,Pizza,Pizza,Pizza,Pizza
+Doğum Günü Pastası,Doğum Günü Pastası,Birthday Cake,Geburtstagstorte,Tarta de Cumpleaños,Gâteau d'Anniversaire
+Ziyafet Tepsisi,Ziyafet Tepsisi,Feast Tray,Festtagsplatte,Bandeja de Banquete,Plateau de Fête
+Altın Ziyafet,Altın Ziyafet,Golden Feast,Goldenes Festmahl,Banquete Dorado,Festin Doré
+Tohum,Tohum,Seed,Samen,Semilla,Graine
+Filiz,Filiz,Sprout,Spross,Brote,Pousse
+Tomurcuk,Tomurcuk,Bud,Knospe,Capullo,Bourgeon
+Papatya,Papatya,Daisy,Gänseblümchen,Margarita,Marguerite
+Lale,Lale,Tulip,Tulpe,Tulipán,Tulipe
+Gül,Gül,Rose,Rose,Rosa,Rose
+Orkide,Orkide,Orchid,Orchidee,Orquídea,Orchidée
+Çiçek Sepeti,Çiçek Sepeti,Flower Basket,Blumenkorb,Cesta de Flores,Panier de Fleurs
+Çiçek Tacı,Çiçek Tacı,Flower Crown,Blumenkrone,Corona de Flores,Couronne de Fleurs
+Muhteşem Buket,Muhteşem Buket,Grand Bouquet,Prachtstrauß,Ramo Magnífico,Bouquet Magnifique
+Yumak,Yumak,Yarn Ball,Wollknäuel,Ovillo,Pelote
+Kumaş Topu,Kumaş Topu,Fabric Roll,Stoffballen,Rollo de Tela,Rouleau de Tissu
+Şapka,Şapka,Hat,Hut,Sombrero,Chapeau
+Çanta,Çanta,Bag,Tasche,Bolso,Sac
+Sepet,Sepet,Basket,Korb,Cesta,Panier
+Halı,Halı,Rug,Teppich,Alfombra,Tapis
+Vazo,Vazo,Vase,Vase,Jarrón,Vase
+Fener,Fener,Lantern,Laterne,Farol,Lanterne
+Heykelcik,Heykelcik,Figurine,Figur,Figurita,Figurine
+Altın Saat,Altın Saat,Golden Clock,Goldene Uhr,Reloj Dorado,Horloge Dorée
+SANDIK BOŞ — YARIN DOLAR,SANDIK BOŞ — YARIN DOLAR,CRATE EMPTY — REFILLS TOMORROW,KISTE LEER — MORGEN WIEDER VOLL,CAJA VACÍA — SE LLENA MAÑANA,CAISSE VIDE — PLEINE DEMAIN
+TEZGAH DOLU — bir ürünü SAT!,TEZGAH DOLU — bir ürünü SAT!,BOARD FULL — SELL something!,BRETT VOLL — VERKAUF etwas!,TABLERO LLENO — ¡VENDE algo!,PLATEAU PLEIN — VENDS un article !
+FİDE HAZIR! 🌱,FİDE HAZIR! 🌱,SPROUT READY! 🌱,SPROSS BEREIT! 🌱,¡BROTE LISTO! 🌱,POUSSE PRÊTE ! 🌱
+FİDE BÜYÜYOR — biraz bekle 🌱,FİDE BÜYÜYOR — biraz bekle 🌱,SPROUT GROWING — wait a bit 🌱,SPROSS WÄCHST — warte kurz 🌱,BROTE CRECIENDO — espera 🌱,ÇA POUSSE — patiente 🌱
+HAMLE YOK — bir ürünü SAT!,HAMLE YOK — bir ürünü SAT!,NO MOVES — SELL something!,KEIN ZUG — VERKAUF etwas!,SIN JUGADAS — ¡VENDE algo!,AUCUN COUP — VENDS un article !
+PAZAR GÜNÜ! Ödemeler 1.5× 🎪,PAZAR GÜNÜ! Ödemeler 1.5× 🎪,MARKET SUNDAY! Payments 1.5× 🎪,"MARKTSONNTAG! Zahlungen 1,5× 🎪","¡DOMINGO DE MERCADO! Pagos 1,5× 🎪","DIMANCHE DU MARCHÉ ! Paiements 1,5× 🎪"
+DÜKKÂN GÜZELLEŞTİ! ✨,DÜKKÂN GÜZELLEŞTİ! ✨,THE SHOP GOT PRETTIER! ✨,DER LADEN WURDE SCHÖNER! ✨,¡LA TIENDA ESTÁ MÁS BONITA! ✨,LA BOUTIQUE EMBELLIT ! ✨
++ SANDIK,+ SANDIK,+ CRATE,+ KISTE,+ CAJA,+ CAISSE
+SAT,SAT,SELL,VERKAUF,VENDER,VENDRE
+ALBÜM,ALBÜM,ALBUM,ALBUM,ÁLBUM,ALBUM
+YENİ GÜN,YENİ GÜN,NEW DAY,NEUER TAG,NUEVO DÍA,NOUVEAU JOUR
+MKT_SOLD,SATILDI: %s +%d ALTIN,SOLD: %s +%d COINS,VERKAUFT: %s +%d MÜNZEN,VENDIDO: %s +%d MONEDAS,VENDU : %s +%d PIÈCES
+MKT_DISCOVER,YENİ KEŞİF: %s!,NEW DISCOVERY: %s!,NEUE ENTDECKUNG: %s!,¡NUEVO DESCUBRIMIENTO: %s!,NOUVELLE DÉCOUVERTE : %s !
+MKT_KILN_NEED,FIRIN İÇİN %d ALTIN GEREK,THE KILN NEEDS %d COINS,DER OFEN BRAUCHT %d MÜNZEN,EL HORNO NECESITA %d MONEDAS,LE FOUR DEMANDE %d PIÈCES
+MKT_PAY,+%d ALTIN,+%d COINS,+%d MÜNZEN,+%d MONEDAS,+%d PIÈCES
+MKT_PAY_VIP,VIP! +%d ALTIN ✨,VIP! +%d COINS ✨,VIP! +%d MÜNZEN ✨,¡VIP! +%d MONEDAS ✨,VIP ! +%d PIÈCES ✨
+MKT_GOAL,GÜN %d — MÜŞTERİ %d/%d,DAY %d — CUSTOMERS %d/%d,TAG %d — KUNDEN %d/%d,DÍA %d — CLIENTES %d/%d,JOUR %d — CLIENTS %d/%d
+MKT_SCORE,PUAN %d   ·   🪙 %d   HAMLE %d   T%d,SCORE %d   ·   🪙 %d   MOVES %d   T%d,PUNKTE %d   ·   🪙 %d   ZÜGE %d   T%d,PUNTOS %d   ·   🪙 %d   JUGADAS %d   T%d,SCORE %d   ·   🪙 %d   COUPS %d   T%d
+MKT_DAY_DONE,"GÜN %d TAMAM!
+🪙 %d","DAY %d DONE!
+🪙 %d","TAG %d GESCHAFFT!
+🪙 %d","¡DÍA %d COMPLETO!
+🪙 %d","JOUR %d TERMINÉ !
+🪙 %d"
+MKT_STATS,GÜN %d  ·  🪙 %d  ·  keşif %d/%d,DAY %d  ·  🪙 %d  ·  found %d/%d,TAG %d  ·  🪙 %d  ·  entdeckt %d/%d,DÍA %d  ·  🪙 %d  ·  hallado %d/%d,JOUR %d  ·  🪙 %d  ·  trouvé %d/%d
+KÖŞEDEKİ DÜKKÂN,KÖŞEDEKİ DÜKKÂN,THE CORNER SHOP,DER ECKLADEN,LA TIENDA DE LA ESQUINA,LA BOUTIQUE DU COIN
+İLK MÜŞTERİ,İLK MÜŞTERİ,THE FIRST CUSTOMER,DER ERSTE KUNDE,EL PRIMER CLIENTE,LE PREMIER CLIENT
+POSTACI PIXEL,POSTACI PIXEL,POSTMAN PIXEL,POSTBOTE PIXEL,EL CARTERO PIXEL,PIXEL LE FACTEUR
+MUHTARIN ZİYARETİ,MUHTARIN ZİYARETİ,THE MAYOR'S VISIT,DER BESUCH DES BÜRGERMEISTERS,LA VISITA DEL ALCALDE,LA VISITE DU MAIRE
+TOPRAĞA SOR,TOPRAĞA SOR,ASK THE SOIL,FRAG DIE ERDE,PREGUNTA A LA TIERRA,DEMANDE À LA TERRE
+FIRININ SIRRI,FIRININ SIRRI,THE OVEN'S SECRET,DAS GEHEIMNIS DES OFENS,EL SECRETO DEL HORNO,LE SECRET DU FOUR
+PAZAR SABAHI,PAZAR SABAHI,MARKET MORNING,MARKTMORGEN,MAÑANA DE MERCADO,MATIN DE MARCHÉ
+GİZEMLİ SİPARİŞ,GİZEMLİ SİPARİŞ,THE MYSTERY ORDER,DIE GEHEIMBESTELLUNG,EL PEDIDO MISTERIOSO,LA COMMANDE MYSTÈRE
+VİTRİN GÜNÜ,VİTRİN GÜNÜ,WINDOW DAY,SCHAUFENSTERTAG,DÍA DE ESCAPARATE,JOUR DE VITRINE
+YAĞMURLU AKŞAM,YAĞMURLU AKŞAM,A RAINY EVENING,EIN REGNERISCHER ABEND,UNA TARDE DE LLUVIA,UN SOIR DE PLUIE
+SAYFA SAYFA,SAYFA SAYFA,PAGE BY PAGE,SEITE FÜR SEITE,PÁGINA A PÁGINA,PAGE PAR PAGE
+ÇIRAK,ÇIRAK,THE APPRENTICE,DER LEHRLING,EL APRENDIZ,L'APPRENTI
+ESKİ FOTOĞRAF,ESKİ FOTOĞRAF,THE OLD PHOTO,DAS ALTE FOTO,LA FOTO ANTIGUA,LA VIEILLE PHOTO
+SOKAK TABELASI,SOKAK TABELASI,THE STREET SIGN,DAS STRASSENSCHILD,EL LETRERO DE LA CALLE,LA PLAQUE DE RUE
+G.T. KİM?,G.T. KİM?,WHO IS G.T.?,WER IST G.T.?,¿QUIÉN ES G.T.?,QUI EST G.T. ?
+BAHÇE KAPISI,BAHÇE KAPISI,THE GARDEN GATE,DAS GARTENTOR,LA PUERTA DEL JARDÍN,LE PORTAIL DU JARDIN
+GÜLÜN ALTINDA,GÜLÜN ALTINDA,UNDER THE ROSE,UNTER DER ROSE,BAJO LA ROSA,SOUS LA ROSE
+SON SAYFA,SON SAYFA,THE LAST PAGE,DIE LETZTE SEITE,LA ÚLTIMA PÁGINA,LA DERNIÈRE PAGE
+DEFTER TAMAM,DEFTER TAMAM,THE BOOK IS COMPLETE,DAS BUCH IST VOLLSTÄNDIG,EL CUADERNO COMPLETO,LE CARNET EST COMPLET
+ŞENLİK GÜNÜ,ŞENLİK GÜNÜ,FESTIVAL DAY,FESTTAG,DÍA DE FIESTA,JOUR DE FÊTE
+BİBO: Nine'min eski dükkânı... tozlu ama sıcacık.,BİBO: Nine'min eski dükkânı... tozlu ama sıcacık.,BIBO: Grandma's old shop... dusty but cozy.,"BIBO: Omas alter Laden... staubig, aber gemütlich.",BIBO: La vieja tienda de la abuela... polvorienta pero acogedora.,BIBO : La vieille boutique de mamie... poussiéreuse mais chaleureuse.
+KOKO: Hoş geldin komşu! Fırından ilk ekmek benden.,KOKO: Hoş geldin komşu! Fırından ilk ekmek benden.,"KOKO: Welcome, neighbor! First bread from the oven is on me.","KOKO: Willkommen, Nachbar! Das erste Brot geht auf mich.","KOKO: ¡Bienvenido, vecino! El primer pan corre de mi cuenta.","KOKO : Bienvenue, voisin ! Le premier pain est pour moi."
+"BİBO: Bu tezgah yeniden dolacak, söz!","BİBO: Bu tezgah yeniden dolacak, söz!","BIBO: This counter will fill up again, I promise!","BIBO: Diese Theke wird wieder voll, versprochen!","BIBO: ¡Este mostrador se llenará de nuevo, lo prometo!","BIBO : Ce comptoir se remplira à nouveau, promis !"
+"NİNE: Nine'ni tanırdım. Elinde altın vardı, tarif defterinde sırlar...","NİNE: Nine'ni tanırdım. Elinde altın vardı, tarif defterinde sırlar...",GRANNY: I knew your grandma. Golden hands — and secrets in her recipe book...,OMA: Ich kannte deine Oma. Goldene Hände — und Geheimnisse im Rezeptbuch...,ABUELA: Conocí a tu abuela. Manos de oro — y secretos en su recetario...,MAMIE : J'ai connu ta grand-mère. Des mains en or — et des secrets dans son carnet...
+BİBO: Tarif defteri mi?,BİBO: Tarif defteri mi?,BIBO: A recipe book?,BIBO: Ein Rezeptbuch?,BIBO: ¿Un recetario?,BIBO : Un carnet de recettes ?
+NİNE: Hı hı. Ama nereye sakladığını kimse bilmez.,NİNE: Hı hı. Ama nereye sakladığını kimse bilmez.,GRANNY: Mm-hm. But nobody knows where she hid it.,"OMA: Mhm. Aber niemand weiß, wo sie es versteckt hat.",ABUELA: Ajá. Pero nadie sabe dónde lo escondió.,MAMIE : Hé oui. Mais personne ne sait où elle l'a caché.
+PIXEL: Sana bir koli var! Gönderen... yazmıyor?,PIXEL: Sana bir koli var! Gönderen... yazmıyor?,PIXEL: A package for you! Sender... unknown?,PIXEL: Ein Paket für dich! Absender... unbekannt?,PIXEL: ¡Un paquete para ti! ¿Remitente... desconocido?,PIXEL : Un colis pour toi ! Expéditeur... inconnu ?
+BİBO: İçinden fide saksısı çıktı. Ve bir not: 'Toprağa sor.',BİBO: İçinden fide saksısı çıktı. Ve bir not: 'Toprağa sor.',BIBO: There's a planter inside. And a note: 'Ask the soil.',BIBO: Ein Pflanztopf ist drin. Und ein Zettel: 'Frag die Erde.',BIBO: Dentro hay una maceta. Y una nota: 'Pregunta a la tierra.',BIBO : Il y a un pot dedans. Et un mot : « Demande à la terre. »
+KOKO: Nine'nin el yazısı bu!,KOKO: Nine'nin el yazısı bu!,KOKO: That's your grandma's handwriting!,KOKO: Das ist Omas Handschrift!,KOKO: ¡Es la letra de tu abuela!,KOKO : C'est l'écriture de ta grand-mère !
+MUHTAR: Pazar yeri kuruyor bu mahalle. Dükkânın umut oldu.,MUHTAR: Pazar yeri kuruyor bu mahalle. Dükkânın umut oldu.,MAYOR: This neighborhood is losing its market. Your shop brings hope.,BÜRGERMEISTER: Das Viertel verliert seinen Markt. Dein Laden macht Hoffnung.,ALCALDE: Este barrio pierde su mercado. Tu tienda trae esperanza.,MAIRE : Ce quartier perd son marché. Ta boutique redonne espoir.
+BİBO: Hafta sonu tezgahı süslerim!,BİBO: Hafta sonu tezgahı süslerim!,BIBO: I'll decorate the stall this weekend!,BIBO: Am Wochenende schmücke ich den Stand!,BIBO: ¡Este finde decoro el puesto!,"BIBO : Ce week-end, je décore l'étal !"
+MUHTAR: Aferin. Nine'n de böyle derdi.,MUHTAR: Aferin. Nine'n de böyle derdi.,MAYOR: Good. Your grandma would've said the same.,BÜRGERMEISTER: Gut. Deine Oma hätte dasselbe gesagt.,ALCALDE: Bien. Tu abuela habría dicho lo mismo.,MAIRE : Bien. Ta grand-mère aurait dit pareil.
+BİBO: Saksıdan bir anahtar çıktı!,BİBO: Saksıdan bir anahtar çıktı!,BIBO: There's a key in the planter!,BIBO: Im Topf liegt ein Schlüssel!,BIBO: ¡Hay una llave en la maceta!,BIBO : Il y a une clé dans le pot !
+"NİNE: Küçük anahtar, küçük kilit... fırının arkasına bak.","NİNE: Küçük anahtar, küçük kilit... fırının arkasına bak.","GRANNY: Small key, small lock... look behind the oven.","OMA: Kleiner Schlüssel, kleines Schloss... schau hinter den Ofen.","ABUELA: Llave pequeña, cerradura pequeña... mira detrás del horno.","MAMIE : Petite clé, petite serrure... regarde derrière le four."
+KOKO: Benim fırının mı?!,KOKO: Benim fırının mı?!,KOKO: MY oven?!,KOKO: MEIN Ofen?!,KOKO: ¡¿MI horno?!,KOKO : MON four ?!
+"KOKO: Tuğlanın arkasında bir çekmece varmış, hiç fark etmemişim!","KOKO: Tuğlanın arkasında bir çekmece varmış, hiç fark etmemişim!",KOKO: There was a drawer behind the bricks — I never noticed!,KOKO: Hinter den Ziegeln war eine Schublade — nie bemerkt!,KOKO: ¡Había un cajón tras los ladrillos — nunca lo vi!,KOKO : Il y avait un tiroir derrière les briques — jamais vu !
+BİBO: İçinde bir sayfa: 'Gül reçeli — sayfa 12.',BİBO: İçinde bir sayfa: 'Gül reçeli — sayfa 12.',BIBO: A page inside: 'Rose jam — page 12.',BIBO: Eine Seite darin: 'Rosenmarmelade — Seite 12.',BIBO: Una página dentro: 'Mermelada de rosas — página 12.',BIBO : Une page à l'intérieur : « Confiture de roses — page 12. »
+NİNE: Defter parça parça saklanmış. Devam et.,NİNE: Defter parça parça saklanmış. Devam et.,GRANNY: The book was hidden piece by piece. Keep going.,OMA: Das Buch wurde Stück für Stück versteckt. Mach weiter.,ABUELA: El cuaderno fue escondido por partes. Sigue.,MAMIE : Le carnet a été caché morceau par morceau. Continue.
+MUHTAR: İlk pazar günün! Bütün kasaba burada.,MUHTAR: İlk pazar günün! Bütün kasaba burada.,MAYOR: Your first market Sunday! The whole town is here.,BÜRGERMEISTER: Dein erster Marktsonntag! Die ganze Stadt ist da.,ALCALDE: ¡Tu primer domingo de mercado! Todo el pueblo está aquí.,MAIRE : Ton premier dimanche de marché ! Toute la ville est là.
+KOKO: Tezgah bayraklarını ben astım!,KOKO: Tezgah bayraklarını ben astım!,KOKO: I hung the stall flags!,KOKO: Die Fähnchen habe ich aufgehängt!,KOKO: ¡Yo colgué los banderines!,KOKO : C'est moi qui ai accroché les fanions !
+"BİBO: Bugün herkese güler yüz, taze ürün!","BİBO: Bugün herkese güler yüz, taze ürün!",BIBO: Today: smiles and fresh goods for everyone!,BIBO: Heute: ein Lächeln und frische Ware für alle!,BIBO: ¡Hoy: sonrisas y producto fresco para todos!,BIBO : Aujourd'hui : sourires et produits frais pour tous !
+PIXEL: Bir sipariş notu: 'Orkide + fener + ananas. İmza: G.T.',PIXEL: Bir sipariş notu: 'Orkide + fener + ananas. İmza: G.T.',PIXEL: An order note: 'Orchid + lantern + pineapple. Signed: G.T.',PIXEL: Ein Bestellzettel: 'Orchidee + Laterne + Ananas. Gez.: G.T.',PIXEL: Una nota de pedido: 'Orquídea + farol + piña. Firma: G.T.',PIXEL : Un bon de commande : « Orchidée + lanterne + ananas. Signé : G.T. »
+BİBO: G.T. kim?,BİBO: G.T. kim?,BIBO: Who is G.T.?,BIBO: Wer ist G.T.?,BIBO: ¿Quién es G.T.?,BIBO : Qui est G.T. ?
+NİNE: (gülümser) Sabırlı ol evlat.,NİNE: (gülümser) Sabırlı ol evlat.,"GRANNY: (smiles) Patience, child.","OMA: (lächelt) Geduld, Kind.","ABUELA: (sonríe) Paciencia, criatura.","MAMIE : (sourit) Patience, petit."
+"KOKO: Vitrine tente yakışır, kırmızı-beyaz!","KOKO: Vitrine tente yakışır, kırmızı-beyaz!",KOKO: The window needs an awning — red and white!,KOKO: Das Schaufenster braucht eine Markise — rot-weiß!,KOKO: Al escaparate le iría un toldo — ¡rojo y blanco!,KOKO : Il faut un auvent à la vitrine — rouge et blanc !
+BİBO: Nine'nin sevdiği renkler...,BİBO: Nine'nin sevdiği renkler...,BIBO: Grandma's favorite colors...,BIBO: Omas Lieblingsfarben...,BIBO: Los colores favoritos de la abuela...,BIBO : Les couleurs préférées de mamie...
+KOKO: Biliyorum. Ondan seçtim.,KOKO: Biliyorum. Ondan seçtim.,KOKO: I know. That's why I picked them.,KOKO: Ich weiß. Deshalb habe ich sie gewählt.,KOKO: Lo sé. Por eso los elegí.,KOKO : Je sais. C'est pour ça que je les ai choisies.
+"NİNE: Yağmurda dükkân en güzel kokar. Ahşap, reçel, biraz da hatıra.","NİNE: Yağmurda dükkân en güzel kokar. Ahşap, reçel, biraz da hatıra.","GRANNY: The shop smells best in the rain. Wood, jam, and a little memory.","OMA: Bei Regen duftet der Laden am schönsten. Holz, Marmelade und Erinnerung.","ABUELA: Con lluvia la tienda huele mejor. Madera, mermelada y recuerdos.","MAMIE : Sous la pluie, la boutique sent bon. Le bois, la confiture, les souvenirs."
+BİBO: Nine'mi çok mu severdiniz?,BİBO: Nine'mi çok mu severdiniz?,BIBO: Did you love my grandma very much?,BIBO: Habt ihr meine Oma sehr geliebt?,BIBO: ¿Querían mucho a mi abuela?,BIBO : Vous aimiez beaucoup ma grand-mère ?
+"NİNE: Herkes severdi. O, kasabanın kalbiydi.","NİNE: Herkes severdi. O, kasabanın kalbiydi.",GRANNY: Everyone did. She was the heart of this town.,OMA: Alle. Sie war das Herz dieser Stadt.,ABUELA: Todos. Era el corazón del pueblo.,MAMIE : Tout le monde. Elle était le cœur de la ville.
+BİBO: Halının altından bir sayfa daha! 'Lavanta şurubu — sayfa 3.',BİBO: Halının altından bir sayfa daha! 'Lavanta şurubu — sayfa 3.',BIBO: Another page under the rug! 'Lavender syrup — page 3.',BIBO: Noch eine Seite unterm Teppich! 'Lavendelsirup — Seite 3.',BIBO: ¡Otra página bajo la alfombra! 'Sirope de lavanda — página 3.',BIBO : Une autre page sous le tapis ! « Sirop de lavande — page 3. »
+PIXEL: Defter yavaş yavaş tamamlanıyor!,PIXEL: Defter yavaş yavaş tamamlanıyor!,PIXEL: The book is slowly coming together!,PIXEL: Das Buch wird langsam komplett!,PIXEL: ¡El cuaderno se va completando!,PIXEL : Le carnet se complète peu à peu !
+BİBO: Altı sayfa oldu. Kalan on dört...,BİBO: Altı sayfa oldu. Kalan on dört...,BIBO: Six pages now. Fourteen to go...,BIBO: Sechs Seiten. Noch vierzehn...,BIBO: Ya son seis páginas. Faltan catorce...,BIBO : Six pages déjà. Plus que quatorze...
+"KOKO: Kuzenim Fıstık yardım etmek istiyor, alır mısın?","KOKO: Kuzenim Fıstık yardım etmek istiyor, alır mısın?",KOKO: My cousin Fıstık wants to help — will you take her on?,KOKO: Meine Cousine Fıstık will helfen — nimmst du sie?,KOKO: Mi prima Fıstık quiere ayudar — ¿la aceptas?,KOKO : Ma cousine Fıstık veut aider — tu la prends ?
+BİBO: Elbette! Sepet taşıyacak birine ihtiyacım vardı.,BİBO: Elbette! Sepet taşıyacak birine ihtiyacım vardı.,BIBO: Of course! I needed someone to carry baskets.,BIBO: Klar! Ich brauchte jemanden für die Körbe.,BIBO: ¡Claro! Necesitaba a alguien para las cestas.,BIBO : Bien sûr ! Il me fallait quelqu'un pour les paniers.
+FISTIK: Ben... ben çok çalışırım!,FISTIK: Ben... ben çok çalışırım!,FISTIK: I... I work really hard!,FISTIK: Ich... ich arbeite ganz doll!,FISTIK: ¡Yo... yo trabajo muchísimo!,FISTIK : Je... je travaille très dur !
+PIXEL: Koli dibinde bir fotoğraf: genç Nine'n... yanında MUHTAR?!,PIXEL: Koli dibinde bir fotoğraf: genç Nine'n... yanında MUHTAR?!,"PIXEL: A photo at the bottom of the box: your grandma, young... next to the MAYOR?!","PIXEL: Ein Foto im Karton: deine Oma, jung... neben dem BÜRGERMEISTER?!",PIXEL: Una foto en el fondo: tu abuela de joven... ¡¿junto al ALCALDE?!,"PIXEL : Une photo au fond du colis : ta grand-mère, jeune... à côté du MAIRE ?!"
+MUHTAR: (kızarır) Eski dostlar işte...,MUHTAR: (kızarır) Eski dostlar işte...,"MAYOR: (blushes) Old friends, that's all...",BÜRGERMEISTER: (errötet) Alte Freunde eben...,"ALCALDE: (se sonroja) Viejos amigos, nada más...","MAIRE : (rougit) De vieux amis, c'est tout..."
+"NİNE: (kıkırdar) Eski 'dostlar', tabii.","NİNE: (kıkırdar) Eski 'dostlar', tabii.","GRANNY: (giggles) Old 'friends', sure.","OMA: (kichert) Alte 'Freunde', klar.","ABUELA: (ríe) Viejos 'amigos', claro.","MAMIE : (glousse) De vieux « amis », bien sûr."
+MUHTAR: Kasaba meclisi karar aldı: sokağa tabela — 'BİBO MARKET SOKAĞI'.,MUHTAR: Kasaba meclisi karar aldı: sokağa tabela — 'BİBO MARKET SOKAĞI'.,MAYOR: The council decided: a street sign — 'BIBO MARKET STREET'.,BÜRGERMEISTER: Der Rat hat entschieden: ein Schild — 'BIBO-MARKT-STRASSE'.,ALCALDE: El consejo decidió: un letrero — 'CALLE BIBO MARKET'.,MAIRE : Le conseil a décidé : une plaque — « RUE BIBO MARKET ».
+BİBO: Bizim sokak mı?!,BİBO: Bizim sokak mı?!,BIBO: OUR street?!,BIBO: UNSERE Straße?!,BIBO: ¡¿NUESTRA calle?!,BIBO : NOTRE rue ?!
+KOKO: Sizin sokak. Hak ettin.,KOKO: Sizin sokak. Hak ettin.,KOKO: Your street. You earned it.,KOKO: Deine Straße. Verdient.,KOKO: Tu calle. Te lo ganaste.,KOKO : Ta rue. Tu l'as mérité.
+BİBO: Yine aynı imza: G.T. Ve bir not: 'Defterin kalbi bahçede.',BİBO: Yine aynı imza: G.T. Ve bir not: 'Defterin kalbi bahçede.',BIBO: The same signature again: G.T. And a note: 'The heart of the book is in the garden.',BIBO: Wieder dieselbe Unterschrift: G.T. Und ein Zettel: 'Das Herz des Buches liegt im Garten.',BIBO: Otra vez la misma firma: G.T. Y una nota: 'El corazón del cuaderno está en el jardín.',BIBO : Encore la même signature : G.T. Et un mot : « Le cœur du carnet est au jardin. »
+NİNE: Bahçe... dükkânın arkasındaki mi?,NİNE: Bahçe... dükkânın arkasındaki mi?,GRANNY: The garden... behind the shop?,OMA: Der Garten... hinter dem Laden?,ABUELA: ¿El jardín... detrás de la tienda?,MAMIE : Le jardin... derrière la boutique ?
+PIXEL: Orası yıllardır kilitli!,PIXEL: Orası yıllardır kilitli!,PIXEL: It's been locked for years!,PIXEL: Der ist seit Jahren verschlossen!,PIXEL: ¡Lleva años cerrado!,PIXEL : Il est fermé depuis des années !
+FISTIK: Anahtarcı amca kapıyı açtı!!,FISTIK: Anahtarcı amca kapıyı açtı!!,FISTIK: The locksmith opened the gate!!,FISTIK: Der Schlüsseldienst hat das Tor geöffnet!!,FISTIK: ¡¡El cerrajero abrió la puerta!!,FISTIK : Le serrurier a ouvert le portail !!
+BİBO: Kupkuru bir bahçe... ama ortada taze bir gül fidanı?,BİBO: Kupkuru bir bahçe... ama ortada taze bir gül fidanı?,BIBO: A bone-dry garden... but a fresh rose sapling in the middle?,BIBO: Ein staubtrockener Garten... aber mittendrin ein frischer Rosenstock?,BIBO: Un jardín seco... ¿pero con un rosal fresco en el centro?,BIBO : Un jardin tout sec... mais un rosier tout frais au milieu ?
+NİNE: Biri buraya bakıyormuş demek.,NİNE: Biri buraya bakıyormuş demek.,GRANNY: So someone has been tending it.,OMA: Also hat sich jemand darum gekümmert.,ABUELA: Alguien lo ha estado cuidando.,MAMIE : Quelqu'un s'en occupait donc.
+BİBO: Fidanın dibinde teneke bir kutu. İçinde... defterin kapağı!,BİBO: Fidanın dibinde teneke bir kutu. İçinde... defterin kapağı!,BIBO: A tin box at the sapling's roots. Inside... the book's cover!,BIBO: Eine Blechdose an den Wurzeln. Darin... der Bucheinband!,BIBO: Una caja de lata entre las raíces. Dentro... ¡la tapa del cuaderno!,BIBO : Une boîte en fer aux racines. Dedans... la couverture du carnet !
+KOKO: 'Gülnur Teyze'nin Tarifleri' yazıyor!,KOKO: 'Gülnur Teyze'nin Tarifleri' yazıyor!,KOKO: It says 'Aunt Gülnur's Recipes'!,KOKO: Da steht 'Tante Gülnurs Rezepte'!,KOKO: ¡Dice 'Las recetas de la tía Gülnur'!,KOKO : Il est écrit « Les recettes de tante Gülnur » !
+BİBO: G.T. ... Nine'min adı.,BİBO: G.T. ... Nine'min adı.,BIBO: G.T. ... my grandma's name.,BIBO: G.T. ... der Name meiner Oma.,BIBO: G.T. ... el nombre de mi abuela.,BIBO : G.T. ... le nom de ma grand-mère.
+NİNE: Son sayfayı ben saklıyordum. Bana emanet etmişti.,NİNE: Son sayfayı ben saklıyordum. Bana emanet etmişti.,GRANNY: I kept the last page. She entrusted it to me.,OMA: Die letzte Seite hatte ich. Sie hat sie mir anvertraut.,ABUELA: Yo guardaba la última página. Me la confió.,MAMIE : Je gardais la dernière page. Elle me l'avait confiée.
+BİBO: Siz... Nine'min en yakın arkadaşısınız.,BİBO: Siz... Nine'min en yakın arkadaşısınız.,BIBO: You... you were my grandma's closest friend.,BIBO: Du... du warst Omas beste Freundin.,BIBO: Usted... era la mejor amiga de mi abuela.,BIBO : Vous... vous étiez sa meilleure amie.
+"NİNE: 'Dükkânı yeniden açan, defteri hak eder' demişti. Al bakalım.","NİNE: 'Dükkânı yeniden açan, defteri hak eder' demişti. Al bakalım.",GRANNY: She said: 'Whoever reopens the shop earns the book.' Here you go.,"OMA: Sie sagte: 'Wer den Laden wieder öffnet, verdient das Buch.' Hier, nimm.",ABUELA: Dijo: 'Quien reabra la tienda merece el cuaderno.' Toma.,MAMIE : Elle disait : « Qui rouvre la boutique mérite le carnet. » Tiens.
+"BİBO: Yirmi tarif, yirmi hatıra. Hepsi burada.","BİBO: Yirmi tarif, yirmi hatıra. Hepsi burada.","BIBO: Twenty recipes, twenty memories. All here.","BIBO: Zwanzig Rezepte, zwanzig Erinnerungen. Alle hier.","BIBO: Veinte recetas, veinte recuerdos. Todo aquí.","BIBO : Vingt recettes, vingt souvenirs. Tout est là."
+MUHTAR: Yarın kasaba şenliği. Tarifler menüde olsun mu?,MUHTAR: Yarın kasaba şenliği. Tarifler menüde olsun mu?,MAYOR: Town festival tomorrow. Shall the recipes be on the menu?,BÜRGERMEISTER: Morgen ist Stadtfest. Kommen die Rezepte auf die Karte?,ALCALDE: Mañana es la fiesta del pueblo. ¿Ponemos las recetas en el menú?,"MAIRE : Demain, c'est la fête de la ville. On met les recettes au menu ?"
+HERKES: OLSUN!!,HERKES: OLSUN!!,EVERYONE: YES!!,ALLE: JA!!,TODOS: ¡¡SÍ!!,TOUS : OUI !!
+KOKO: Bütün kasaba dükkânın önünde!,KOKO: Bütün kasaba dükkânın önünde!,KOKO: The whole town is outside the shop!,KOKO: Die ganze Stadt steht vor dem Laden!,KOKO: ¡Todo el pueblo está frente a la tienda!,KOKO : Toute la ville est devant la boutique !
+"NİNE: Gülnur da görüyor bunu, eminim.","NİNE: Gülnur da görüyor bunu, eminim.","GRANNY: Gülnur sees this too, I'm sure.","OMA: Gülnur sieht das auch, da bin ich sicher.","ABUELA: Gülnur también lo ve, seguro.","MAMIE : Gülnur voit ça aussi, j'en suis sûre."
+BİBO: Bu dükkân artık hepimizin. — SON (ve yeni bir başlangıç),BİBO: Bu dükkân artık hepimizin. — SON (ve yeni bir başlangıç),BIBO: This shop belongs to all of us now. — THE END (and a new beginning),BIBO: Dieser Laden gehört jetzt uns allen. — ENDE (und ein neuer Anfang),BIBO: Esta tienda ahora es de todos. — FIN (y un nuevo comienzo),BIBO : Cette boutique est à nous tous. — FIN (et un nouveau départ)
+TEKRAR,TEKRAR,RETRY,NOCHMAL,OTRA VEZ,REJOUER
+YUMRUK USTASI +%25 güç,YUMRUK USTASI +%25 güç,PUNCH MASTER +25% power,FAUSTMEISTER +25% Kraft,PUÑO MAESTRO +25% fuerza,MAÎTRE DU POING +25% force
+KOŞUCU +%15 hız,KOŞUCU +%15 hız,RUNNER +15% speed,LÄUFER +15% Tempo,CORREDOR +15% velocidad,COUREUR +15% vitesse
+SAĞLAM +2 can,SAĞLAM +2 can,TANK +2 HP,ROBUST +2 LP,RESISTENTE +2 vidas,COSTAUD +2 PV
+ŞOVMEN combo penceresi +1sn,ŞOVMEN combo penceresi +1sn,SHOWMAN combo window +1s,SHOWMAN Combo-Fenster +1s,SHOWMAN ventana de combo +1s,SHOWMAN fenêtre de combo +1s
+YIKICI +%20 menzil,YIKICI +%20 menzil,WRECKER +20% range,ZERSTÖRER +20% Reichweite,DEMOLEDOR +20% alcance,DÉMOLISSEUR +20% portée
+GECE VARDİYASI,GECE VARDİYASI,NIGHT SHIFT,NACHTSCHICHT,TURNO DE NOCHE,SERVICE DE NUIT
+SHELL_CR_BY,Bir Umuty oyunu.,An Umuty game.,Ein Umuty-Spiel.,Un juego de Umuty.,Un jeu Umuty.
+SHELL_CR_MUSIC,— MÜZİK —,— MUSIC —,— MUSIK —,— MÚSICA —,— MUSIQUE —
+SHELL_CR_ART,— SANAT & SES —,— ART & SOUND —,— GRAFIK & TON —,— ARTE Y SONIDO —,— ART & SON —
+SHELL_CR_ART_1,"Kenney (kenney.nl) — CC0 karakterler, modeller ve ses efektleri","Kenney (kenney.nl) — CC0 characters, models and sound effects","Kenney (kenney.nl) — CC0-Figuren, Modelle und Soundeffekte","Kenney (kenney.nl) — personajes, modelos y efectos de sonido CC0","Kenney (kenney.nl) — personnages, modèles et effets sonores CC0"
+SHELL_CR_ART_2,Prosedürel doku ve sahneler: Umuty,Procedural textures and scenes: Umuty,Prozedurale Texturen und Szenen: Umuty,Texturas y escenas procedurales: Umuty,Textures et scènes procédurales : Umuty
+SHELL_CR_FONTS,— YAZI TİPLERİ —,— FONTS —,— SCHRIFTARTEN —,— TIPOGRAFÍAS —,— POLICES —
+SHELL_CR_ENGINE,— MOTOR —,— ENGINE —,— ENGINE —,— MOTOR —,— MOTEUR —
+SHELL_CR_THANKS,Teşekkürler: seyircilerimize. 📺,Thanks: to our audience. 📺,Danke: an unser Publikum. 📺,Gracias: a nuestro público. 📺,Merci : à notre public. 📺
+SHELL_PRIVACY,GİZLİLİK,PRIVACY,DATENSCHUTZ,PRIVACIDAD,CONFIDENTIALITÉ
+SHELL_PRIVACY_1,Bu oyun HİÇBİR kişisel veri toplamaz.,This game collects NO personal data.,Dieses Spiel sammelt KEINE personenbezogenen Daten.,Este juego NO recopila datos personales.,Ce jeu ne collecte AUCUNE donnée personnelle.
+SHELL_PRIVACY_2,İnternet bağlantısı kullanılmaz; reklam ve analiz yoktur.,No internet connection is used; there are no ads or analytics.,"Keine Internetverbindung; keine Werbung, keine Analyse.",No se usa conexión a internet; sin anuncios ni analíticas.,Aucune connexion internet ; ni publicité ni analyse.
+SHELL_PRIVACY_3,Kayıtlarınız yalnız cihazınızda tutulur ve oyunu silince gider.,Your saves stay on your device and are removed with the game.,Spielstände bleiben auf dem Gerät und werden mit dem Spiel gelöscht.,Tus partidas quedan en el dispositivo y se borran con el juego.,Vos sauvegardes restent sur l'appareil et disparaissent avec le jeu.
+SHELL_PRIVACY_4,Veri sorumlusu: Umut Amal · Türkiye · umutamalusa@gmail.com,Data controller: Umut Amal · Türkiye · umutamalusa@gmail.com,Verantwortlicher: Umut Amal · Türkiye · umutamalusa@gmail.com,Responsable: Umut Amal · Türkiye · umutamalusa@gmail.com,Responsable du traitement : Umut Amal · Türkiye · umutamalusa@gmail.com
+SHELL_NOADS,REKLAMSIZ SÜRÜM,REMOVE ADS,WERBEFREI,SIN ANUNCIOS,SANS PUBLICITÉ
+SHELL_NOADS_OWNED,✓ REKLAMSIZ — TEŞEKKÜRLER,✓ AD-FREE — THANK YOU,✓ WERBEFREI — DANKE,✓ SIN ANUNCIOS — GRACIAS,✓ SANS PUB — MERCI
+SHELL_RESTORE,Satın alımı geri yükle,Restore purchase,Kauf wiederherstellen,Restaurar compra,Restaurer l'achat
+MKT_F_COUNTER_FULL,TEZGAH DOLU — bir ürünü SAT!,COUNTER FULL — SELL an item!,THEKE VOLL — verkaufe etwas!,¡MOSTRADOR LLENO — VENDE un artículo!,COMPTOIR PLEIN — VENDS un article !
+MKT_F_CRATE_NO_ENERGY,SANDIK BOŞ — enerji de yok ⚡,CRATE EMPTY — no energy either ⚡,KISTE LEER — auch keine Energie ⚡,CAJA VACÍA — tampoco hay energía ⚡,CAISSE VIDE — plus d'énergie non plus ⚡
+MKT_F_ENERGY_FULL,ENERJİN ZATEN DOLU ⚡,ENERGY ALREADY FULL ⚡,ENERGIE BEREITS VOLL ⚡,ENERGÍA YA LLENA ⚡,ÉNERGIE DÉJÀ PLEINE ⚡
+MKT_F_NO_GEMS,ELMAS YETMİYOR 💎,NOT ENOUGH GEMS 💎,ZU WENIG DIAMANTEN 💎,FALTAN GEMAS 💎,PAS ASSEZ DE GEMMES 💎
+MKT_F_ENERGY_REFILL,ENERJİ DOLDU ⚡  -%d 💎,ENERGY REFILLED ⚡  -%d 💎,ENERGIE AUFGEFÜLLT ⚡  -%d 💎,ENERGÍA RECARGADA ⚡  -%d 💎,ÉNERGIE REMPLIE ⚡  -%d 💎
+MKT_F_NO_PARTS,MALZEME YETMİYOR 🧱,NOT ENOUGH PARTS 🧱,ZU WENIG MATERIAL 🧱,FALTAN MATERIALES 🧱,PAS ASSEZ DE MATÉRIAUX 🧱
+MKT_F_CRATE_CHARGE,SANDIK HAKKI +1  ·  -%d 🧱,CRATE CHARGE +1  ·  -%d 🧱,KISTEN-LADUNG +1  ·  -%d 🧱,CARGA DE CAJA +1  ·  -%d 🧱,CHARGE DE CAISSE +1  ·  -%d 🧱
+MKT_F_SHOP_PRETTIER,DÜKKÂN GÜZELLEŞTİ! ✨,THE SHOP LOOKS BETTER! ✨,DER LADEN WIRKT SCHÖNER! ✨,¡LA TIENDA LUCE MEJOR! ✨,LA BOUTIQUE EST PLUS BELLE ! ✨
+MKT_F_SEED_GROWING,FİDE BÜYÜYOR — biraz bekle 🌱,SEEDLING GROWING — wait a bit 🌱,SETZLING WÄCHST — warte kurz 🌱,PLÁNTULA CRECIENDO — espera un poco 🌱,POUSSE EN COURS — patiente un peu 🌱
+MKT_F_CRATE_EMPTY,SANDIK BOŞ — YARIN DOLAR,CRATE EMPTY — REFILLS TOMORROW,KISTE LEER — MORGEN WIEDER VOLL,CAJA VACÍA — SE LLENA MAÑANA,CAISSE VIDE — REMPLIE DEMAIN
+MKT_F_NO_MOVES,HAMLE YOK — bir ürünü SAT!,NO MOVES — SELL an item!,KEIN ZUG — verkaufe etwas!,SIN JUGADAS — ¡VENDE un artículo!,AUCUN COUP — VENDS un article !
+MKT_F_SEED_READY,FİDE HAZIR! 🌱,SEEDLING READY! 🌱,SETZLING BEREIT! 🌱,¡PLÁNTULA LISTA! 🌱,POUSSE PRÊTE ! 🌱
+MKT_F_MARKET_DAY,PAZAR GÜNÜ! Ödemeler 1.5× 🎪,MARKET DAY! Payouts 1.5× 🎪,MARKTTAG! Auszahlungen 1.5× 🎪,¡DÍA DE MERCADO! Pagos 1.5× 🎪,JOUR DE MARCHÉ ! Gains 1.5× 🎪
+MKT_F_QUEST_SKIPPED,GÖREV ATLANDI — sıradakine geçildi,QUEST SKIPPED — moved to the next one,AUFTRAG ÜBERSPRUNGEN — weiter zum nächsten,MISIÓN OMITIDA — pasamos a la siguiente,QUÊTE PASSÉE — on enchaîne
+MKT_F_ENERGY_SPENT,ENERJİ -%d  ·  kalan %d ⚡,ENERGY -%d  ·  %d left ⚡,ENERGIE -%d  ·  %d übrig ⚡,ENERGÍA -%d  ·  quedan %d ⚡,ÉNERGIE -%d  ·  %d restant ⚡
+MKT_F_SET_DONE,SET TAMAM! +3 💎,SET COMPLETE! +3 💎,SET KOMPLETT! +3 💎,¡SET COMPLETO! +3 💎,SÉRIE COMPLÈTE ! +3 💎
+MKT_F_QUEST_DONE,GÖREV TAMAM: %s  +%d %s,QUEST DONE: %s  +%d %s,AUFTRAG ERLEDIGT: %s  +%d %s,MISIÓN LISTA: %s  +%d %s,QUÊTE FINIE : %s  +%d %s
+MKT_F_NEW_ZONE,YENİ BÖLGE: %s  ·  dünkü stok +%d 🪙,NEW ZONE: %s  ·  yesterday's stock +%d 🪙,NEUE ZONE: %s  ·  gestriger Bestand +%d 🪙,NUEVA ZONA: %s  ·  stock de ayer +%d 🪙,NOUVELLE ZONE : %s  ·  stock d'hier +%d 🪙
+1 kez yeni kademe aç,1 kez yeni kademe aç,Unlock a new tier once,Schalte einmal eine neue Stufe frei,Desbloquea un nivel nuevo una vez,Débloque un palier une fois
+12 ürün birleştir,12 ürün birleştir,Merge 12 items,Führe 12 Waren zusammen,Fusiona 12 productos,Fusionne 12 articles
+16 ürün birleştir,16 ürün birleştir,Merge 16 items,Führe 16 Waren zusammen,Fusiona 16 productos,Fusionne 16 articles
+20 ürün birleştir,20 ürün birleştir,Merge 20 items,Führe 20 Waren zusammen,Fusiona 20 productos,Fusionne 20 articles
+3 müşteriye hizmet et,3 müşteriye hizmet et,Serve 3 customers,Bediene 3 Kunden,Atiende a 3 clientes,Sers 3 clients
+4 ürün sat,4 ürün sat,Sell 4 items,Verkaufe 4 Waren,Vende 4 productos,Vends 4 articles
+5 kez jeneratör kullan,5 kez jeneratör kullan,Use a generator 5 times,Nutze einen Generator 5-mal,Usa un generador 5 veces,Utilise un générateur 5 fois
+5 müşteriye hizmet et,5 müşteriye hizmet et,Serve 5 customers,Bediene 5 Kunden,Atiende a 5 clientes,Sers 5 clients
+6 ürün sat,6 ürün sat,Sell 6 items,Verkaufe 6 Waren,Vende 6 productos,Vends 6 articles
+7 müşteriye hizmet et,7 müşteriye hizmet et,Serve 7 customers,Bediene 7 Kunden,Atiende a 7 clientes,Sers 7 clients
+8 kez jeneratör kullan,8 kez jeneratör kullan,Use a generator 8 times,Nutze einen Generator 8-mal,Usa un generador 8 veces,Utilise un générateur 8 fois
+8 ürün birleştir,8 ürün birleştir,Merge 8 items,Führe 8 Waren zusammen,Fusiona 8 productos,Fusionne 8 articles
+Alet Çekmecesi,Alet Çekmecesi,Tool Drawer,Werkzeugschublade,Cajón de Herramientas,Tiroir à Outils
+Armut,Armut,Pear,Birne,Pera,Poire
+Asya Ziyafeti,Asya Ziyafeti,Asian Feast,Asiatisches Festmahl,Festín Asiático,Festin Asiatique
+Avokado,Avokado,Avocado,Avocado,Aguacate,Avocat
+Açık Kutu,Açık Kutu,Open Box,Offene Kiste,Caja Abierta,Boîte Ouverte
+Açık Midye,Açık Midye,Open Mussel,Offene Muschel,Mejillón Abierto,Moule Ouverte
+Baget,Baget,Baguette,Baguette,Baguette,Baguette
+Baharat Rafı,Baharat Rafı,Spice Rack,Gewürzregal,Especiero,Étagère à Épices
+Bahçe Tabağı,Bahçe Tabağı,Garden Plate,Gartenteller,Plato de Huerta,Assiette du Jardin
+Bal,Bal,Honey,Honig,Miel,Miel
+Bal Kabağı,Bal Kabağı,Pumpkin,Kürbis,Calabaza,Potiron
+Balık,Balık,Fish,Fisch,Pescado,Poisson
+Bar,Bar,Bar,Bar,Barra,Bar
+Bardak,Bardak,Glass,Glas,Vaso,Verre
+Beyaz Şarap,Beyaz Şarap,White Wine,Weisswein,Vino Blanco,Vin Blanc
+Biber,Biber,Pepper,Paprika,Pimiento,Poivron
+Biber Değirmeni,Biber Değirmeni,Pepper Mill,Pfeffermühle,Molinillo de Pimienta,Moulin à Poivre
+Biberlik,Biberlik,Pepper Shaker,Pfefferstreuer,Pimentero,Poivrière
+Boş Kutu,Boş Kutu,Empty Box,Leere Kiste,Caja Vacía,Boîte Vide
+Brokoli,Brokoli,Broccoli,Brokkoli,Brócoli,Brocoli
+Buhar Tenceresi,Buhar Tenceresi,Steamer Pot,Dampftopf,Olla Vaporera,Cuiseur Vapeur
+Buharlı Tencere,Buharlı Tencere,Steam Pot,Dampfkochtopf,Olla de Vapor,Marmite Vapeur
+Burger Menü,Burger Menü,Burger Combo,Burger-Menü,Menú de Hamburguesa,Menu Burger
+Buz Kasası,Buz Kasası,Ice Crate,Eiskiste,Caja de Hielo,Caisse de Glace
+Buzlu Çubuk,Buzlu Çubuk,Ice Pop,Eis am Stiel,Polo de Hielo,Glace à l'Eau
+Buzluk,Buzluk,Freezer,Gefrierfach,Congelador,Congélateur
+Bütün Jambon,Bütün Jambon,Whole Ham,Ganzer Schinken,Jamón Entero,Jambon Entier
+Bıçak,Bıçak,Knife,Messer,Cuchillo,Couteau
+Bıçaklık,Bıçaklık,Knife Block,Messerblock,Bloque de Cuchillos,Bloc à Couteaux
+Cam Bardak,Cam Bardak,Glass Tumbler,Trinkglas,Vaso de Cristal,Gobelet en Verre
+Cezve,Cezve,Coffee Pot,Mokkakanne,Cafetera Turca,Cafetière Turque
+Damıtıcı,Damıtıcı,Still,Destille,Alambique,Alambic
+Deniz & Asya,Deniz & Asya,Sea & Asia,Meer & Asien,Mar y Asia,Mer & Asie
+Derin Tabak,Derin Tabak,Deep Plate,Tiefer Teller,Plato Hondo,Assiette Creuse
+Dikdörtgen Tabak,Dikdörtgen Tabak,Rectangular Plate,Rechteckiger Teller,Plato Rectangular,Assiette Rectangulaire
+Dilim Ekmek,Dilim Ekmek,Bread Slice,Brotscheibe,Rebanada de Pan,Tranche de Pain
+Dim Sum,Dim Sum,Dim Sum,Dim Sum,Dim Sum,Dim Sum
+Domates,Domates,Tomato,Tomate,Tomate,Tomate
+Dondurma,Dondurma,Ice Cream,Eiscreme,Helado,Glace
+Donut,Donut,Donut,Donut,Dona,Beignet
+Duble Burger,Duble Burger,Double Burger,Doppelburger,Hamburguesa Doble,Double Burger
+Duble Peynirli,Duble Peynirli,Double Cheese,Doppel-Käse,Doble Queso,Double Fromage
+Düz Ray,Düz Ray,Straight Track,Gerade Schiene,Vía Recta,Rail Droit
+Ekmek Sepeti,Ekmek Sepeti,Bread Basket,Brotkorb,Cesta de Pan,Corbeille à Pain
+Espresso,Espresso,Espresso,Espresso,Espresso,Espresso
+Et Suyu,Et Suyu,Broth,Brühe,Caldo,Bouillon
+Ezik Kutu,Ezik Kutu,Dented Box,Verbeulte Kiste,Caja Abollada,Boîte Cabossée
+Fide Saksısı,Fide Saksısı,Seedling Pot,Setzlingstopf,Maceta de Plántula,Pot à Semis
+Fincan Tabağı,Fincan Tabağı,Saucer,Untertasse,Platillo,Soucoupe
+Frape,Frape,Frappe,Frappé,Frappé,Frappé
+Frikandel,Frikandel,Frikandel,Frikandel,Frikandel,Frikandel
+Fırın,Fırın,Oven,Ofen,Horno,Four
+Fırın Tepsisi,Fırın Tepsisi,Baking Tray,Backblech,Bandeja de Horno,Plaque de Cuisson
+Fıstık Ezmesi,Fıstık Ezmesi,Peanut Butter,Erdnussbutter,Mantequilla de Maní,Beurre de Cacahuète
+Fıçı,Fıçı,Barrel,Fass,Barril,Tonneau
+Gevrek,Gevrek,Cereal,Müsli,Cereal,Céréales
+Güveç,Güveç,Casserole,Schmortopf,Cazuela,Cocotte
+Hardal,Hardal,Mustard,Senf,Mostaza,Moutarde
+Havan,Havan,Mortar,Mörser,Mortero,Mortier
+Havan Eli,Havan Eli,Pestle,Stössel,Mano de Mortero,Pilon
+Havyarlı Maki,Havyarlı Maki,Caviar Maki,Kaviar-Maki,Maki de Caviar,Maki au Caviar
+Haşlanmış,Haşlanmış,Boiled,Gekocht,Hervido,Bouilli
+Hediye Kutusu,Hediye Kutusu,Gift Box,Geschenkbox,Caja de Regalo,Boîte Cadeau
+Hindi,Hindi,Turkey,Truthahn,Pavo,Dinde
+Hindistan Cevizi,Hindistan Cevizi,Coconut,Kokosnuss,Coco,Noix de Coco
+Izgara,Izgara,Grill,Grill,Parrilla,Grill
+Japon Tahtası,Japon Tahtası,Japanese Board,Japanisches Brett,Tabla Japonesa,Planche Japonaise
+Kaburga,Kaburga,Ribs,Rippchen,Costillas,Côtes
+Kahvaltı Tepsisi,Kahvaltı Tepsisi,Breakfast Tray,Frühstückstablett,Bandeja de Desayuno,Plateau Petit-Déjeuner
+Kahve,Kahve,Coffee,Kaffee,Café,Café
+Kahve Servisi,Kahve Servisi,Coffee Service,Kaffeeservice,Servicio de Café,Service à Café
+Kahve Torbası,Kahve Torbası,Coffee Bag,Kaffeebeutel,Bolsa de Café,Sachet de Café
+Kapaklı Cezve,Kapaklı Cezve,Lidded Coffee Pot,Mokkakanne mit Deckel,Cafetera con Tapa,Cafetière à Couvercle
+Kapaklı Tajin,Kapaklı Tajin,Lidded Tagine,Tajine mit Deckel,Tayín con Tapa,Tajine à Couvercle
+Kapaklı Tava,Kapaklı Tava,Lidded Pan,Pfanne mit Deckel,Sartén con Tapa,Poêle à Couvercle
+Kapaklı Tencere,Kapaklı Tencere,Lidded Pot,Topf mit Deckel,Olla con Tapa,Marmite à Couvercle
+Kapkek,Kapkek,Cupcake,Cupcake,Magdalena,Cupcake
+Kar Siperi,Kar Siperi,Snow Barrier,Schneezaun,Barrera de Nieve,Pare-Neige
+Kar Tanesi,Kar Tanesi,Snowflake,Schneeflocke,Copo de Nieve,Flocon de Neige
+Kar Yığını,Kar Yığını,Snow Pile,Schneehaufen,Montón de Nieve,Tas de Neige
+Karabiber,Karabiber,Black Pepper,Schwarzer Pfeffer,Pimienta Negra,Poivre Noir
+Kardan Adam,Kardan Adam,Snowman,Schneemann,Muñeco de Nieve,Bonhomme de Neige
+Karnabahar,Karnabahar,Cauliflower,Blumenkohl,Coliflor,Chou-Fleur
+Karton,Karton,Carton,Karton,Cartón,Carton
+Karton Bardak,Karton Bardak,Paper Cup,Pappbecher,Vaso de Papel,Gobelet en Carton
+Kasa,Kasa,Crate,Kiste,Cajón,Cageot
+Kasa Rafı,Kasa Rafı,Crate Shelf,Kistenregal,Estante de Cajones,Étagère à Cageots
+Kavisli Ray,Kavisli Ray,Curved Track,Kurvenschiene,Vía Curva,Rail Courbe
+Kaşık,Kaşık,Spoon,Löffel,Cuchara,Cuillère
+Kereviz Sapı,Kereviz Sapı,Celery Stalk,Selleriestange,Tallo de Apio,Branche de Céleri
+Kesme Tahtası,Kesme Tahtası,Cutting Board,Schneidebrett,Tabla de Cortar,Planche à Découper
+Ketçap,Ketçap,Ketchup,Ketchup,Kétchup,Ketchup
+Kiraz,Kiraz,Cherry,Kirsche,Cereza,Cerise
+Kokteyl,Kokteyl,Cocktail,Cocktail,Cóctel,Cocktail
+Krep,Krep,Crepe,Crêpe,Crepe,Crêpe
+Kruvasan,Kruvasan,Croissant,Croissant,Cruasán,Croissant
+Kupa,Kupa,Mug,Becher,Taza,Mug
+Kurabiye,Kurabiye,Cookie,Keks,Galleta,Biscuit
+Kurutma Rafı,Kurutma Rafı,Drying Rack,Trockengestell,Escurridor,Égouttoir
+Kutu,Kutu,Box,Kiste,Caja,Boîte
+Kâse,Kâse,Bowl,Schüssel,Bol,Bol
+Kâseli Dondurma,Kâseli Dondurma,Ice Cream Bowl,Eisschale,Tazón de Helado,Coupe de Glace
+Köfte,Köfte,Meatball,Frikadelle,Albóndiga,Boulette
+Kömür Kutusu,Kömür Kutusu,Coal Box,Kohlekasten,Caja de Carbón,Caisse à Charbon
+Kömür Vagonu,Kömür Vagonu,Coal Wagon,Kohlewaggon,Vagón de Carbón,Wagon à Charbon
+Köpük Kutu,Köpük Kutu,Foam Box,Schaumbox,Caja de Espuma,Boîte en Mousse
+Köpük Tabak,Köpük Tabak,Foam Plate,Schaumteller,Plato de Espuma,Assiette en Mousse
+Köşe Ray,Köşe Ray,Corner Track,Eckschiene,Vía de Esquina,Rail d'Angle
+Külahlı Dondurma,Külahlı Dondurma,Ice Cream Cone,Eistüte,Cono de Helado,Cornet de Glace
+Kütük Vagonu,Kütük Vagonu,Log Wagon,Holzwaggon,Vagón de Troncos,Wagon à Rondins
+Küçük Kutu,Küçük Kutu,Small Box,Kleine Kiste,Caja Pequeña,Petite Boîte
+Kılçık,Kılçık,Fish Bone,Gräte,Espina,Arête
+Kırmızı Çorap,Kırmızı Çorap,Red Stocking,Roter Strumpf,Calcetín Rojo,Chaussette Rouge
+Kırmızı Şarap,Kırmızı Şarap,Red Wine,Rotwein,Vino Tinto,Vin Rouge
+Kısa Platform,Kısa Platform,Short Platform,Kurzer Bahnsteig,Plataforma Corta,Quai Court
+Kısa Vagon,Kısa Vagon,Short Wagon,Kurzer Waggon,Vagón Corto,Wagon Court
+Kıyma,Kıyma,Ground Meat,Hackfleisch,Carne Picada,Viande Hachée
+Kızak,Kızak,Sled,Schlitten,Trineo,Luge
+Kızartma Tavası,Kızartma Tavası,Frying Pan,Bratpfanne,Sartén de Freír,Poêle à Frire
+Kış Şenliği,Kış Şenliği,Winter Festival,Winterfest,Fiesta de Invierno,Fête d'Hiver
+Lahana,Lahana,Cabbage,Kohl,Repollo,Chou
+Lahana Turşusu,Lahana Turşusu,Sauerkraut,Sauerkraut,Chucrut,Choucroute
+Limon,Limon,Lemon,Zitrone,Limón,Citron
+Lokomotif,Lokomotif,Locomotive,Lokomotive,Locomotora,Locomotive
+Lolipop,Lolipop,Lollipop,Lutscher,Piruleta,Sucette
+Manav,Manav,Greengrocer,Gemüsehändler,Frutería,Primeur
+Mantar,Mantar,Mushroom,Pilz,Champiñón,Champignon
+Marine Kabı,Marine Kabı,Marinade Dish,Marinierschale,Recipiente de Marinado,Plat à Marinade
+Maya Kabı,Maya Kabı,Yeast Jar,Hefeglas,Tarro de Levadura,Pot à Levure
+Meyve Sepeti,Meyve Sepeti,Fruit Basket,Obstkorb,Cesta de Frutas,Corbeille de Fruits
+Midye,Midye,Mussel,Muschel,Mejillón,Moule
+Muffin,Muffin,Muffin,Muffin,Muffin,Muffin
+Mutfak,Mutfak,Kitchen,Küche,Cocina,Cuisine
+Mutfak Seti,Mutfak Seti,Kitchen Set,Küchenset,Juego de Cocina,Kit de Cuisine
+Muz,Muz,Banana,Banane,Plátano,Banane
+Mısır,Mısır,Corn,Mais,Maíz,Maïs
+Mısır Sosisli,Mısır Sosisli,Corn Dog,Corn Dog,Perrito de Maíz,Corn Dog
+Ocak,Ocak,Stove,Herd,Fogón,Fourneau
+Oklava,Oklava,Rolling Pin,Nudelholz,Rodillo,Rouleau à Pâtisserie
+Paket Servis,Paket Servis,Takeaway,Zum Mitnehmen,Para Llevar,À Emporter
+Pancar,Pancar,Beet,Rote Bete,Remolacha,Betterave
+Pasta,Pasta,Cake,Torte,Pastel,Gâteau
+Pasta Bıçağı,Pasta Bıçağı,Cake Knife,Tortenmesser,Cuchillo de Pastel,Couteau à Gâteau
+Pastırma,Pastırma,Cured Beef,Pökelfleisch,Cecina,Viande Séchée
+Patates,Patates,Potato,Kartoffel,Patata,Pomme de Terre
+Patlıcan,Patlıcan,Eggplant,Aubergine,Berenjena,Aubergine
+Pazar,Pazar,Market,Markt,Mercado,Marché
+Peynir,Peynir,Cheese,Käse,Queso,Fromage
+Peynir Bıçağı,Peynir Bıçağı,Cheese Knife,Käsemesser,Cuchillo de Queso,Couteau à Fromage
+Peynir Dilimi,Peynir Dilimi,Cheese Slice,Käsescheibe,Loncha de Queso,Tranche de Fromage
+Peynirli Burger,Peynirli Burger,Cheeseburger,Cheeseburger,Hamburguesa con Queso,Cheeseburger
+Pirinç Küpü,Pirinç Küpü,Rice Cube,Reiswürfel,Cubo de Arroz,Cube de Riz
+Pirinç Topu,Pirinç Topu,Rice Ball,Reisball,Bola de Arroz,Boule de Riz
+Pizza Kutusu,Pizza Kutusu,Pizza Box,Pizzakarton,Caja de Pizza,Boîte à Pizza
+Pişmiş Et,Pişmiş Et,Cooked Meat,Gegartes Fleisch,Carne Cocida,Viande Cuite
+Platform Vagon,Platform Vagon,Flatbed Wagon,Flachwaggon,Vagón Plataforma,Wagon Plat
+Pırasa,Pırasa,Leek,Lauch,Puerro,Poireau
+Ren Geyiği,Ren Geyiği,Reindeer,Rentier,Reno,Renne
+Salata,Salata,Salad,Salat,Ensalada,Salade
+Sandviç,Sandviç,Sandwich,Sandwich,Sándwich,Sandwich
+Sandık,Sandık,Chest,Truhe,Cofre,Coffre
+Sebze Kasası,Sebze Kasası,Vegetable Crate,Gemüsekiste,Cajón de Verduras,Cageot de Légumes
+Sebzeli Maki,Sebzeli Maki,Veggie Maki,Gemüse-Maki,Maki de Verduras,Maki aux Légumes
+Sera,Sera,Greenhouse,Gewächshaus,Invernadero,Serre
+Servis Çatalı,Servis Çatalı,Serving Fork,Servicegabel,Tenedor de Servir,Fourchette de Service
+Soda,Soda,Soda,Limo,Refresco,Soda
+Soda Bardağı,Soda Bardağı,Soda Glass,Limoglas,Vaso de Refresco,Verre à Soda
+Soda Kutusu,Soda Kutusu,Soda Can,Limodose,Lata de Refresco,Canette de Soda
+Soda Şişesi,Soda Şişesi,Soda Bottle,Limoflasche,Botella de Refresco,Bouteille de Soda
+Sofra Takımı,Sofra Takımı,Dinner Set,Tafelservice,Vajilla,Service de Table
+Somonlu Maki,Somonlu Maki,Salmon Maki,Lachs-Maki,Maki de Salmón,Maki au Saumon
+Somonlu Suşi,Somonlu Suşi,Salmon Sushi,Lachs-Sushi,Sushi de Salmón,Sushi au Saumon
+Somun,Somun,Loaf,Laib,Hogaza,Miche
+Sosis,Sosis,Sausage,Wurst,Salchicha,Saucisse
+Sosisli,Sosisli,Hot Dog,Hotdog,Perrito Caliente,Hot-Dog
+Soya,Soya,Soy Sauce,Sojasauce,Salsa de Soja,Sauce Soja
+Soğan,Soğan,Onion,Zwiebel,Cebolla,Oignon
+Spatula,Spatula,Spatula,Pfannenwender,Espátula,Spatule
+Sub,Sub,Sub,Sub,Sub,Sub
+Sundae,Sundae,Sundae,Sundae,Sundae,Sundae
+Süslü Kutu,Süslü Kutu,Fancy Box,Schmuckkiste,Caja Adornada,Boîte Ornée
+Süslü Uzun,Süslü Uzun,Fancy Tall,Schmuck Hoch,Adorno Alto,Ornement Haut
+Süslü Yuvarlak,Süslü Yuvarlak,Fancy Round,Schmuck Rund,Adorno Redondo,Ornement Rond
+Süslü Çelenk,Süslü Çelenk,Fancy Wreath,Schmuckkranz,Corona Adornada,Couronne Ornée
+Süslü Çubuk,Süslü Çubuk,Fancy Stick,Schmuckstab,Bastón Adornado,Bâton Orné
+Tabak,Tabak,Plate,Teller,Plato,Assiette
+Taco,Taco,Taco,Taco,Taco,Taco
+Tahta Kaşık,Tahta Kaşık,Wooden Spoon,Holzlöffel,Cuchara de Madera,Cuillère en Bois
+Tajin,Tajin,Tagine,Tajine,Tayín,Tajine
+Tatlı Şöleni,Tatlı Şöleni,Dessert Feast,Dessert-Festmahl,Festín de Postres,Festin de Desserts
+Tava,Tava,Pan,Pfanne,Sartén,Poêle
+Taş Fırın,Taş Fırın,Stone Oven,Steinofen,Horno de Piedra,Four à Pierre
+Tencere,Tencere,Pot,Topf,Olla,Marmite
+Terazi,Terazi,Scale,Waage,Balanza,Balance
+Turp,Turp,Radish,Rettich,Rábano,Radis
+Tuzluk,Tuzluk,Salt Shaker,Salzstreuer,Salero,Salière
+Un Çuvalı,Un Çuvalı,Flour Sack,Mehlsack,Saco de Harina,Sac de Farine
+Uzun Kutu,Uzun Kutu,Long Box,Lange Kiste,Caja Larga,Boîte Longue
+Uzun Kızak,Uzun Kızak,Long Sled,Langer Schlitten,Trineo Largo,Luge Longue
+Vagon,Vagon,Wagon,Waggon,Vagón,Wagon
+Waffle,Waffle,Waffle,Waffel,Gofre,Gaufre
+Yarım Yumurta,Yarım Yumurta,Half Egg,Halbes Ei,Medio Huevo,Demi-Œuf
+Yemek Tabağı,Yemek Tabağı,Dinner Plate,Essteller,Plato Llano,Assiette Plate
+Yeşil Çorap,Yeşil Çorap,Green Stocking,Grüner Strumpf,Calcetín Verde,Chaussette Verte
+Yumurta,Yumurta,Egg,Ei,Huevo,Œuf
+Yumurtalı Suşi,Yumurtalı Suşi,Egg Sushi,Ei-Sushi,Sushi de Huevo,Sushi à l'Œuf
+Yumurtalık,Yumurtalık,Egg Cup,Eierbecher,Huevera,Coquetier
+Yuvarlak Kutu,Yuvarlak Kutu,Round Box,Runde Kiste,Caja Redonda,Boîte Ronde
+Yuvarlak Somun,Yuvarlak Somun,Round Loaf,Runder Laib,Hogaza Redonda,Miche Ronde
+Yuvarlak Tahta,Yuvarlak Tahta,Round Board,Rundes Brett,Tabla Redonda,Planche Ronde
+Zeytinyağı,Zeytinyağı,Olive Oil,Olivenöl,Aceite de Oliva,Huile d'Olive
+Çatal,Çatal,Fork,Gabel,Tenedor,Fourchette
+Çay,Çay,Tea,Tee,Té,Thé
+Çelenk,Çelenk,Wreath,Kranz,Corona,Couronne
+Çikolata,Çikolata,Chocolate,Schokolade,Chocolate,Chocolat
+Çikolatalı Donut,Çikolatalı Donut,Chocolate Donut,Schoko-Donut,Dona de Chocolate,Beignet au Chocolat
+Çikolatalı Kurabiye,Çikolatalı Kurabiye,Chocolate Cookie,Schokokeks,Galleta de Chocolate,Biscuit au Chocolat
+Çikolatalı Çubuk,Çikolatalı Çubuk,Chocolate Bar,Schokoriegel,Barra de Chocolate,Barre Chocolatée
+Çilek,Çilek,Strawberry,Erdbeere,Fresa,Fraise
+Çin Kutusu,Çin Kutusu,Takeout Box,China-Box,Caja China,Boîte Chinoise
+Çiğ Et,Çiğ Et,Raw Meat,Rohes Fleisch,Carne Cruda,Viande Crue
+Çiğ Pastırma,Çiğ Pastırma,Raw Cured Beef,Rohes Pökelfleisch,Cecina Cruda,Viande Séchée Crue
+Çiğ Sosisli,Çiğ Sosisli,Raw Hot Dog,Roher Hotdog,Perrito Crudo,Hot-Dog Cru
+Çorba,Çorba,Soup,Suppe,Sopa,Soupe
+Çubuk,Çubuk,Stick,Stab,Palo,Bâton
+Çırpıcı,Çırpıcı,Whisk,Schneebesen,Batidor,Fouet
+Üzüm,Üzüm,Grapes,Trauben,Uvas,Raisins
+Üçüncü Tane,Üçüncü Tane,Third Piece,Drittes Stück,Tercera Pieza,Troisième Pièce
+İkinci Tane,İkinci Tane,Second Piece,Zweites Stück,Segunda Pieza,Deuxième Pièce
+İçecek,İçecek,Drink,Getränk,Bebida,Boisson
+Şapkalı Kardan Adam,Şapkalı Kardan Adam,Snowman with Hat,Schneemann mit Hut,Muñeco con Sombrero,Bonhomme au Chapeau
+Şarap Kadehi,Şarap Kadehi,Wine Glass,Weinglas,Copa de Vino,Verre à Vin
+Şef Bıçağı,Şef Bıçağı,Chef's Knife,Kochmesser,Cuchillo de Chef,Couteau de Chef
+Şekerli Donut,Şekerli Donut,Sugar Donut,Zucker-Donut,Dona Azucarada,Beignet Sucré
+Şiş,Şiş,Skewer,Spiess,Brocheta,Brochette
+Şiş Sebze,Şiş Sebze,Veggie Skewer,Gemüsespiess,Brocheta de Verduras,Brochette de Légumes
+Şişe,Şişe,Bottle,Flasche,Botella,Bouteille
+Şömine,Şömine,Fireplace,Kamin,Chimenea,Cheminée
+MKT_CHAIN_N,ZİNCİR %d,CHAIN %d,KETTE %d,CADENA %d,CHAÎNE %d
+MKT_BTN_GEM,⚡ ELMAS,⚡ GEM,⚡ DIAMANT,⚡ GEMA,⚡ GEMME
+MKT_BTN_CLAIM,🧱 HAK,🧱 CLAIM,🧱 ANSPRUCH,🧱 RECLAMAR,🧱 RÉCLAMER
+İLK KASA,İLK KASA,THE FIRST CRATE,DIE ERSTE KISTE,LA PRIMERA CAJA,LA PREMIÈRE CAISSE
+ÇÜRÜK ELMA,ÇÜRÜK ELMA,THE BAD APPLE,DER FAULE APFEL,LA MANZANA PODRIDA,LA POMME GÂTÉE
+TERAZİ,TERAZİ,THE SCALES,DIE WAAGE,LA BALANZA,LA BALANCE
+TOHUM PAKETİ,TOHUM PAKETİ,THE SEED PACKET,DIE SAMENTÜTE,EL SOBRE DE SEMILLAS,LE SACHET DE GRAINES
+TEZGÂH DIŞARI TAŞIYOR,TEZGÂH DIŞARI TAŞIYOR,THE STALL SPILLS OUT,DER STAND QUILLT ÜBER,EL PUESTO SE DESBORDA,L'ÉTAL DÉBORDE
+ALTI SAYFA,ALTI SAYFA,SIX PAGES,SECHS SEITEN,SEIS PÁGINAS,SIX PAGES
+ATÖLYE,ATÖLYE,THE WORKSHOP,DIE WERKSTATT,EL TALLER,L'ATELIER
+AYNI CÜMLE,AYNI CÜMLE,THE SAME SENTENCE,DERSELBE SATZ,LA MISMA FRASE,LA MÊME PHRASE
+BARİSTA SU,BARİSTA SU,SU THE BARISTA,BARISTA SU,"SU, LA BARISTA",SU LA BARISTA
+BEDAVA GÜN,BEDAVA GÜN,A DAY ON THE HOUSE,EIN TAG AUFS HAUS,UN DÍA GRATIS,UNE JOURNÉE OFFERTE
+BEŞ DEFTER,BEŞ DEFTER,FIVE NOTEBOOKS,FÜNF HEFTE,CINCO CUADERNOS,CINQ CARNETS
+BORÇ,BORÇ,THE DEBT,DIE SCHULD,LA DEUDA,LA DETTE
+BOŞ KALAN SAYFA,BOŞ KALAN SAYFA,THE PAGE LEFT BLANK,DIE LEER GEBLIEBENE SEITE,LA PÁGINA EN BLANCO,LA PAGE RESTÉE BLANCHE
+BOŞ KAPAK,BOŞ KAPAK,THE EMPTY COVER,DER LEERE EINBAND,LA TAPA VACÍA,LA COUVERTURE VIDE
+BOŞ SANDALYE,BOŞ SANDALYE,THE EMPTY CHAIR,DER LEERE STUHL,LA SILLA VACÍA,LA CHAISE VIDE
+BUHAR,BUHAR,STEAM,DAMPF,VAPOR,VAPEUR
+BÜYÜK ŞEHİRDEN MEKTUP,BÜYÜK ŞEHİRDEN MEKTUP,A LETTER FROM THE BIG CITY,EIN BRIEF AUS DER GROSSSTADT,CARTA DE LA GRAN CIUDAD,UNE LETTRE DE LA GRANDE VILLE
+BİBO NE YAPACAK,BİBO NE YAPACAK,WHAT WILL BIBO DO,WAS MACHT BIBO NUN,¿QUÉ HARÁ BIBO?,QUE VA FAIRE BIBO
+BİBO YAZIYOR,BİBO YAZIYOR,BIBO WRITES,BIBO SCHREIBT,BIBO ESCRIBE,BIBO ÉCRIT
+BİRİNCİ SAYFA,BİRİNCİ SAYFA,PAGE ONE,SEITE EINS,PÁGINA UNO,PAGE UN
+BİZ DE IZGARA KURALIM,BİZ DE IZGARA KURALIM,LET'S SET UP A GRILL TOO,BAUEN WIR AUCH EINEN GRILL,MONTEMOS UNA PARRILLA,MONTONS UN GRIL AUSSI
+DAVET,DAVET,THE INVITATION,DIE EINLADUNG,LA INVITACIÓN,L'INVITATION
+DEDE TOHUM,DEDE TOHUM,GRANDPA SEED,OPA SAMEN,EL ABUELO SEMILLA,PAPY GRAINE
+DEDE TOHUM'UN SÖZÜ,DEDE TOHUM'UN SÖZÜ,GRANDPA SEED'S PROMISE,OPA SAMENS VERSPRECHEN,LA PROMESA DEL ABUELO SEMILLA,LA PROMESSE DE PAPY GRAINE
+DEDE TOHUM'UN İTİRAFI,DEDE TOHUM'UN İTİRAFI,GRANDPA SEED'S CONFESSION,OPA SAMENS GESTÄNDNIS,LA CONFESIÓN DEL ABUELO SEMILLA,L'AVEU DE PAPY GRAINE
+DEFTER MEYDANDA,DEFTER MEYDANDA,THE NOTEBOOK SURFACES,DAS HEFT TAUCHT AUF,EL CUADERNO APARECE,LE CARNET REFAIT SURFACE
+DEFTER NE?,DEFTER NE?,WHAT NOTEBOOK?,WELCHES HEFT?,¿QUÉ CUADERNO?,QUEL CARNET ?
+DEFTER TAMAMLANDI,DEFTER TAMAMLANDI,THE NOTEBOOK IS COMPLETE,DAS HEFT IST VOLLSTÄNDIG,EL CUADERNO ESTÁ COMPLETO,LE CARNET EST COMPLET
+DEMİR'İN İTİRAFI,DEMİR'İN İTİRAFI,DEMIR'S CONFESSION,DEMIRS GESTÄNDNIS,LA CONFESIÓN DE DEMIR,L'AVEU DE DEMIR
+DENİZ'İN ANISI,DENİZ'İN ANISI,DENIZ'S MEMORY,DENIZ' ERINNERUNG,EL RECUERDO DE DENIZ,LE SOUVENIR DE DENIZ
+DÖRT SAYFA DAHA,DÖRT SAYFA DAHA,FOUR MORE PAGES,VIER WEITERE SEITEN,CUATRO PÁGINAS MÁS,QUATRE PAGES DE PLUS
+EKSİK SAYFALAR,EKSİK SAYFALAR,THE MISSING PAGES,DIE FEHLENDEN SEITEN,LAS PÁGINAS QUE FALTAN,LES PAGES MANQUANTES
+FIRIN ISINDI,FIRIN ISINDI,THE OVEN IS HOT,DER OFEN IST HEISS,EL HORNO ESTÁ CALIENTE,LE FOUR EST CHAUD
+FIRIN SOĞUDU,FIRIN SOĞUDU,THE OVEN WENT COLD,DER OFEN IST KALT,EL HORNO SE ENFRIÓ,LE FOUR S'EST REFROIDI
+GEMİDEKİ SANDIK,GEMİDEKİ SANDIK,THE CRATE ON THE SHIP,DIE KISTE AUF DEM SCHIFF,EL BAÚL DEL BARCO,LA CAISSE DU NAVIRE
+HALİL'İN TEZGÂHI,HALİL'İN TEZGÂHI,HALIL'S STALL,HALILS STAND,EL PUESTO DE HALIL,L'ÉTAL DE HALIL
+HERKES,HERKES,EVERYONE,ALLE,TODOS,TOUT LE MONDE
+HERKES BURADA,HERKES BURADA,EVERYONE IS HERE,ALLE SIND DA,TODOS ESTÁN AQUÍ,TOUT LE MONDE EST LÀ
+KAHVE,KAHVE,COFFEE,KAFFEE,CAFÉ,CAFÉ
+KAPI,KAPI,THE DOOR,DIE TÜR,LA PUERTA,LA PORTE
+KAPININ ÖNÜ,KAPININ ÖNÜ,OUTSIDE THE DOOR,VOR DER TÜR,DELANTE DE LA PUERTA,DEVANT LA PORTE
+KAPTAN DENİZ,KAPTAN DENİZ,CAPTAIN DENIZ,KAPITÄN DENIZ,EL CAPITÁN DENIZ,LE CAPITAINE DENIZ
+KAPTAN GİDİYOR,KAPTAN GİDİYOR,THE CAPTAIN LEAVES,DER KAPITÄN GEHT,EL CAPITÁN SE VA,LE CAPITAINE S'EN VA
+KAPTANIN HEDİYESİ,KAPTANIN HEDİYESİ,THE CAPTAIN'S GIFT,DAS GESCHENK DES KAPITÄNS,EL REGALO DEL CAPITÁN,LE CADEAU DU CAPITAINE
+KAR,KAR,SNOW,SCHNEE,NIEVE,NEIGE
+KARAR,KARAR,THE DECISION,DIE ENTSCHEIDUNG,LA DECISIÓN,LA DÉCISION
+KARŞIDAKİ DÜKKÂN,KARŞIDAKİ DÜKKÂN,THE SHOP ACROSS THE STREET,DER LADEN GEGENÜBER,LA TIENDA DE ENFRENTE,LA BOUTIQUE D'EN FACE
+KASABANIN TEPKİSİ,KASABANIN TEPKİSİ,THE TOWN REACTS,DIE STADT REAGIERT,EL PUEBLO REACCIONA,LA VILLE RÉAGIT
+KOKO HATIRLIYOR,KOKO HATIRLIYOR,KOKO REMEMBERS,KOKO ERINNERT SICH,KOKO RECUERDA,KOKO SE SOUVIENT
+KOKO'NUN HATIRASI,KOKO'NUN HATIRASI,KOKO'S KEEPSAKE,KOKOS ANDENKEN,EL RECUERDO DE KOKO,LE SOUVENIR DE KOKO
+KOMŞU KAVGASI,KOMŞU KAVGASI,THE NEIGHBOURS QUARREL,STREIT UNTER NACHBARN,PELEA DE VECINOS,QUERELLE DE VOISINS
+KOPYALAR,KOPYALAR,THE COPIES,DIE KOPIEN,LAS COPIAS,LES COPIES
+KUTUDAKİ BEŞ,KUTUDAKİ BEŞ,FIVE IN THE BOX,FÜNF IN DER SCHACHTEL,CINCO EN LA CAJA,CINQ DANS LA BOÎTE
+KUYRUK KARŞIYA GEÇTİ,KUYRUK KARŞIYA GEÇTİ,THE QUEUE MOVED ACROSS,DIE SCHLANGE ZOG HINÜBER,LA COLA SE PASÓ ENFRENTE,LA FILE EST PASSÉE EN FACE
+KÖMÜR,KÖMÜR,CHARCOAL,HOLZKOHLE,CARBÓN,CHARBON
+KÖY BUĞDAYI,KÖY BUĞDAYI,VILLAGE WHEAT,DORFWEIZEN,TRIGO DEL PUEBLO,BLÉ DU VILLAGE
+KİM NE YAPACAK,KİM NE YAPACAK,WHO DOES WHAT,WER MACHT WAS,QUIÉN HACE QUÉ,QUI FAIT QUOI
+LİMANA GEMİ GELDİ,LİMANA GEMİ GELDİ,A SHIP CAME INTO PORT,EIN SCHIFF LIEF EIN,LLEGÓ UN BARCO AL PUERTO,UN NAVIRE EST ARRIVÉ AU PORT
+MANAV DOLDU,MANAV DOLDU,THE GREENGROCER IS STOCKED,DER GEMÜSESTAND IST VOLL,LA FRUTERÍA ESTÁ LLENA,LE PRIMEUR EST REMPLI
+MARİNE,MARİNE,THE MARINADE,DIE MARINADE,EL ADOBO,LA MARINADE
+MASADAKİ SAYFALAR,MASADAKİ SAYFALAR,THE PAGES ON THE TABLE,DIE SEITEN AUF DEM TISCH,LAS PÁGINAS SOBRE LA MESA,LES PAGES SUR LA TABLE
+MAYA,MAYA,THE STARTER,DER SAUERTEIG,LA MASA MADRE,LE LEVAIN
+MAYIS,MAYIS,MAYIS,MAYIS,MAYIS,MAYIS
+MAYIS'IN GÖZÜ,MAYIS'IN GÖZÜ,MAYIS'S EYE,MAYIS' BLICK,EL OJO DE MAYIS,L'ŒIL DE MAYIS
+MAYIS'IN SORUSU,MAYIS'IN SORUSU,MAYIS'S QUESTION,MAYIS' FRAGE,LA PREGUNTA DE MAYIS,LA QUESTION DE MAYIS
+MEKTUBA CEVAP,MEKTUBA CEVAP,A REPLY TO THE LETTER,ANTWORT AUF DEN BRIEF,RESPUESTA A LA CARTA,RÉPONSE À LA LETTRE
+MEYDAN,MEYDAN,THE SQUARE,DER PLATZ,LA PLAZA,LA PLACE
+MUŞAMBANIN ALTINDA,MUŞAMBANIN ALTINDA,UNDER THE TARPAULIN,UNTER DER PLANE,BAJO LA LONA,SOUS LA BÂCHE
+MÜŞTERİ KUYRUĞU,MÜŞTERİ KUYRUĞU,THE CUSTOMER QUEUE,DIE KUNDENSCHLANGE,LA COLA DE CLIENTES,LA FILE DE CLIENTS
+NEDEN,NEDEN,WHY,WARUM,POR QUÉ,POURQUOI
+NEDEN KONUŞMUYOR,NEDEN KONUŞMUYOR,WHY WON'T SHE TALK,WARUM SCHWEIGT SIE,POR QUÉ NO HABLA,POURQUOI NE PARLE-T-ELLE PAS
+NİNENİN MUTFAĞI,NİNENİN MUTFAĞI,GRANDMA'S KITCHEN,OMAS KÜCHE,LA COCINA DE LA ABUELA,LA CUISINE DE MAMIE
+ONBEŞİNCİ SAYFA,ONBEŞİNCİ SAYFA,THE FIFTEENTH PAGE,DIE FÜNFZEHNTE SEITE,LA PÁGINA QUINCE,LA QUINZIÈME PAGE
+ONBİR SAYFA,ONBİR SAYFA,ELEVEN PAGES,ELF SEITEN,ONCE PÁGINAS,ONZE PAGES
+ONÜÇ SAYFA,ONÜÇ SAYFA,THIRTEEN PAGES,DREIZEHN SEITEN,TRECE PÁGINAS,TREIZE PAGES
+ORTAKLIK,ORTAKLIK,THE PARTNERSHIP,DIE PARTNERSCHAFT,LA SOCIEDAD,L'ASSOCIATION
+OTUZ YIL,OTUZ YIL,THIRTY YEARS,DREISSIG JAHRE,TREINTA AÑOS,TRENTE ANS
+PAZARTESİ SESSİZLİĞİ,PAZARTESİ SESSİZLİĞİ,MONDAY QUIET,MONTAGSSTILLE,EL SILENCIO DEL LUNES,LE SILENCE DU LUNDI
+PİRİNÇ,PİRİNÇ,RICE,REIS,ARROZ,RIZ
+RAF,RAF,THE SHELF,DAS REGAL,EL ESTANTE,L'ÉTAGÈRE
+SABAH,SABAH,MORNING,MORGEN,LA MAÑANA,LE MATIN
+SABAH ALTI,SABAH ALTI,SIX IN THE MORNING,SECHS UHR MORGENS,LAS SEIS DE LA MAÑANA,SIX HEURES DU MATIN
+SANDIĞIN İÇİ,SANDIĞIN İÇİ,INSIDE THE CRATE,IN DER KISTE,DENTRO DEL BAÚL,DANS LA CAISSE
+SAYFA 10,SAYFA 10,PAGE 10,SEITE 10,PÁGINA 10,PAGE 10
+SAYFA 4,SAYFA 4,PAGE 4,SEITE 4,PÁGINA 4,PAGE 4
+SAYFA 6,SAYFA 6,PAGE 6,SEITE 6,PÁGINA 6,PAGE 6
+SAYFA 8,SAYFA 8,PAGE 8,SEITE 8,PÁGINA 8,PAGE 8
+SAYFA NUMARASI,SAYFA NUMARASI,THE PAGE NUMBER,DIE SEITENZAHL,EL NÚMERO DE PÁGINA,LE NUMÉRO DE PAGE
+SAYILAR,SAYILAR,THE NUMBERS,DIE ZAHLEN,LOS NÚMEROS,LES CHIFFRES
+SAYMAK,SAYMAK,COUNTING,ZÄHLEN,CONTAR,COMPTER
+SERA,SERA,THE GREENHOUSE,DAS GEWÄCHSHAUS,EL INVERNADERO,LA SERRE
+SESSİZLİK KURALI,SESSİZLİK KURALI,THE RULE OF SILENCE,DIE REGEL DES SCHWEIGENS,LA REGLA DEL SILENCIO,LA RÈGLE DU SILENCE
+SOFRA,SOFRA,THE TABLE,DIE TAFEL,LA MESA,LA TABLÉE
+SON,SON,THE END,DAS ENDE,EL FINAL,LA FIN
+SONRAKİ KAPI,SONRAKİ KAPI,THE NEXT DOOR,DIE NÄCHSTE TÜR,LA PUERTA SIGUIENTE,LA PORTE SUIVANTE
+SU'NUN DEFTERİ,SU'NUN DEFTERİ,SU'S NOTEBOOK,SUS HEFT,EL CUADERNO DE SU,LE CARNET DE SU
+SU'NUN KAHVESİ,SU'NUN KAHVESİ,SU'S COFFEE,SUS KAFFEE,EL CAFÉ DE SU,LE CAFÉ DE SU
+SU'NUN SORUSU,SU'NUN SORUSU,SU'S QUESTION,SUS FRAGE,LA PREGUNTA DE SU,LA QUESTION DE SU
+SÖNDÜRME,SÖNDÜRME,PUTTING IT OUT,LÖSCHEN,APAGARLO,L'EXTINCTION
+TEKLİF,TEKLİF,THE OFFER,DAS ANGEBOT,LA OFERTA,L'OFFRE
+TESADÜF DEĞİL,TESADÜF DEĞİL,NO COINCIDENCE,KEIN ZUFALL,NO ES CASUALIDAD,PAS UN HASARD
+UN KAVGASI,UN KAVGASI,THE FLOUR QUARREL,DER MEHLSTREIT,LA PELEA DE LA HARINA,LA QUERELLE DE LA FARINE
+USTA DEMİR,USTA DEMİR,MASTER DEMIR,MEISTER DEMIR,EL MAESTRO DEMIR,MAÎTRE DEMIR
+UZAK TARİFLER,UZAK TARİFLER,DISTANT RECIPES,FERNE REZEPTE,RECETAS LEJANAS,RECETTES LOINTAINES
+YANGIN,YANGIN,THE FIRE,DAS FEUER,EL INCENDIO,L'INCENDIE
+YANIK SAYFALAR,YANIK SAYFALAR,THE BURNT PAGES,DIE VERBRANNTEN SEITEN,LAS PÁGINAS QUEMADAS,LES PAGES BRÛLÉES
+YAĞMUR,YAĞMUR,RAIN,REGEN,LLUVIA,PLUIE
+YEDİ SAYFA AÇILIYOR,YEDİ SAYFA AÇILIYOR,SEVEN PAGES OPEN UP,SIEBEN SEITEN ÖFFNEN SICH,SE ABREN SIETE PÁGINAS,SEPT PAGES S'OUVRENT
+YEDİNCİ SAYFA,YEDİNCİ SAYFA,THE SEVENTH PAGE,DIE SIEBTE SEITE,LA SÉPTIMA PÁGINA,LA SEPTIÈME PAGE
+YEDİNCİ SAYFA — METİN,YEDİNCİ SAYFA — METİN,THE SEVENTH PAGE — TEXT,DIE SIEBTE SEITE — TEXT,LA SÉPTIMA PÁGINA — TEXTO,LA SEPTIÈME PAGE — TEXTE
+ÇOCUKLAR,ÇOCUKLAR,THE CHILDREN,DIE KINDER,LOS NIÑOS,LES ENFANTS
+ÜST KAT,ÜST KAT,UPSTAIRS,DAS OBERGESCHOSS,EL PISO DE ARRIBA,L'ÉTAGE
+ÜST KAT DOLDU,ÜST KAT DOLDU,UPSTAIRS IS FULL,DAS OBERGESCHOSS IST VOLL,EL PISO DE ARRIBA SE LLENÓ,L'ÉTAGE EST PLEIN
+ÜÇ GÜN,ÜÇ GÜN,THREE DAYS,DREI TAGE,TRES DÍAS,TROIS JOURS
+İKİ FİNCAN,İKİ FİNCAN,TWO CUPS,ZWEI TASSEN,DOS TAZAS,DEUX TASSES
+İKİ SAYFA,İKİ SAYFA,TWO PAGES,ZWEI SEITEN,DOS PÁGINAS,DEUX PAGES
+İKİ SAYFA DAHA,İKİ SAYFA DAHA,TWO MORE PAGES,ZWEI WEITERE SEITEN,DOS PÁGINAS MÁS,DEUX PAGES DE PLUS
+İKİ USTA,İKİ USTA,TWO MASTERS,ZWEI MEISTER,DOS MAESTROS,DEUX MAÎTRES
+İKİNCİ SAYFA,İKİNCİ SAYFA,THE SECOND PAGE,DIE ZWEITE SEITE,LA SEGUNDA PÁGINA,LA DEUXIÈME PAGE
+İKİNCİ SAYFA'NIN ANLAMI,İKİNCİ SAYFA'NIN ANLAMI,WHAT THE SECOND PAGE MEANS,WAS DIE ZWEITE SEITE BEDEUTET,EL SENTIDO DE LA SEGUNDA PÁGINA,LE SENS DE LA DEUXIÈME PAGE
+İKİNCİ ÇEKMECE,İKİNCİ ÇEKMECE,THE SECOND DRAWER,DIE ZWEITE SCHUBLADE,EL SEGUNDO CAJÓN,LE DEUXIÈME TIROIR
+İLK EKMEĞİM,İLK EKMEĞİM,MY FIRST LOAF,MEIN ERSTES BROT,MI PRIMER PAN,MON PREMIER PAIN
+İLK HASAT,İLK HASAT,THE FIRST HARVEST,DIE ERSTE ERNTE,LA PRIMERA COSECHA,LA PREMIÈRE RÉCOLTE
+İLK KAHVE,İLK KAHVE,THE FIRST COFFEE,DER ERSTE KAFFEE,EL PRIMER CAFÉ,LE PREMIER CAFÉ
+İLK KÖFTE,İLK KÖFTE,THE FIRST MEATBALL,DIE ERSTE FRIKADELLE,LA PRIMERA ALBÓNDIGA,LA PREMIÈRE BOULETTE
+İLK SAYFA,İLK SAYFA,THE FIRST PAGE,DIE ERSTE SEITE,LA PRIMERA PÁGINA,LA PREMIÈRE PAGE
+İLK SUŞİ,İLK SUŞİ,THE FIRST SUSHI,DAS ERSTE SUSHI,EL PRIMER SUSHI,LE PREMIER SUSHI
+İLK TABAK,İLK TABAK,THE FIRST PLATE,DER ERSTE TELLER,EL PRIMER PLATO,LA PREMIÈRE ASSIETTE
+İLK TENCERE,İLK TENCERE,THE FIRST POT,DER ERSTE TOPF,LA PRIMERA OLLA,LA PREMIÈRE MARMITE
+İLK ÇIRAKLAR,İLK ÇIRAKLAR,THE FIRST APPRENTICES,DIE ERSTEN LEHRLINGE,LOS PRIMEROS APRENDICES,LES PREMIERS APPRENTIS
+İNANMIYORUM,İNANMIYORUM,I DON'T BELIEVE IT,ICH GLAUB ES NICHT,NO ME LO CREO,JE N'Y CROIS PAS
+İÇERİ,İÇERİ,COME IN,HEREIN,ADENTRO,ENTREZ
+İÇERİDE,İÇERİDE,INSIDE,DRINNEN,DENTRO,À L'INTÉRIEUR
+ŞEF ATEŞ,ŞEF ATEŞ,CHEF ATES,CHEFKOCH ATES,EL CHEF ATES,LE CHEF ATES
+ŞEF ATEŞ KALIYOR,ŞEF ATEŞ KALIYOR,CHEF ATES STAYS,CHEFKOCH ATES BLEIBT,EL CHEF ATES SE QUEDA,LE CHEF ATES RESTE
+ŞEF ATEŞ'İN ZİYARETİ,ŞEF ATEŞ'İN ZİYARETİ,CHEF ATES VISITS,CHEFKOCH ATES KOMMT VORBEI,LA VISITA DEL CHEF ATES,LA VISITE DU CHEF ATES
+ŞENLİK BAŞLIYOR,ŞENLİK BAŞLIYOR,THE FESTIVAL BEGINS,DAS FEST BEGINNT,EMPIEZA LA FIESTA,LA FÊTE COMMENCE
+ŞENLİK HAZIRLIĞI,ŞENLİK HAZIRLIĞI,GETTING READY FOR THE FESTIVAL,VORBEREITUNG FÜRS FEST,PREPARANDO LA FIESTA,PRÉPARATIFS DE LA FÊTE
+ŞİFRE ÇÖZÜLDÜ,ŞİFRE ÇÖZÜLDÜ,THE CODE IS CRACKED,DER CODE IST GEKNACKT,EL CÓDIGO ESTÁ DESCIFRADO,LE CODE EST DÉCHIFFRÉ
+BİBO: Dükkâna sığmıyoruz artık. Kaldırıma bir tezgâh kursam?,BİBO: Dükkâna sığmıyoruz artık. Kaldırıma bir tezgâh kursam?,BIBO: We've outgrown the shop. What if I set up a stall on the pavement?,BIBO: Der Laden platzt aus allen Nähten. Wie wär's mit einem Stand auf dem Gehweg?,BIBO: Ya no cabemos en la tienda. ¿Y si monto un puesto en la acera?,BIBO : On déborde de la boutique. Et si je montais un étal sur le trottoir ?
+"MUHTAR: Kur bakalım. Ama sabah altıda açacaksın, manavlık şaka değil.","MUHTAR: Kur bakalım. Ama sabah altıda açacaksın, manavlık şaka değil.",HEADMAN: Go ahead. But you open at six sharp — greengrocery is no joke.,"ORTSVORSTEHER: Nur zu. Aber um sechs wird geöffnet, Gemüsehandel ist kein Spaß.","ALCALDE: Adelante. Pero abres a las seis, la frutería no es ningún juego.","MAIRE : Vas-y. Mais tu ouvres à six heures, le primeur ce n'est pas un jeu."
+DEDE TOHUM: Sen Zeynep'in torunu musun?,DEDE TOHUM: Sen Zeynep'in torunu musun?,GRANDPA SEED: Are you Zeynep's grandchild?,OPA SAMEN: Bist du Zeyneps Enkelkind?,ABUELO SEMILLA: ¿Eres el nieto de Zeynep?,PAPY GRAINE : Tu es le petit-enfant de Zeynep ?
+BİBO: Nine'mi tanıyor muydunuz?,BİBO: Nine'mi tanıyor muydunuz?,BIBO: Did you know my grandmother?,BIBO: Sie kannten meine Oma?,BIBO: ¿Conocía a mi abuela?,BIBO : Vous connaissiez ma grand-mère ?
+DEDE TOHUM: Tanımak mı? Bu kasabada ne ekildiyse önce ona sorulurdu.,DEDE TOHUM: Tanımak mı? Bu kasabada ne ekildiyse önce ona sorulurdu.,GRANDPA SEED: Know her? Nothing was planted in this town without asking her first.,"OPA SAMEN: Kennen? In diesem Ort wurde nichts gepflanzt, ohne sie zu fragen.",ABUELO SEMILLA: ¿Conocerla? En este pueblo no se plantaba nada sin preguntarle antes.,"PAPY GRAINE : La connaître ? Dans ce village, on ne plantait rien sans la consulter."
+DEDE TOHUM: Al bakalım. İlk kasan benden olsun.,DEDE TOHUM: Al bakalım. İlk kasan benden olsun.,GRANDPA SEED: Here. Let your first crate be on me.,OPA SAMEN: Hier. Die erste Kiste geht auf mich.,ABUELO SEMILLA: Toma. Que la primera caja corra de mi cuenta.,PAPY GRAINE : Tiens. La première caisse est pour moi.
+BİBO: Karşılığında ne vereyim?,BİBO: Karşılığında ne vereyim?,BIBO: What do I owe you?,BIBO: Was bekomme ich dafür zu geben?,BIBO: ¿Qué le doy a cambio?,BIBO : Qu'est-ce que je vous donne en échange ?
+DEDE TOHUM: Sat da gör. Karşılığı kendiliğinden gelir.,DEDE TOHUM: Sat da gör. Karşılığı kendiliğinden gelir.,GRANDPA SEED: Just sell it. The return comes on its own.,OPA SAMEN: Verkauf sie einfach. Der Gegenwert kommt von selbst.,ABUELO SEMILLA: Tú véndela. La recompensa llega sola.,"PAPY GRAINE : Vends-la, c'est tout. Le reste viendra tout seul."
+BİBO: Hayatımda bu kadar erken kalkmamıştım.,BİBO: Hayatımda bu kadar erken kalkmamıştım.,BIBO: I have never been up this early in my life.,BIBO: So früh war ich noch nie auf.,BIBO: Nunca me había levantado tan temprano.,BIBO : Je ne me suis jamais levé aussi tôt.
+KOKO: Fırıncılar dörtte kalkar. Şımarma.,KOKO: Fırıncılar dörtte kalkar. Şımarma.,KOKO: Bakers get up at four. Don't whine.,KOKO: Bäcker stehen um vier auf. Stell dich nicht so an.,KOKO: Los panaderos se levantan a las cuatro. No te quejes.,KOKO : Les boulangers se lèvent à quatre heures. Ne te plains pas.
+BİBO: Kasanın dibindekiler çürümüş.,BİBO: Kasanın dibindekiler çürümüş.,BIBO: The ones at the bottom of the crate have gone bad.,BIBO: Die unten in der Kiste sind verdorben.,BIBO: Los del fondo de la caja se han podrido.,BIBO : Ceux du fond de la caisse sont pourris.
+DEDE TOHUM: Alttakini üste koyacaksın. Her sabah. Bu işin tek sırrı bu.,DEDE TOHUM: Alttakini üste koyacaksın. Her sabah. Bu işin tek sırrı bu.,GRANDPA SEED: Put the bottom ones on top. Every morning. That is the only secret there is.,OPA SAMEN: Leg die unteren nach oben. Jeden Morgen. Das ist das ganze Geheimnis.,ABUELO SEMILLA: Pon los de abajo arriba. Cada mañana. Ese es todo el secreto.,PAPY GRAINE : Mets ceux du dessous au-dessus. Chaque matin. C'est tout le secret.
+PIXEL: Bu terazi çok eski. Ninenden mi kaldı?,PIXEL: Bu terazi çok eski. Ninenden mi kaldı?,PIXEL: These scales are ancient. Were they your grandmother's?,PIXEL: Diese Waage ist uralt. War die von deiner Oma?,PIXEL: Esta balanza es antiquísima. ¿Era de tu abuela?,PIXEL : Cette balance est très ancienne. Elle était à ta grand-mère ?
+"BİBO: Altında bir kazıma var: 'Z + D, 1971'.","BİBO: Altında bir kazıma var: 'Z + D, 1971'.","BIBO: There's something scratched underneath: 'Z + D, 1971'.","BIBO: Darunter ist etwas eingeritzt: 'Z + D, 1971'.","BIBO: Tiene algo grabado debajo: 'Z + D, 1971'.","BIBO : Il y a une gravure dessous : « Z + D, 1971 »."
+DEDE TOHUM: ...Onu görmeyeli elli yıl oldu.,DEDE TOHUM: ...Onu görmeyeli elli yıl oldu.,GRANDPA SEED: ...I haven't laid eyes on that in fifty years.,OPA SAMEN: ...Das habe ich seit fünfzig Jahren nicht gesehen.,ABUELO SEMILLA: ...Hace cincuenta años que no veía eso.,PAPY GRAINE : ...Ça fait cinquante ans que je ne l'avais pas vue.
+"DEDE TOHUM: Nine'n bana bir paket bırakmıştı. Açmadım, çünkü sana aitti.","DEDE TOHUM: Nine'n bana bir paket bırakmıştı. Açmadım, çünkü sana aitti.",GRANDPA SEED: Your grandmother left a parcel with me. I never opened it — it was yours.,"OPA SAMEN: Deine Oma hat mir ein Päckchen dagelassen. Ich habe es nie geöffnet, es gehörte dir.","ABUELO SEMILLA: Tu abuela me dejó un paquete. No lo abrí, porque era tuyo.","PAPY GRAINE : Ta grand-mère m'avait laissé un colis. Je ne l'ai pas ouvert, il était à toi."
+"BİBO: İçinden tohum değil, KATLANMIŞ BİR SAYFA çıktı.","BİBO: İçinden tohum değil, KATLANMIŞ BİR SAYFA çıktı.",BIBO: There were no seeds inside — just A FOLDED PAGE.,BIBO: Keine Samen darin — nur EINE GEFALTETE SEITE.,"BIBO: Dentro no había semillas, sino UNA PÁGINA DOBLADA.",BIBO : Pas de graines dedans — UNE PAGE PLIÉE.
+BİBO: 'Domates çorbası. Ateşi kısacaksın. Acele eden çorba tuzlanır.',BİBO: 'Domates çorbası. Ateşi kısacaksın. Acele eden çorba tuzlanır.',BIBO: 'Tomato soup. Turn the heat down. A hurried soup ends up salty.',BIBO: 'Tomatensuppe. Hitze runterdrehen. Eine eilige Suppe wird salzig.',BIBO: 'Sopa de tomate. Baja el fuego. La sopa con prisa sale salada.',BIBO : « Soupe de tomates. Baisse le feu. Une soupe pressée devient salée. »
+KOKO: Bu onun el yazısı!,KOKO: Bu onun el yazısı!,KOKO: That's her handwriting!,KOKO: Das ist ihre Handschrift!,KOKO: ¡Es su letra!,KOKO : C'est son écriture !
+BİBO: Demek defter gerçekten var.,BİBO: Demek defter gerçekten var.,BIBO: So the notebook really does exist.,BIBO: Das Heft gibt es also wirklich.,BIBO: Así que el cuaderno existe de verdad.,"BIBO : Le carnet existe vraiment, alors."
+BİBO: Köşesinde bir sayı var: 'sf. 14'.,BİBO: Köşesinde bir sayı var: 'sf. 14'.,BIBO: There's a number in the corner: 'p. 14'.,BIBO: In der Ecke steht eine Zahl: 'S. 14'.,BIBO: Hay un número en la esquina: 'pág. 14'.,BIBO : Il y a un numéro dans le coin : « p. 14 ».
+PIXEL: On dördüncü sayfa. Peki diğer on üçü nerede?,PIXEL: On dördüncü sayfa. Peki diğer on üçü nerede?,PIXEL: Page fourteen. So where are the other thirteen?,PIXEL: Seite vierzehn. Und wo sind die anderen dreizehn?,PIXEL: Página catorce. ¿Y dónde están las otras trece?,"PIXEL : Page quatorze. Et les treize autres, où sont-elles ?"
+BİBO: İşte asıl soru bu.,BİBO: İşte asıl soru bu.,BIBO: That is exactly the question.,BIBO: Genau das ist die Frage.,BIBO: Esa es justo la pregunta.,BIBO : C'est bien là la question.
+DEDE TOHUM: Arkada boş bir sera var. İstersen senin olsun.,DEDE TOHUM: Arkada boş bir sera var. İstersen senin olsun.,GRANDPA SEED: There's an empty greenhouse out back. It's yours if you want it.,"OPA SAMEN: Hinten steht ein leeres Gewächshaus. Nimm es, wenn du magst.","ABUELO SEMILLA: Detrás hay un invernadero vacío. Si lo quieres, es tuyo.",PAPY GRAINE : Il y a une serre vide derrière. Elle est à toi si tu la veux.
+BİBO: Neden bana bu kadar iyi davranıyorsunuz?,BİBO: Neden bana bu kadar iyi davranıyorsunuz?,BIBO: Why are you being so kind to me?,BIBO: Warum sind Sie so gut zu mir?,BIBO: ¿Por qué es tan bueno conmigo?,BIBO : Pourquoi êtes-vous si bon avec moi ?
+DEDE TOHUM: İyilik değil bu. Borç ödüyorum.,DEDE TOHUM: İyilik değil bu. Borç ödüyorum.,GRANDPA SEED: This isn't kindness. I'm paying a debt.,OPA SAMEN: Das ist keine Güte. Ich zahle eine Schuld zurück.,ABUELO SEMILLA: No es bondad. Estoy pagando una deuda.,PAPY GRAINE : Ce n'est pas de la bonté. Je rembourse une dette.
+BİBO: Seradan ilk domatesler çıktı!,BİBO: Seradan ilk domatesler çıktı!,BIBO: The first tomatoes are in from the greenhouse!,BIBO: Die ersten Tomaten aus dem Gewächshaus sind da!,BIBO: ¡Han salido los primeros tomates del invernadero!,BIBO : Les premières tomates de la serre sont sorties !
+"KOKO: Tadına baktım... Bibo, bu tam onun domatesi.","KOKO: Tadına baktım... Bibo, bu tam onun domatesi.","KOKO: I tasted one... Bibo, that is exactly her tomato.","KOKO: Ich habe probiert... Bibo, das ist genau ihre Tomate.","KOKO: La he probado... Bibo, es exactamente su tomate.","KOKO : J'y ai goûté... Bibo, c'est exactement sa tomate."
+NİNE: Manav açtın diye pazarcı Halil küsmüş.,NİNE: Manav açtın diye pazarcı Halil küsmüş.,GRANNY: Halil the market trader is sulking because you opened a greengrocer's.,"OMA: Halil vom Markt ist beleidigt, weil du einen Gemüseladen aufgemacht hast.","ABUELA: Halil, el del mercado, está enfadado porque abriste una frutería.","MAMIE : Halil, du marché, boude parce que tu as ouvert un primeur."
+BİBO: Ben kimsenin ekmeğiyle oynamak istemem.,BİBO: Ben kimsenin ekmeğiyle oynamak istemem.,BIBO: I don't want to take the bread out of anyone's mouth.,BIBO: Ich will niemandem das Brot wegnehmen.,BIBO: No quiero quitarle el pan a nadie.,BIBO : Je ne veux prendre le pain de personne.
+"NİNE: O zaman git konuş. Küslük tezgâhta çözülmez, sofrada çözülür.","NİNE: O zaman git konuş. Küslük tezgâhta çözülmez, sofrada çözülür.","GRANNY: Then go and talk. Grudges aren't settled at a stall, they're settled at a table.","OMA: Dann rede mit ihm. Groll löst man nicht am Stand, sondern am Tisch.","ABUELA: Pues ve a hablar. Los rencores no se arreglan en el puesto, sino en la mesa.","MAMIE : Alors va lui parler. Les rancunes ne se règlent pas à l'étal, mais à table."
+"BİBO: Halil abi, benim mevsimlik almam, sizin kışlığınız. Bölüşelim mi?","BİBO: Halil abi, benim mevsimlik almam, sizin kışlığınız. Bölüşelim mi?","BIBO: Halil, my summer stock is your winter stock. Shall we split it?","BIBO: Halil, meine Sommerware ist deine Winterware. Teilen wir?","BIBO: Halil, lo que compro en temporada es tu reserva de invierno. ¿Lo repartimos?","BIBO : Halil, ma marchandise de saison, c'est ta réserve d'hiver. On partage ?"
+HALİL: ...Sen gerçekten Zeynep'in torunusun.,HALİL: ...Sen gerçekten Zeynep'in torunusun.,HALIL: ...You really are Zeynep's grandchild.,HALIL: ...Du bist wirklich Zeyneps Enkelkind.,HALIL: ...De verdad eres el nieto de Zeynep.,HALIL : ...Tu es vraiment le petit-enfant de Zeynep.
+BİBO: Pazartesileri kimse gelmiyor.,BİBO: Pazartesileri kimse gelmiyor.,BIBO: Nobody comes in on Mondays.,BIBO: Montags kommt niemand.,BIBO: Los lunes no viene nadie.,"BIBO : Le lundi, personne ne vient."
+"DEDE TOHUM: Gelmez. Pazartesi sen dinlenirsin, tezgâh değil.","DEDE TOHUM: Gelmez. Pazartesi sen dinlenirsin, tezgâh değil.","GRANDPA SEED: No, they don't. Monday is for you to rest, not the stall.","OPA SAMEN: Nein. Der Montag ist für dich da, nicht für den Stand.","ABUELO SEMILLA: No vienen. El lunes descansas tú, no el puesto.","PAPY GRAINE : Non. Le lundi, c'est toi qui te reposes, pas l'étal."
+"PIXEL: Tezgâhın üstü açık, her şey ıslandı!","PIXEL: Tezgâhın üstü açık, her şey ıslandı!",PIXEL: The stall has no cover — everything got soaked!,"PIXEL: Der Stand ist offen, alles ist nass geworden!","PIXEL: El puesto está descubierto, ¡se ha mojado todo!","PIXEL : L'étal est à découvert, tout est trempé !"
+BİBO: Muşamba lazım.,BİBO: Muşamba lazım.,BIBO: We need a tarpaulin.,BIBO: Wir brauchen eine Plane.,BIBO: Hace falta una lona.,BIBO : Il nous faut une bâche.
+KOKO: Fırının arkasında bir tane var. Nine'nden kalma.,KOKO: Fırının arkasında bir tane var. Nine'nden kalma.,KOKO: There's one behind the oven. It was your grandmother's.,KOKO: Hinter dem Ofen liegt eine. Von deiner Oma.,KOKO: Hay una detrás del horno. Era de tu abuela.,KOKO : Il y en a une derrière le four. Elle était à ta grand-mère.
+BİBO: Muşambaya bir şey dikilmiş... bir cep!,BİBO: Muşambaya bir şey dikilmiş... bir cep!,BIBO: Something's sewn into the tarpaulin... a pocket!,BIBO: In die Plane ist etwas eingenäht... eine Tasche!,BIBO: Hay algo cosido en la lona... ¡un bolsillo!,BIBO : Quelque chose est cousu dans la bâche... une poche !
+BİBO: İçinde bir sayfa daha. 'sf. 3'.,BİBO: İçinde bir sayfa daha. 'sf. 3'.,BIBO: Another page inside. 'p. 3'.,BIBO: Noch eine Seite darin. 'S. 3'.,BIBO: Otra página dentro. 'pág. 3'.,BIBO : Encore une page dedans. « p. 3 ».
+BİBO: Üçüncü ve on dördüncü sayfa. Aralarında on sayfa var.,BİBO: Üçüncü ve on dördüncü sayfa. Aralarında on sayfa var.,BIBO: Page three and page fourteen. Ten pages between them.,BIBO: Seite drei und Seite vierzehn. Zehn Seiten dazwischen.,BIBO: Página tres y página catorce. Diez páginas en medio.,BIBO : Page trois et page quatorze. Dix pages entre les deux.
+PIXEL: Yani defter parçalanmış. Ya da... dağıtılmış.,PIXEL: Yani defter parçalanmış. Ya da... dağıtılmış.,PIXEL: So the notebook was torn apart. Or... handed out.,PIXEL: Das Heft wurde also zerrissen. Oder... verteilt.,PIXEL: Entonces el cuaderno fue desmembrado. O... repartido.,PIXEL : Le carnet a donc été déchiré. Ou... distribué.
+DEDE TOHUM: Zeynep bana bir şey söyletmişti. Sırası gelince söyleyecektim.,DEDE TOHUM: Zeynep bana bir şey söyletmişti. Sırası gelince söyleyecektim.,GRANDPA SEED: Zeynep made me promise to say something. When the time came.,OPA SAMEN: Zeynep hat mir ein Versprechen abgenommen. Zur rechten Zeit sollte ich es sagen.,ABUELO SEMILLA: Zeynep me hizo prometer algo. Lo diría cuando llegara el momento.,PAPY GRAINE : Zeynep m'a fait promettre de dire quelque chose. Le moment venu.
+BİBO: Sırası geldi mi?,BİBO: Sırası geldi mi?,BIBO: Has the time come?,BIBO: Ist die Zeit gekommen?,BIBO: ¿Ha llegado el momento?,BIBO : Le moment est venu ?
+DEDE TOHUM: Henüz değil. Ama yaklaşıyorsun.,DEDE TOHUM: Henüz değil. Ama yaklaşıyorsun.,GRANDPA SEED: Not yet. But you're getting close.,OPA SAMEN: Noch nicht. Aber du kommst näher.,ABUELO SEMILLA: Todavía no. Pero te acercas.,PAPY GRAINE : Pas encore. Mais tu t'en approches.
+MUHTAR: Kaldırım tezgâhı kasabanın en kalabalık yeri oldu.,MUHTAR: Kaldırım tezgâhı kasabanın en kalabalık yeri oldu.,HEADMAN: That pavement stall has become the busiest spot in town.,ORTSVORSTEHER: Der Gehwegstand ist der belebteste Platz im Ort geworden.,ALCALDE: El puesto de la acera se ha vuelto el sitio más concurrido del pueblo.,MAIRE : L'étal du trottoir est devenu l'endroit le plus fréquenté du village.
+BİBO: Nine'm görseydi ne derdi acaba?,BİBO: Nine'm görseydi ne derdi acaba?,BIBO: I wonder what my grandmother would have said.,BIBO: Was meine Oma wohl gesagt hätte?,BIBO: ¿Qué habría dicho mi abuela?,BIBO : Qu'aurait dit ma grand-mère ?
+NİNE: 'Alttakini üste koy' derdi. Başka bir şey demezdi.,NİNE: 'Alttakini üste koy' derdi. Başka bir şey demezdi.,GRANNY: She'd have said 'put the bottom ones on top'. Nothing more.,OMA: Sie hätte gesagt: 'Leg die unteren nach oben'. Mehr nicht.,ABUELA: Diría 'pon los de abajo arriba'. Nada más.,MAMIE : Elle aurait dit « mets ceux du dessous au-dessus ». Rien d'autre.
+"KOKO: Bibo, fırında konuşmamız gereken bir şey var.","KOKO: Bibo, fırında konuşmamız gereken bir şey var.","KOKO: Bibo, there's something we need to talk about at the bakery.","KOKO: Bibo, in der Backstube müssen wir über etwas reden.","KOKO: Bibo, tenemos que hablar de algo en el horno.","KOKO : Bibo, il faut qu'on parle de quelque chose au fournil."
+BİBO: Ne oldu?,BİBO: Ne oldu?,BIBO: What is it?,BIBO: Was ist los?,BIBO: ¿Qué pasa?,BIBO : Qu'y a-t-il ?
+KOKO: Tuğlanın arkasındaki çekmece... bir tane değilmiş.,KOKO: Tuğlanın arkasındaki çekmece... bir tane değilmiş.,KOKO: That drawer behind the brick... there wasn't just one.,KOKO: Die Schublade hinter dem Ziegel... es war nicht nur eine.,KOKO: El cajón detrás del ladrillo... no era el único.,KOKO : Le tiroir derrière la brique... il n'y en avait pas qu'un.
+KOKO: Tuğlaları saydım. Fırının arkasında ikinci bir boşluk var.,KOKO: Tuğlaları saydım. Fırının arkasında ikinci bir boşluk var.,KOKO: I counted the bricks. There's a second cavity behind the oven.,KOKO: Ich habe die Ziegel gezählt. Hinter dem Ofen ist ein zweiter Hohlraum.,KOKO: Conté los ladrillos. Hay un segundo hueco detrás del horno.,KOKO : J'ai compté les briques. Il y a une deuxième cavité derrière le four.
+BİBO: Açalım mı?,BİBO: Açalım mı?,BIBO: Shall we open it?,BIBO: Sollen wir ihn öffnen?,BIBO: ¿Lo abrimos?,BIBO : On l'ouvre ?
+KOKO: Açarsak fırın soğur. Bir günlük ekmek gider.,KOKO: Açarsak fırın soğur. Bir günlük ekmek gider.,KOKO: If we open it the oven goes cold. That's a day's bread gone.,"KOKO: Wenn wir ihn öffnen, kühlt der Ofen aus. Ein Tagesbrot ist dahin.","KOKO: Si lo abrimos, el horno se enfría. Perdemos el pan de un día.","KOKO : Si on l'ouvre, le four refroidit. C'est une journée de pain perdue."
+BİBO: Aç.,BİBO: Aç.,BIBO: Open it.,BIBO: Mach auf.,BIBO: Ábrelo.,BIBO : Ouvre.
+"MAYIS: Merhaba! Çıraklık için gelmiştim, ama duvar yıkıyorsunuz galiba.","MAYIS: Merhaba! Çıraklık için gelmiştim, ama duvar yıkıyorsunuz galiba.","MAYIS: Hello! I came about the apprenticeship, but it looks like you're knocking down a wall.","MAYIS: Hallo! Ich komme wegen der Lehrstelle, aber ihr reisst wohl gerade eine Wand ein.","MAYIS: ¡Hola! Venía por el aprendizaje, pero parece que estáis tirando una pared.","MAYIS : Bonjour ! Je viens pour l'apprentissage, mais vous démolissez un mur, on dirait."
+KOKO: Tam zamanında geldin evlat. Tut şu keskiyi.,KOKO: Tam zamanında geldin evlat. Tut şu keskiyi.,"KOKO: Perfect timing, kid. Hold this chisel.","KOKO: Genau richtig, Kind. Halt mal den Meissel.","KOKO: Justo a tiempo, chaval. Sujeta este cincel.","KOKO : Pile au bon moment, petit. Tiens ce burin."
+BİBO: Altı sayfa! Ama... bunlar okunmuyor.,BİBO: Altı sayfa! Ama... bunlar okunmuyor.,BIBO: Six pages! But... they can't be read.,BIBO: Sechs Seiten! Aber... man kann sie nicht lesen.,BIBO: ¡Seis páginas! Pero... no se pueden leer.,BIBO : Six pages ! Mais... elles sont illisibles.
+MAYIS: Harfler var ama kelime yok. Şifreli bu.,MAYIS: Harfler var ama kelime yok. Şifreli bu.,MAYIS: There are letters but no words. It's in code.,"MAYIS: Buchstaben ja, Wörter nein. Das ist verschlüsselt.",MAYIS: Hay letras pero no palabras. Está cifrado.,MAYIS : Il y a des lettres mais pas de mots. C'est chiffré.
+"MAYIS: Her sayfanın altında bir sayı var. 2, 5, 5, 3, 8...","MAYIS: Her sayfanın altında bir sayı var. 2, 5, 5, 3, 8...","MAYIS: There's a number under each page. 2, 5, 5, 3, 8...","MAYIS: Unter jeder Seite steht eine Zahl. 2, 5, 5, 3, 8...","MAYIS: Debajo de cada página hay un número. 2, 5, 5, 3, 8...","MAYIS : Il y a un chiffre sous chaque page. 2, 5, 5, 3, 8..."
+MAYIS: Sayılar sayfaların sırası değil. KELİMELERİN sırası.,MAYIS: Sayılar sayfaların sırası değil. KELİMELERİN sırası.,MAYIS: The numbers aren't the page order. They're the WORD order.,MAYIS: Die Zahlen sind nicht die Seitenfolge. Sie sind die WORTFOLGE.,MAYIS: Los números no son el orden de las páginas. Es el orden de las PALABRAS.,MAYIS : Les chiffres ne sont pas l'ordre des pages. C'est l'ordre des MOTS.
+BİBO: Kaç sayfa oldu?,BİBO: Kaç sayfa oldu?,BIBO: How many pages is that now?,BIBO: Wie viele Seiten sind es jetzt?,BIBO: ¿Cuántas páginas llevamos?,BIBO : Ça fait combien de pages ?
+"PIXEL: Sekiz. Altısı okunmuyor, ikisi okunuyor.","PIXEL: Sekiz. Altısı okunmuyor, ikisi okunuyor.","PIXEL: Eight. Six unreadable, two readable.","PIXEL: Acht. Sechs unlesbar, zwei lesbar.","PIXEL: Ocho. Seis ilegibles, dos legibles.","PIXEL : Huit. Six illisibles, deux lisibles."
+BİBO: Demek ki on altı sayfa daha var.,BİBO: Demek ki on altı sayfa daha var.,BIBO: So there are sixteen more out there.,BIBO: Also fehlen noch sechzehn.,BIBO: Entonces faltan dieciséis más.,BIBO : Il en reste donc seize.
+KOKO: Ya da defterin sonu yok.,KOKO: Ya da defterin sonu yok.,KOKO: Or the notebook has no end.,KOKO: Oder das Heft hat kein Ende.,KOKO: O el cuaderno no tiene final.,KOKO : Ou le carnet n'a pas de fin.
+SU: Kahve açıyorum karşıya. Rakip miyiz?,SU: Kahve açıyorum karşıya. Rakip miyiz?,SU: I'm opening a coffee place across the way. Are we rivals?,SU: Ich mache gegenüber ein Café auf. Sind wir Konkurrenten?,SU: Voy a abrir un café enfrente. ¿Somos rivales?,SU : J'ouvre un café en face. On est rivaux ?
+"BİBO: Sen kahve, ben sebze. Rakip değil komşuyuz.","BİBO: Sen kahve, ben sebze. Rakip değil komşuyuz.","BIBO: You do coffee, I do vegetables. Not rivals — neighbours.","BIBO: Du machst Kaffee, ich Gemüse. Keine Konkurrenten, Nachbarn.","BIBO: Tú café, yo verdura. No somos rivales, somos vecinos.","BIBO : Toi le café, moi les légumes. Pas rivaux, voisins."
+SU: O zaman ilk fincan senden olsun.,SU: O zaman ilk fincan senden olsun.,SU: Then the first cup is on you.,SU: Dann geht die erste Tasse auf dich.,SU: Entonces la primera taza corre de tu cuenta.,SU : Alors la première tasse est pour toi.
+SU: Kahvenin yanına bir şey lazım.,SU: Kahvenin yanına bir şey lazım.,SU: Coffee needs something alongside it.,SU: Zum Kaffee gehört etwas dazu.,SU: Al café le hace falta algo al lado.,SU : Il faut quelque chose avec le café.
+"KOKO: Fırın hazır. Sen söyle, ben pişireyim.","KOKO: Fırın hazır. Sen söyle, ben pişireyim.","KOKO: The oven's ready. You say the word, I'll bake it.","KOKO: Der Ofen ist bereit. Sag an, ich backe.",KOKO: El horno está listo. Tú dime y yo lo horneo.,"KOKO : Le four est prêt. Dis-moi, je le cuis."
+BİBO: Nine'nin tarifi olsun. Sayfa 3'teki.,BİBO: Nine'nin tarifi olsun. Sayfa 3'teki.,BIBO: Let it be Grandma's recipe. The one on page 3.,BIBO: Nehmen wir Omas Rezept. Das von Seite 3.,BIBO: Que sea la receta de la abuela. La de la página 3.,BIBO : Prenons la recette de mamie. Celle de la page 3.
+DEMİR: Otuz yıl önce bu kasabada bir demirci vardı.,DEMİR: Otuz yıl önce bu kasabada bir demirci vardı.,DEMIR: Thirty years ago this town had a blacksmith.,DEMIR: Vor dreissig Jahren gab es hier einen Schmied.,DEMIR: Hace treinta años este pueblo tenía un herrero.,"DEMIR : Il y a trente ans, ce village avait un forgeron."
+BİBO: Siz misiniz?,BİBO: Siz misiniz?,BIBO: Was that you?,BIBO: Waren Sie das?,BIBO: ¿Era usted?,BIBO : C'était vous ?
+DEMİR: Bendim. Ve Zeynep'in terazisini ben yaptım.,DEMİR: Bendim. Ve Zeynep'in terazisini ben yaptım.,DEMIR: It was. And I made Zeynep's scales.,DEMIR: Das war ich. Und Zeyneps Waage habe ich gemacht.,DEMIR: Lo era. Y yo hice la balanza de Zeynep.,DEMIR : C'était moi. Et j'ai fabriqué la balance de Zeynep.
+DEMİR: 'Z + D' — Zeynep ve Demir. Ama düşündüğün gibi değil.,DEMİR: 'Z + D' — Zeynep ve Demir. Ama düşündüğün gibi değil.,DEMIR: 'Z + D' — Zeynep and Demir. But not the way you think.,"DEMIR: 'Z + D' — Zeynep und Demir. Aber nicht so, wie du denkst.",DEMIR: 'Z + D' — Zeynep y Demir. Pero no es lo que piensas.,DEMIR : « Z + D » — Zeynep et Demir. Mais pas comme tu l'imagines.
+DEMİR: Ortaktık. Defteri birlikte yazdık.,DEMİR: Ortaktık. Defteri birlikte yazdık.,DEMIR: We were partners. We wrote the notebook together.,DEMIR: Wir waren Partner. Wir haben das Heft zusammen geschrieben.,DEMIR: Éramos socios. Escribimos el cuaderno juntos.,DEMIR : Nous étions associés. Nous avons écrit le carnet ensemble.
+BİBO: Peki neden parçalandı?,BİBO: Peki neden parçalandı?,BIBO: Then why was it torn apart?,BIBO: Warum wurde es dann zerrissen?,BIBO: ¿Y por qué se desmembró?,BIBO : Alors pourquoi a-t-il été déchiré ?
+DEMİR: Çünkü biri onu tek başına istedi.,DEMİR: Çünkü biri onu tek başına istedi.,DEMIR: Because someone wanted it all to themselves.,DEMIR: Weil es jemand für sich allein wollte.,DEMIR: Porque alguien lo quiso para sí solo.,DEMIR : Parce que quelqu'un l'a voulu pour lui seul.
+ŞEF ATEŞ: Büyük şehirden geldim. Bu kasabada bir defter varmış.,ŞEF ATEŞ: Büyük şehirden geldim. Bu kasabada bir defter varmış.,CHEF ATES: I came from the big city. They say this town has a notebook.,CHEFKOCH ATES: Ich komme aus der Grossstadt. Hier soll es ein Heft geben.,CHEF ATES: Vengo de la gran ciudad. Dicen que aquí hay un cuaderno.,CHEF ATES : Je viens de la grande ville. On dit qu'il y a un carnet ici.
+BİBO: Siz de mi?,BİBO: Siz de mi?,BIBO: You too?,BIBO: Sie auch?,BIBO: ¿Usted también?,BIBO : Vous aussi ?
+"ŞEF ATEŞ: Ben tarifi değil, tarifi yazanı arıyorum.","ŞEF ATEŞ: Ben tarifi değil, tarifi yazanı arıyorum.",CHEF ATES: I'm not after the recipe. I'm after whoever wrote it.,"CHEFKOCH ATES: Ich suche nicht das Rezept, sondern den, der es schrieb.","CHEF ATES: No busco la receta, busco a quien la escribió.","CHEF ATES : Je ne cherche pas la recette, mais celui qui l'a écrite."
+"MAYIS: Şef, siz neden gitmiyorsunuz?","MAYIS: Şef, siz neden gitmiyorsunuz?","MAYIS: Chef, why aren't you leaving?","MAYIS: Chef, warum gehen Sie nicht?","MAYIS: Chef, ¿por qué no se va?","MAYIS : Chef, pourquoi ne partez-vous pas ?"
+ŞEF ATEŞ: Çünkü burada yemek hâlâ bir şey anlatıyor.,ŞEF ATEŞ: Çünkü burada yemek hâlâ bir şey anlatıyor.,"CHEF ATES: Because here, food still says something.",CHEFKOCH ATES: Weil Essen hier noch etwas erzählt.,CHEF ATES: Porque aquí la comida todavía cuenta algo.,"CHEF ATES : Parce qu'ici, la cuisine raconte encore quelque chose."
+"KOKO: Bibo, un çuvalları yarıya indi.","KOKO: Bibo, un çuvalları yarıya indi.","KOKO: Bibo, the flour sacks are down to half.","KOKO: Bibo, die Mehlsäcke sind halb leer.","KOKO: Bibo, los sacos de harina están a la mitad.","KOKO : Bibo, les sacs de farine sont à moitié vides."
+BİBO: Değirmenci fiyat artırdı mı?,BİBO: Değirmenci fiyat artırdı mı?,BIBO: Has the miller put the price up?,BIBO: Hat der Müller den Preis erhöht?,BIBO: ¿El molinero ha subido el precio?,BIBO : Le meunier a augmenté ses prix ?
+KOKO: Artırmadı. Satmıyor.,KOKO: Artırmadı. Satmıyor.,KOKO: No. He won't sell.,KOKO: Nein. Er verkauft nicht.,KOKO: No. No quiere vender.,KOKO : Non. Il ne vend plus.
+HALİL: Köy buğdayı var bende. Ama az.,HALİL: Köy buğdayı var bende. Ama az.,HALIL: I've got village wheat. Not much of it.,HALIL: Ich habe Dorfweizen. Aber wenig.,HALIL: Tengo trigo del pueblo. Pero poco.,HALIL : J'ai du blé du village. Mais peu.
+BİBO: Azı paylaşırız.,BİBO: Azı paylaşırız.,BIBO: Then we share what little there is.,BIBO: Dann teilen wir das Wenige.,BIBO: Pues lo poco lo repartimos.,BIBO : On partagera le peu qu'il y a.
+PIXEL: Kasabaya bir gemi geldi. Sana koli var.,PIXEL: Kasabaya bir gemi geldi. Sana koli var.,PIXEL: A ship came into town. There's a parcel for you.,PIXEL: Ein Schiff ist angekommen. Es gibt ein Paket für dich.,PIXEL: Llegó un barco al pueblo. Hay un paquete para ti.,PIXEL : Un navire est arrivé. Il y a un colis pour toi.
+KAPTAN DENİZ: Uzak limanlardan. Anneannen bir gün bunu istemişti.,KAPTAN DENİZ: Uzak limanlardan. Anneannen bir gün bunu istemişti.,CAPTAIN DENIZ: From distant ports. Your grandmother asked for this once.,KAPITÄN DENIZ: Aus fernen Häfen. Deine Grossmutter hat das einmal bestellt.,CAPITÁN DENIZ: De puertos lejanos. Tu abuela lo pidió una vez.,CAPITAINE DENIZ : De ports lointains. Ta grand-mère l'avait demandé un jour.
+BİBO: Ne zaman?,BİBO: Ne zaman?,BIBO: When?,BIBO: Wann?,BIBO: ¿Cuándo?,BIBO : Quand ?
+KAPTAN DENİZ: Otuz yıl önce. Teslim edemedim.,KAPTAN DENİZ: Otuz yıl önce. Teslim edemedim.,CAPTAIN DENIZ: Thirty years ago. I never managed to deliver it.,KAPITÄN DENIZ: Vor dreissig Jahren. Ich konnte es nie liefern.,CAPITÁN DENIZ: Hace treinta años. No pude entregarlo.,CAPITAINE DENIZ : Il y a trente ans. Je n'ai jamais pu le livrer.
+BİBO: Sandığın içinde... dört sayfa daha.,BİBO: Sandığın içinde... dört sayfa daha.,BIBO: Inside the crate... four more pages.,BIBO: In der Kiste... vier weitere Seiten.,BIBO: Dentro del baúl... cuatro páginas más.,BIBO : Dans la caisse... quatre pages de plus.
+MAYIS: On iki oldu. Yarısı.,MAYIS: On iki oldu. Yarısı.,MAYIS: That's twelve. Half of them.,MAYIS: Das macht zwölf. Die Hälfte.,MAYIS: Ya van doce. La mitad.,MAYIS : Ça fait douze. La moitié.
+KAPTAN DENİZ: Yarın demir alıyorum.,KAPTAN DENİZ: Yarın demir alıyorum.,CAPTAIN DENIZ: I weigh anchor tomorrow.,KAPITÄN DENIZ: Morgen lichte ich den Anker.,CAPITÁN DENIZ: Mañana levo anclas.,CAPITAINE DENIZ : Je lève l'ancre demain.
+BİBO: Bir şey bırakmayacak mısınız?,BİBO: Bir şey bırakmayacak mısınız?,BIBO: Won't you leave anything behind?,BIBO: Lassen Sie nichts zurück?,BIBO: ¿No va a dejar nada?,BIBO : Vous ne laissez rien ?
+KAPTAN DENİZ: Bıraktım zaten. Sandığın dibine bak.,KAPTAN DENİZ: Bıraktım zaten. Sandığın dibine bak.,CAPTAIN DENIZ: I already have. Look at the bottom of the crate.,KAPITÄN DENIZ: Habe ich schon. Schau auf den Boden der Kiste.,CAPITÁN DENIZ: Ya lo he hecho. Mira el fondo del baúl.,CAPITAINE DENIZ : C'est déjà fait. Regarde au fond de la caisse.
+"BİBO: Bir fotoğraf. Nine'm, Demir usta ve... bir çocuk.","BİBO: Bir fotoğraf. Nine'm, Demir usta ve... bir çocuk.","BIBO: A photograph. My grandmother, Master Demir and... a child.","BIBO: Ein Foto. Meine Oma, Meister Demir und... ein Kind.","BIBO: Una foto. Mi abuela, el maestro Demir y... un niño.","BIBO : Une photo. Ma grand-mère, maître Demir et... un enfant."
+KOKO: O çocuk... benim.,KOKO: O çocuk... benim.,KOKO: That child... is me.,KOKO: Das Kind... bin ich.,KOKO: Ese niño... soy yo.,KOKO : Cet enfant... c'est moi.
+BİBO: Sen hiç anlatmadın.,BİBO: Sen hiç anlatmadın.,BIBO: You never told me.,BIBO: Du hast nie etwas gesagt.,BIBO: Nunca me lo contaste.,BIBO : Tu ne m'en as jamais parlé.
+KOKO: Anlatsaydım fırını sen değil ben alırdım. Ve bu doğru olmazdı.,KOKO: Anlatsaydım fırını sen değil ben alırdım. Ve bu doğru olmazdı.,"KOKO: If I had, I'd have taken the bakery, not you. And that wouldn't have been right.","KOKO: Hätte ich es gesagt, hätte ich die Backstube bekommen, nicht du. Das wäre falsch gewesen.","KOKO: Si te lo hubiera contado, el horno habría sido mío y no tuyo. Y eso no habría estado bien.","KOKO : Si je l'avais dit, le fournil m'aurait appartenu, pas à toi. Et ça n'aurait pas été juste."
+"SU: Bibo, defterin şifresini çözdüm sanırım.","SU: Bibo, defterin şifresini çözdüm sanırım.","SU: Bibo, I think I've cracked the notebook's code.","SU: Bibo, ich glaube, ich habe den Code des Hefts geknackt.","SU: Bibo, creo que he descifrado el código del cuaderno.","SU : Bibo, je crois avoir déchiffré le code du carnet."
+BİBO: Nasıl?,BİBO: Nasıl?,BIBO: How?,BIBO: Wie?,BIBO: ¿Cómo?,BIBO : Comment ?
+SU: Sayılar kahve ölçüsü. Nine'n tarifleri ölçüyle şifrelemiş.,SU: Sayılar kahve ölçüsü. Nine'n tarifleri ölçüyle şifrelemiş.,SU: The numbers are coffee measures. Your grandmother encoded the recipes in measurements.,SU: Die Zahlen sind Kaffeemasse. Deine Oma hat die Rezepte in Massen verschlüsselt.,SU: Los números son medidas de café. Tu abuela cifró las recetas con medidas.,SU : Les chiffres sont des doses de café. Ta grand-mère a chiffré les recettes en mesures.
+BİBO: Neden şifrelesin ki?,BİBO: Neden şifrelesin ki?,BIBO: Why would she encode them?,BIBO: Warum sollte sie verschlüsseln?,BIBO: ¿Por qué iba a cifrarlas?,BIBO : Pourquoi les chiffrer ?
+SU: Çünkü biri çalmaya çalışmış.,SU: Çünkü biri çalmaya çalışmış.,SU: Because someone tried to steal them.,SU: Weil jemand sie stehlen wollte.,SU: Porque alguien intentó robarlas.,SU : Parce que quelqu'un a essayé de les voler.
+MAYIS: Şef Ateş'in çantasında bir sayfa gördüm.,MAYIS: Şef Ateş'in çantasında bir sayfa gördüm.,MAYIS: I saw a page in Chef Ates's bag.,MAYIS: Ich habe eine Seite in Chefkoch Ates' Tasche gesehen.,MAYIS: Vi una página en la bolsa del chef Ates.,MAYIS : J'ai vu une page dans le sac du chef Ates.
+BİBO: Emin misin?,BİBO: Emin misin?,BIBO: Are you sure?,BIBO: Bist du sicher?,BIBO: ¿Estás segura?,BIBO : Tu en es sûre ?
+MAYIS: Köşesinde 'sf. 9' yazıyordu.,MAYIS: Köşesinde 'sf. 9' yazıyordu.,MAYIS: The corner said 'p. 9'.,MAYIS: In der Ecke stand 'S. 9'.,MAYIS: En la esquina ponía 'pág. 9'.,MAYIS : Dans le coin il y avait « p. 9 ».
+"ŞEF ATEŞ: Evet, bende. Ve hayır, çalmadım.","ŞEF ATEŞ: Evet, bende. Ve hayır, çalmadım.","CHEF ATES: Yes, I have it. And no, I didn't steal it.","CHEFKOCH ATES: Ja, ich habe sie. Und nein, gestohlen habe ich sie nicht.","CHEF ATES: Sí, la tengo. Y no, no la robé.","CHEF ATES : Oui, je l'ai. Et non, je ne l'ai pas volée."
+ŞEF ATEŞ: Babam bana verdi. O da Zeynep'ten almış.,ŞEF ATEŞ: Babam bana verdi. O da Zeynep'ten almış.,CHEF ATES: My father gave it to me. He had it from Zeynep.,CHEFKOCH ATES: Mein Vater gab sie mir. Er hatte sie von Zeynep.,CHEF ATES: Me la dio mi padre. Él la tuvo de Zeynep.,CHEF ATES : Mon père me l'a donnée. Il la tenait de Zeynep.
+BİBO: Baban kim?,BİBO: Baban kim?,BIBO: Who is your father?,BIBO: Wer ist dein Vater?,BIBO: ¿Quién es tu padre?,BIBO : Qui est ton père ?
+ŞEF ATEŞ: Demir usta.,ŞEF ATEŞ: Demir usta.,CHEF ATES: Master Demir.,CHEFKOCH ATES: Meister Demir.,CHEF ATES: El maestro Demir.,CHEF ATES : Maître Demir.
+DEMİR: Defteri ben parçaladım.,DEMİR: Defteri ben parçaladım.,DEMIR: I was the one who tore the notebook apart.,DEMIR: Ich habe das Heft zerrissen.,DEMIR: Fui yo quien desmembró el cuaderno.,DEMIR : C'est moi qui ai déchiré le carnet.
+BİBO: Neden?,BİBO: Neden?,BIBO: Why?,BIBO: Warum?,BIBO: ¿Por qué?,BIBO : Pourquoi ?
+DEMİR: Çünkü bir şirket onu satın almak istedi. Zeynep reddetti.,DEMİR: Çünkü bir şirket onu satın almak istedi. Zeynep reddetti.,DEMIR: Because a company wanted to buy it. Zeynep refused.,DEMIR: Weil eine Firma es kaufen wollte. Zeynep lehnte ab.,DEMIR: Porque una empresa quiso comprarlo. Zeynep se negó.,DEMIR : Parce qu'une société voulait l'acheter. Zeynep a refusé.
+DEMİR: Parçaladık ve kasabaya dağıttık. Kimse tek başına satamasın diye.,DEMİR: Parçaladık ve kasabaya dağıttık. Kimse tek başına satamasın diye.,"DEMIR: We tore it up and spread it around town, so no one could sell it alone.","DEMIR: Wir haben es zerrissen und im Ort verteilt, damit es niemand allein verkaufen kann.","DEMIR: Lo desmembramos y lo repartimos por el pueblo, para que nadie pudiera venderlo solo.","DEMIR : On l'a déchiré et distribué dans le village, pour que personne ne puisse le vendre seul."
+BİBO: Yani her sayfa bir kişide.,BİBO: Yani her sayfa bir kişide.,BIBO: So every page is with someone.,BIBO: Also hat jede Seite jemand.,BIBO: Así que cada página está con alguien.,BIBO : Donc chaque page est chez quelqu'un.
+DEMİR: Her sayfa bir SÖZDE. Sayfayı almak için sözü tutman gerek.,DEMİR: Her sayfa bir SÖZDE. Sayfayı almak için sözü tutman gerek.,DEMIR: Every page is a PROMISE. To get a page you must keep the promise.,DEMIR: Jede Seite ist ein VERSPRECHEN. Für eine Seite musst du es halten.,DEMIR: Cada página es una PROMESA. Para conseguirla hay que cumplirla.,"DEMIR : Chaque page est une PROMESSE. Pour l'obtenir, il faut la tenir."
+KOKO: Bu çocuk on beş dakikada benim on beş yılda göremediğimi gördü.,KOKO: Bu çocuk on beş dakikada benim on beş yılda göremediğimi gördü.,KOKO: That kid saw in fifteen minutes what I missed in fifteen years.,"KOKO: Das Kind hat in fünfzehn Minuten gesehen, was ich in fünfzehn Jahren übersah.",KOKO: Esa chica ha visto en quince minutos lo que yo no vi en quince años.,KOKO : Cette gamine a vu en quinze minutes ce que j'ai raté en quinze ans.
+KOKO: Bir günlük ekmeğimiz gitti.,KOKO: Bir günlük ekmeğimiz gitti.,KOKO: There goes a day's bread.,KOKO: Ein Tagesbrot ist dahin.,KOKO: Se nos ha ido el pan de un día.,KOKO : Voilà une journée de pain perdue.
+BİBO: Zararını karşılarım.,BİBO: Zararını karşılarım.,BIBO: I'll cover the loss.,BIBO: Ich komme für den Schaden auf.,BIBO: Yo cubro la pérdida.,BIBO : Je couvrirai la perte.
+KOKO: Karşılamazsın. Ortak olursun.,KOKO: Karşılamazsın. Ortak olursun.,KOKO: You won't cover it. You'll become a partner.,KOKO: Du kommst nicht dafür auf. Du wirst Partner.,KOKO: No la cubres. Te haces socio.,KOKO : Tu ne couvriras rien. Tu deviens associé.
+"KOKO: Fırın benim, un senin, emek Mayıs'ın. Üçe bölüşürüz.","KOKO: Fırın benim, un senin, emek Mayıs'ın. Üçe bölüşürüz.","KOKO: The oven's mine, the flour's yours, the labour is Mayis's. We split three ways.","KOKO: Der Ofen ist meiner, das Mehl deins, die Arbeit ist Mayis'. Wir teilen zu dritt.","KOKO: El horno es mío, la harina tuya, el trabajo de Mayis. Repartimos a tres.","KOKO : Le four est à moi, la farine à toi, le travail à Mayis. On partage en trois."
+MAYIS: Ben daha ilk günümdeyim!,MAYIS: Ben daha ilk günümdeyim!,MAYIS: It's only my first day!,MAYIS: Ich bin erst am ersten Tag!,MAYIS: ¡Si es mi primer día!,MAYIS : C'est seulement mon premier jour !
+KOKO: Öyleyse ilk günü iyi geçir.,KOKO: Öyleyse ilk günü iyi geçir.,KOKO: Then make the first day a good one.,KOKO: Dann mach den ersten Tag gut.,KOKO: Pues haz que sea un buen primer día.,KOKO : Alors fais-en une bonne première journée.
+KOKO: Bu maya kırk yaşında. Nine'n vermişti.,KOKO: Bu maya kırk yaşında. Nine'n vermişti.,KOKO: This starter is forty years old. Your grandmother gave it to me.,KOKO: Dieser Sauerteig ist vierzig Jahre alt. Deine Oma hat ihn mir gegeben.,KOKO: Esta masa madre tiene cuarenta años. Me la dio tu abuela.,KOKO : Ce levain a quarante ans. Ta grand-mère me l'a donné.
+BİBO: Kırk yıl nasıl yaşar bir maya?,BİBO: Kırk yıl nasıl yaşar bir maya?,BIBO: How does a starter live forty years?,BIBO: Wie überlebt ein Sauerteig vierzig Jahre?,BIBO: ¿Cómo vive cuarenta años una masa madre?,BIBO : Comment un levain vit-il quarante ans ?
+KOKO: Her gün beslersen yaşar. İnsan gibi.,KOKO: Her gün beslersen yaşar. İnsan gibi.,KOKO: It lives if you feed it every day. Like a person.,"KOKO: Er lebt, wenn du ihn täglich fütterst. Wie ein Mensch.",KOKO: Vive si la alimentas cada día. Como una persona.,KOKO : Il vit si tu le nourris chaque jour. Comme une personne.
+"MAYIS: Bibo abi, ilk ekmeğim çıktı!","MAYIS: Bibo abi, ilk ekmeğim çıktı!","MAYIS: Bibo, my first loaf is out!","MAYIS: Bibo, mein erstes Brot ist fertig!","MAYIS: ¡Bibo, ha salido mi primer pan!","MAYIS : Bibo, mon premier pain est sorti !"
+BİBO: Biraz yanmış.,BİBO: Biraz yanmış.,BIBO: It's a little burnt.,BIBO: Es ist etwas angebrannt.,BIBO: Está un poco quemado.,BIBO : Il est un peu brûlé.
+MAYIS: Yanmış tarafını ben yerim.,MAYIS: Yanmış tarafını ben yerim.,MAYIS: I'll eat the burnt side.,MAYIS: Die verbrannte Seite esse ich.,MAYIS: Yo me como la parte quemada.,MAYIS : Je mangerai le côté brûlé.
+"BİBO: 2, 5, 5, 3, 8, 1. Bir anahtar bu.","BİBO: 2, 5, 5, 3, 8, 1. Bir anahtar bu.","BIBO: 2, 5, 5, 3, 8, 1. That's a key.","BIBO: 2, 5, 5, 3, 8, 1. Das ist ein Schlüssel.","BIBO: 2, 5, 5, 3, 8, 1. Es una clave.","BIBO : 2, 5, 5, 3, 8, 1. C'est une clé."
+PIXEL: Belki sayfa numaraları?,PIXEL: Belki sayfa numaraları?,"PIXEL: Page numbers, maybe?",PIXEL: Vielleicht Seitenzahlen?,"PIXEL: ¿Números de página, quizá?","PIXEL : Des numéros de page, peut-être ?"
+MAYIS: Ya da harf sırası. Ama hangi kelimenin?,MAYIS: Ya da harf sırası. Ama hangi kelimenin?,MAYIS: Or letter positions. But of which word?,MAYIS: Oder Buchstabenstellen. Aber von welchem Wort?,MAYIS: O posiciones de letras. ¿Pero de qué palabra?,MAYIS : Ou des positions de lettres. Mais de quel mot ?
+"KOKO: Zeynep bir keresinde demişti ki: 'Bir tarifi saklamak, onu öldürmektir.'","KOKO: Zeynep bir keresinde demişti ki: 'Bir tarifi saklamak, onu öldürmektir.'",KOKO: Zeynep once said: 'To hide a recipe is to kill it.',"KOKO: Zeynep sagte einmal: 'Ein Rezept zu verstecken heisst, es zu töten.'",KOKO: Zeynep dijo una vez: 'Esconder una receta es matarla.',"KOKO : Zeynep a dit un jour : « Cacher une recette, c'est la tuer. »"
+BİBO: O zaman neden şifrelemiş?,BİBO: O zaman neden şifrelemiş?,BIBO: Then why did she encode it?,BIBO: Warum hat sie es dann verschlüsselt?,BIBO: ¿Entonces por qué la cifró?,BIBO : Alors pourquoi l'a-t-elle chiffrée ?
+MAYIS: Bütün gece uğraştım. Çözemedim.,MAYIS: Bütün gece uğraştım. Çözemedim.,MAYIS: I worked on it all night. I couldn't crack it.,MAYIS: Ich habe die ganze Nacht daran gesessen. Ich komme nicht drauf.,MAYIS: He estado toda la noche. No lo he descifrado.,MAYIS : J'y ai passé la nuit. Je n'y arrive pas.
+BİBO: Uyu biraz.,BİBO: Uyu biraz.,BIBO: Get some sleep.,BIBO: Schlaf ein bisschen.,BIBO: Duerme un poco.,BIBO : Dors un peu.
+MAYIS: Uyuyamam. İlk defa bir işin parçasıyım.,MAYIS: Uyuyamam. İlk defa bir işin parçasıyım.,MAYIS: I can't. For the first time I'm part of something.,MAYIS: Kann ich nicht. Zum ersten Mal gehöre ich zu etwas.,MAYIS: No puedo. Por primera vez formo parte de algo.,"MAYIS : Je ne peux pas. Pour la première fois, je fais partie de quelque chose."
+KOKO: Değirmenci fiyatı iki katına çıkardı.,KOKO: Değirmenci fiyatı iki katına çıkardı.,KOKO: The miller has doubled his price.,KOKO: Der Müller hat den Preis verdoppelt.,KOKO: El molinero ha duplicado el precio.,KOKO : Le meunier a doublé son prix.
+BİBO: Dede Tohum'un buğdayı var.,BİBO: Dede Tohum'un buğdayı var.,BIBO: Grandpa Seed has wheat.,BIBO: Opa Samen hat Weizen.,BIBO: El abuelo Semilla tiene trigo.,BIBO : Papy Graine a du blé.
+KOKO: O buğday ekmeklik değil ki.,KOKO: O buğday ekmeklik değil ki.,KOKO: That wheat isn't bread wheat.,KOKO: Das ist kein Brotweizen.,KOKO: Ese trigo no es panificable.,KOKO : Ce blé n'est pas un blé à pain.
+BİBO: Deneyelim.,BİBO: Deneyelim.,BIBO: Let's try it.,BIBO: Probieren wir es.,BIBO: Probemos.,BIBO : Essayons.
+MAYIS: Hamur tutmuyor... ama kokusu bambaşka.,MAYIS: Hamur tutmuyor... ama kokusu bambaşka.,MAYIS: The dough won't hold... but the smell is something else.,MAYIS: Der Teig hält nicht... aber der Duft ist etwas ganz anderes.,MAYIS: La masa no liga... pero el olor es otra cosa.,"MAYIS : La pâte ne tient pas... mais l'odeur, c'est autre chose."
+KOKO: Kırk yıldır bu kokuyu aramıştım.,KOKO: Kırk yıldır bu kokuyu aramıştım.,KOKO: I've been chasing that smell for forty years.,KOKO: Diesem Duft laufe ich seit vierzig Jahren nach.,KOKO: Llevo cuarenta años buscando ese olor.,KOKO : Je cherche cette odeur depuis quarante ans.
+MUHTAR: Fırının önünde kuyruk var. Kasabada böyle şey görülmedi.,MUHTAR: Fırının önünde kuyruk var. Kasabada böyle şey görülmedi.,HEADMAN: There's a queue outside the bakery. This town has never seen the like.,ORTSVORSTEHER: Vor der Backstube steht eine Schlange. So etwas gab es hier nie.,ALCALDE: Hay cola delante del horno. En este pueblo no se había visto.,MAIRE : Il y a la queue devant le fournil. On n'avait jamais vu ça ici.
+KOKO: Ekmek aynı ekmek. Değişen buğday.,KOKO: Ekmek aynı ekmek. Değişen buğday.,KOKO: Same bread. Different wheat.,KOKO: Dasselbe Brot. Anderer Weizen.,KOKO: El mismo pan. Otro trigo.,KOKO : Le même pain. Un autre blé.
+BİBO: Un çuvalının dibinden bir sayfa daha çıktı. 'sf. 7'.,BİBO: Un çuvalının dibinden bir sayfa daha çıktı. 'sf. 7'.,BIBO: Another page came out of the bottom of the flour sack. 'p. 7'.,BIBO: Aus dem Mehlsack kam noch eine Seite. 'S. 7'.,BIBO: Del fondo del saco de harina salió otra página. 'pág. 7'.,BIBO : Encore une page au fond du sac de farine. « p. 7 ».
+MAYIS: Bu şifresiz! Okunuyor!,MAYIS: Bu şifresiz! Okunuyor!,MAYIS: This one isn't coded! You can read it!,MAYIS: Die ist nicht verschlüsselt! Man kann sie lesen!,MAYIS: ¡Esta no está cifrada! ¡Se lee!,MAYIS : Celle-ci n'est pas chiffrée ! On peut la lire !
+BİBO: 'Yanık tarafını sen ye. Müşteriye güzelini ver.',BİBO: 'Yanık tarafını sen ye. Müşteriye güzelini ver.',BIBO: 'Eat the burnt side yourself. Give the customer the good one.',BIBO: 'Iss die verbrannte Seite selbst. Gib dem Kunden die gute.',BIBO: 'Cómete tú la parte quemada. Dale al cliente la buena.',BIBO : « Mange le côté brûlé toi-même. Donne le bon au client. »
+MAYIS: ...Bunu ben dün söylemiştim.,MAYIS: ...Bunu ben dün söylemiştim.,MAYIS: ...I said that yesterday.,MAYIS: ...Das habe ich gestern gesagt.,MAYIS: ...Eso lo dije yo ayer.,MAYIS : ...C'est ce que j'ai dit hier.
+"KOKO: Bibo, bu defter tarif defteri değil.","KOKO: Bibo, bu defter tarif defteri değil.","KOKO: Bibo, this isn't a recipe book.","KOKO: Bibo, das ist kein Rezeptbuch.","KOKO: Bibo, esto no es un recetario.","KOKO : Bibo, ce n'est pas un livre de recettes."
+BİBO: Ya ne?,BİBO: Ya ne?,BIBO: Then what is it?,BIBO: Was denn dann?,BIBO: ¿Y qué es?,"BIBO : Qu'est-ce que c'est, alors ?"
+KOKO: Bilmiyorum. Ama tariflerden fazlası var içinde.,KOKO: Bilmiyorum. Ama tariflerden fazlası var içinde.,KOKO: I don't know. But there's more than recipes in it.,KOKO: Ich weiss es nicht. Aber da steht mehr drin als Rezepte.,KOKO: No lo sé. Pero hay más que recetas ahí dentro.,KOKO : Je ne sais pas. Mais il y a plus que des recettes dedans.
+MAYIS: Nine'niz beni tanımıyordu ki. Nasıl benim sözümü yazmış?,MAYIS: Nine'niz beni tanımıyordu ki. Nasıl benim sözümü yazmış?,MAYIS: Your grandmother never knew me. How did she write down my words?,MAYIS: Deine Oma kannte mich gar nicht. Wie kann sie meine Worte aufgeschrieben haben?,MAYIS: Tu abuela no me conocía. ¿Cómo escribió mis palabras?,MAYIS : Ta grand-mère ne me connaissait pas. Comment a-t-elle écrit mes mots ?
+BİBO: Yazmamış. Aynı şeyi öğrenen herkes aynı sözü söylüyor.,BİBO: Yazmamış. Aynı şeyi öğrenen herkes aynı sözü söylüyor.,BIBO: She didn't. Everyone who learns the same thing says the same words.,"BIBO: Hat sie nicht. Wer dasselbe lernt, sagt dieselben Worte.",BIBO: No lo hizo. Quien aprende lo mismo dice las mismas palabras.,BIBO : Elle ne l'a pas fait. Qui apprend la même chose dit les mêmes mots.
+KOKO: Fırın yeniden yandı. Bu sefer daha iyi çekiyor.,KOKO: Fırın yeniden yandı. Bu sefer daha iyi çekiyor.,KOKO: The oven's lit again. It draws better this time.,KOKO: Der Ofen brennt wieder. Diesmal zieht er besser.,KOKO: El horno está encendido otra vez. Tira mejor.,KOKO : Le four est rallumé. Il tire mieux cette fois.
+BİBO: Duvarı açtığımız için mi?,BİBO: Duvarı açtığımız için mi?,BIBO: Because we opened the wall?,BIBO: Weil wir die Wand geöffnet haben?,BIBO: ¿Porque abrimos la pared?,BIBO : Parce qu'on a ouvert le mur ?
+KOKO: Hava akımı. Bazen bir şeyi açmak gerekiyor.,KOKO: Hava akımı. Bazen bir şeyi açmak gerekiyor.,KOKO: Airflow. Sometimes you have to open something up.,KOKO: Luftzug. Manchmal muss man etwas öffnen.,KOKO: Corriente de aire. A veces hay que abrir algo.,KOKO : Le tirage. Parfois il faut ouvrir quelque chose.
+PIXEL: Karşıya birisi taşınıyor. Kocaman bir ızgara indirdiler.,PIXEL: Karşıya birisi taşınıyor. Kocaman bir ızgara indirdiler.,PIXEL: Someone's moving in across the way. They unloaded a huge grill.,PIXEL: Gegenüber zieht jemand ein. Sie haben einen riesigen Grill abgeladen.,PIXEL: Alguien se muda enfrente. Han descargado una parrilla enorme.,PIXEL : Quelqu'un emménage en face. Ils ont déchargé un gril énorme.
+KOKO: Eyvah.,KOKO: Eyvah.,KOKO: Oh no.,KOKO: Oje.,"KOKO: Ay, no.",KOKO : Aïe.
+KOKO: Şef Ateş geldi.,KOKO: Şef Ateş geldi.,KOKO: Chef Ates has arrived.,KOKO: Chefkoch Ates ist da.,KOKO: Ha llegado el chef Ates.,KOKO : Le chef Ates est arrivé.
+ŞEF ATEŞ: On yıl büyük şehirde çalıştım. Burada üç ayda kral olurum.,ŞEF ATEŞ: On yıl büyük şehirde çalıştım. Burada üç ayda kral olurum.,CHEF ATES: I worked ten years in the big city. I'll be king here in three months.,CHEFKOCH ATES: Zehn Jahre Grossstadt. Hier bin ich in drei Monaten König.,CHEF ATES: Trabajé diez años en la gran ciudad. Aquí seré rey en tres meses.,CHEF ATES : Dix ans en grande ville. Ici je serai roi en trois mois.
+BİBO: Hoş geldiniz demeye gelmiştim.,BİBO: Hoş geldiniz demeye gelmiştim.,BIBO: I only came to say welcome.,BIBO: Ich wollte nur willkommen sagen.,BIBO: Solo venía a darle la bienvenida.,BIBO : Je venais juste vous souhaiter la bienvenue.
+ŞEF ATEŞ: Ben rakibime hoş geldin demem.,ŞEF ATEŞ: Ben rakibime hoş geldin demem.,CHEF ATES: I don't welcome my rivals.,CHEFKOCH ATES: Konkurrenten heisse ich nicht willkommen.,CHEF ATES: Yo no doy la bienvenida a mis rivales.,CHEF ATES : Je ne souhaite pas la bienvenue à mes rivaux.
+"MAYIS: Bibo abi, bizim kuyruk karşıya geçti.","MAYIS: Bibo abi, bizim kuyruk karşıya geçti.","MAYIS: Bibo, our queue has gone across the street.","MAYIS: Bibo, unsere Schlange ist rübergegangen.","MAYIS: Bibo, nuestra cola se ha pasado enfrente.","MAYIS : Bibo, notre file est passée en face."
+KOKO: Et kokusu ekmek kokusunu bastırır. Bu kadar basit.,KOKO: Et kokusu ekmek kokusunu bastırır. Bu kadar basit.,KOKO: The smell of meat drowns out bread. It's that simple.,KOKO: Fleischduft übertönt Brotduft. So einfach ist das.,KOKO: El olor a carne tapa el del pan. Así de simple.,KOKO : L'odeur de viande couvre celle du pain. C'est aussi simple.
+BİBO: Arkaya bir ızgara kurabilir miyiz?,BİBO: Arkaya bir ızgara kurabilir miyiz?,BIBO: Could we set up a grill out back?,BIBO: Können wir hinten einen Grill aufstellen?,BIBO: ¿Podemos montar una parrilla detrás?,BIBO : On peut monter un gril derrière ?
+KOKO: Kurabiliriz. Ama onun gibi yaparsak onun kopyası oluruz.,KOKO: Kurabiliriz. Ama onun gibi yaparsak onun kopyası oluruz.,"KOKO: We could. But if we do it his way, we're just his copy.","KOKO: Können wir. Aber wenn wir es wie er machen, sind wir nur seine Kopie.","KOKO: Podemos. Pero si lo hacemos como él, seremos su copia.","KOKO : On peut. Mais si on fait comme lui, on n'est que sa copie."
+DEDE TOHUM: Meşe kömürü ver diyorlar. Ben asma çubuğu yakarım.,DEDE TOHUM: Meşe kömürü ver diyorlar. Ben asma çubuğu yakarım.,GRANDPA SEED: They all say use oak charcoal. I burn vine cuttings.,OPA SAMEN: Alle sagen Eichenkohle. Ich verbrenne Rebholz.,ABUELO SEMILLA: Todos dicen carbón de roble. Yo quemo sarmientos.,PAPY GRAINE : Tout le monde dit charbon de chêne. Moi je brûle des sarments.
+BİBO: Fark eder mi?,BİBO: Fark eder mi?,BIBO: Does it make a difference?,BIBO: Macht das einen Unterschied?,BIBO: ¿Se nota la diferencia?,BIBO : Ça change quelque chose ?
+DEDE TOHUM: Bir dene de gör.,DEDE TOHUM: Bir dene de gör.,GRANDPA SEED: Try it and see.,OPA SAMEN: Probier es und sieh selbst.,ABUELO SEMILLA: Pruébalo y verás.,"PAPY GRAINE : Essaie, tu verras."
+MAYIS: Kömürden başka bir koku geliyor!,MAYIS: Kömürden başka bir koku geliyor!,MAYIS: The coals smell completely different!,MAYIS: Die Kohlen riechen völlig anders!,MAYIS: ¡Las brasas huelen distinto!,MAYIS : Les braises sentent tout autre chose !
+NİNE: Bu kokuyu biliyorum. Zeynep pazar sabahları böyle yakardı.,NİNE: Bu kokuyu biliyorum. Zeynep pazar sabahları böyle yakardı.,GRANNY: I know that smell. Zeynep burned it that way on Sunday mornings.,OMA: Diesen Duft kenne ich. So hat Zeynep sonntagmorgens gefeuert.,ABUELA: Conozco ese olor. Zeynep lo quemaba así los domingos por la mañana.,MAMIE : Je connais cette odeur. Zeynep faisait ça le dimanche matin.
+ŞEF ATEŞ: Ne yakıyorsunuz siz?,ŞEF ATEŞ: Ne yakıyorsunuz siz?,CHEF ATES: What are you burning over there?,CHEFKOCH ATES: Was verbrennt ihr da?,CHEF ATES: ¿Qué estáis quemando?,CHEF ATES : Qu'est-ce que vous brûlez ?
+BİBO: Asma çubuğu.,BİBO: Asma çubuğu.,BIBO: Vine cuttings.,BIBO: Rebholz.,BIBO: Sarmientos.,BIBO : Des sarments.
+ŞEF ATEŞ: ...Bunu büyük şehirde bin liraya satıyorlar.,ŞEF ATEŞ: ...Bunu büyük şehirde bin liraya satıyorlar.,CHEF ATES: ...In the big city they sell this for a thousand.,CHEFKOCH ATES: ...In der Grossstadt verkaufen sie das für tausend.,CHEF ATES: ...En la gran ciudad esto lo venden por mil.,"CHEF ATES : ...En grande ville, ils vendent ça mille."
+ŞEF ATEŞ: Tarifini satın alayım.,ŞEF ATEŞ: Tarifini satın alayım.,CHEF ATES: Let me buy the recipe from you.,CHEFKOCH ATES: Lass mich das Rezept kaufen.,CHEF ATES: Déjame comprarte la receta.,CHEF ATES : Laisse-moi t'acheter la recette.
+BİBO: Tarif değil ki bu. Sadece asma çubuğu.,BİBO: Tarif değil ki bu. Sadece asma çubuğu.,BIBO: It isn't a recipe. It's just vine cuttings.,BIBO: Das ist kein Rezept. Das ist nur Rebholz.,BIBO: No es una receta. Son sarmientos y ya.,BIBO : Ce n'est pas une recette. Ce sont juste des sarments.
+ŞEF ATEŞ: Her şeyin bir fiyatı vardır.,ŞEF ATEŞ: Her şeyin bir fiyatı vardır.,CHEF ATES: Everything has a price.,CHEFKOCH ATES: Alles hat seinen Preis.,CHEF ATES: Todo tiene un precio.,CHEF ATES : Tout a un prix.
+BİBO: Olmayanı da vardır.,BİBO: Olmayanı da vardır.,BIBO: Some things don't.,BIBO: Manches nicht.,BIBO: Algunas cosas no.,BIBO : Certaines choses non.
+PIXEL: KARŞIDA YANGIN VAR!,PIXEL: KARŞIDA YANGIN VAR!,PIXEL: FIRE ACROSS THE STREET!,PIXEL: GEGENÜBER BRENNT ES!,PIXEL: ¡FUEGO ENFRENTE!,"PIXEL : AU FEU, EN FACE !"
+KOKO: Su! Herkes su taşısın!,KOKO: Su! Herkes su taşısın!,KOKO: Water! Everybody fetch water!,KOKO: Wasser! Alle Wasser holen!,KOKO: ¡Agua! ¡Todos a por agua!,KOKO : De l'eau ! Tout le monde à l'eau !
+"BİBO: Şef, iyi misiniz?","BİBO: Şef, iyi misiniz?","BIBO: Chef, are you all right?","BIBO: Chef, sind Sie in Ordnung?","BIBO: Chef, ¿está bien?","BIBO : Chef, ça va ?"
+ŞEF ATEŞ: Dükkânım... on yıllık birikimim...,ŞEF ATEŞ: Dükkânım... on yıllık birikimim...,CHEF ATES: My place... ten years of savings...,CHEFKOCH ATES: Mein Laden... zehn Jahre Ersparnisse...,CHEF ATES: Mi local... diez años de ahorros...,CHEF ATES : Ma boutique... dix ans d'économies...
+BİBO: Bu gece bizde kalırsınız.,BİBO: Bu gece bizde kalırsınız.,BIBO: You'll stay with us tonight.,BIBO: Heute Nacht bleiben Sie bei uns.,BIBO: Esta noche se queda con nosotros.,"BIBO : Ce soir, vous restez chez nous."
+ŞEF ATEŞ: Neden yardım ettiniz? Ben size hoş geldin bile demedim.,ŞEF ATEŞ: Neden yardım ettiniz? Ben size hoş geldin bile demedim.,CHEF ATES: Why did you help? I didn't even welcome you.,CHEFKOCH ATES: Warum habt ihr geholfen? Ich habe euch nicht mal begrüsst.,CHEF ATES: ¿Por qué ayudasteis? Ni siquiera os di la bienvenida.,CHEF ATES : Pourquoi m'avoir aidé ? Je ne vous ai même pas salués.
+KOKO: Bu kasabada komşu yanarken kimse ekmek yemez.,KOKO: Bu kasabada komşu yanarken kimse ekmek yemez.,KOKO: In this town nobody eats bread while a neighbour burns.,"KOKO: Hier isst niemand Brot, während der Nachbar brennt.",KOKO: En este pueblo nadie come pan mientras arde un vecino.,"KOKO : Ici, personne ne mange de pain pendant qu'un voisin brûle."
+ŞEF ATEŞ: Enkazda bunlar vardı. Benim değiller.,ŞEF ATEŞ: Enkazda bunlar vardı. Benim değiller.,CHEF ATES: These were in the rubble. They aren't mine.,CHEFKOCH ATES: Die lagen im Schutt. Sie gehören mir nicht.,CHEF ATES: Estas estaban entre los escombros. No son mías.,CHEF ATES : C'était dans les décombres. Ce n'est pas à moi.
+BİBO: Bunlar... nine'min sayfaları! Kenarları yanmış.,BİBO: Bunlar... nine'min sayfaları! Kenarları yanmış.,BIBO: These are... my grandmother's pages! The edges are scorched.,BIBO: Das sind... Omas Seiten! Die Ränder sind verkohlt.,BIBO: Estas son... ¡las páginas de mi abuela! Con los bordes quemados.,BIBO : Ce sont... les pages de ma grand-mère ! Les bords sont brûlés.
+ŞEF ATEŞ: Dükkânı satın aldığımda tavan arasındaydılar.,ŞEF ATEŞ: Dükkânı satın aldığımda tavan arasındaydılar.,CHEF ATES: They were in the attic when I bought the place.,"CHEFKOCH ATES: Sie lagen auf dem Dachboden, als ich den Laden kaufte.",CHEF ATES: Estaban en el desván cuando compré el local.,CHEF ATES : Elles étaient au grenier quand j'ai acheté la boutique.
+"MAYIS: sf. 9, 11, 12, 15. Yanık ama okunuyor.","MAYIS: sf. 9, 11, 12, 15. Yanık ama okunuyor.","MAYIS: p. 9, 11, 12, 15. Burnt, but legible.","MAYIS: S. 9, 11, 12, 15. Verbrannt, aber lesbar.","MAYIS: pág. 9, 11, 12, 15. Quemadas pero legibles.","MAYIS : p. 9, 11, 12, 15. Brûlées mais lisibles."
+BİBO: Onlar da şifreli.,BİBO: Onlar da şifreli.,BIBO: They're coded too.,BIBO: Auch die sind verschlüsselt.,BIBO: También están cifradas.,BIBO : Elles sont chiffrées aussi.
+ŞEF ATEŞ: Gidecek yerim yok. Izgaranızın başına geçebilir miyim?,ŞEF ATEŞ: Gidecek yerim yok. Izgaranızın başına geçebilir miyim?,CHEF ATES: I have nowhere to go. May I take your grill?,CHEFKOCH ATES: Ich habe keinen Ort. Darf ich an euren Grill?,CHEF ATES: No tengo adónde ir. ¿Puedo ponerme a vuestra parrilla?,CHEF ATES : Je n'ai nulle part où aller. Je peux prendre votre gril ?
+KOKO: Ortaklık dörde bölünür o zaman.,KOKO: Ortaklık dörde bölünür o zaman.,KOKO: Then the partnership splits four ways.,KOKO: Dann teilen wir zu viert.,KOKO: Entonces la sociedad se reparte a cuatro.,KOKO : Alors l'association se partage en quatre.
+ŞEF ATEŞ: Ben pay istemiyorum. Sadece ateş istiyorum.,ŞEF ATEŞ: Ben pay istemiyorum. Sadece ateş istiyorum.,CHEF ATES: I don't want a share. I want the fire.,CHEFKOCH ATES: Ich will keinen Anteil. Ich will das Feuer.,CHEF ATES: No quiero parte. Quiero el fuego.,CHEF ATES : Je ne veux pas de part. Je veux le feu.
+ŞEF ATEŞ: Sen etin suyunu kaçırıyorsun.,ŞEF ATEŞ: Sen etin suyunu kaçırıyorsun.,CHEF ATES: You're losing the juices from the meat.,CHEFKOCH ATES: Du verlierst den Saft aus dem Fleisch.,CHEF ATES: Estás perdiendo el jugo de la carne.,CHEF ATES : Tu perds le jus de la viande.
+KOKO: Sen hamurun havasını kaçırıyorsun.,KOKO: Sen hamurun havasını kaçırıyorsun.,KOKO: You're knocking the air out of the dough.,KOKO: Du treibst die Luft aus dem Teig.,KOKO: Tú le quitas el aire a la masa.,KOKO : Tu chasses l'air de la pâte.
+MAYIS: İkiniz de haklısınız ve ikiniz de sinir bozucusunuz.,MAYIS: İkiniz de haklısınız ve ikiniz de sinir bozucusunuz.,MAYIS: You're both right and you're both insufferable.,MAYIS: Ihr habt beide recht und seid beide unausstehlich.,MAYIS: Los dos tenéis razón y los dos sois insoportables.,MAYIS : Vous avez raison tous les deux et vous êtes insupportables tous les deux.
+"ŞEF ATEŞ: Nine'nizin marinesini denedim. Sirke yok, nar ekşisi yok.","ŞEF ATEŞ: Nine'nizin marinesini denedim. Sirke yok, nar ekşisi yok.","CHEF ATES: I tried your grandmother's marinade. No vinegar, no pomegranate molasses.","CHEFKOCH ATES: Ich habe die Marinade deiner Oma probiert. Kein Essig, kein Granatapfelsirup.","CHEF ATES: Probé el adobo de tu abuela. Sin vinagre, sin melaza de granada.","CHEF ATES : J'ai goûté la marinade de ta grand-mère. Ni vinaigre, ni mélasse de grenade."
+BİBO: Ne var peki?,BİBO: Ne var peki?,BIBO: What's in it then?,BIBO: Was ist dann drin?,BIBO: ¿Y qué lleva?,"BIBO : Qu'est-ce qu'il y a dedans, alors ?"
+ŞEF ATEŞ: Sabır. Sadece sabır.,ŞEF ATEŞ: Sabır. Sadece sabır.,CHEF ATES: Patience. Only patience.,CHEFKOCH ATES: Geduld. Nur Geduld.,CHEF ATES: Paciencia. Solo paciencia.,CHEF ATES : De la patience. Rien que de la patience.
+PIXEL: Şef'e bir mektup var. Eski restoranından.,PIXEL: Şef'e bir mektup var. Eski restoranından.,PIXEL: There's a letter for the chef. From his old restaurant.,PIXEL: Ein Brief für den Chef. Von seinem alten Restaurant.,PIXEL: Hay una carta para el chef. De su antiguo restaurante.,PIXEL : Une lettre pour le chef. De son ancien restaurant.
+ŞEF ATEŞ: Geri çağırıyorlar. Baş şef olarak.,ŞEF ATEŞ: Geri çağırıyorlar. Baş şef olarak.,CHEF ATES: They want me back. As head chef.,CHEFKOCH ATES: Sie wollen mich zurück. Als Küchenchef.,CHEF ATES: Me quieren de vuelta. Como jefe de cocina.,CHEF ATES : Ils me rappellent. Comme chef de cuisine.
+BİBO: Gitmelisiniz. Böyle bir teklif ikinci kez gelmez.,BİBO: Gitmelisiniz. Böyle bir teklif ikinci kez gelmez.,BIBO: You should go. An offer like that doesn't come twice.,BIBO: Sie sollten gehen. So ein Angebot kommt kein zweites Mal.,BIBO: Debería ir. Una oferta así no se repite.,BIBO : Vous devriez y aller. Une telle offre ne revient pas.
+ŞEF ATEŞ: Gelmez. Ama burada bir şey öğreniyorum ve o da ikinci kez gelmez.,ŞEF ATEŞ: Gelmez. Ama burada bir şey öğreniyorum ve o da ikinci kez gelmez.,"CHEF ATES: It doesn't. But I'm learning something here, and that doesn't come twice either.","CHEFKOCH ATES: Nein. Aber ich lerne hier etwas, und auch das kommt kein zweites Mal.","CHEF ATES: No se repite. Pero aquí aprendo algo, y eso tampoco se repite.","CHEF ATES : Non. Mais j'apprends quelque chose ici, et ça non plus ne revient pas."
+"ŞEF ATEŞ: Yazdım: 'Teşekkür ederim, ben kendi ateşimi buldum.'","ŞEF ATEŞ: Yazdım: 'Teşekkür ederim, ben kendi ateşimi buldum.'","CHEF ATES: I wrote back: 'Thank you, I have found my own fire.'","CHEFKOCH ATES: Ich habe geschrieben: 'Danke, ich habe mein eigenes Feuer gefunden.'","CHEF ATES: Contesté: 'Gracias, he encontrado mi propio fuego.'","CHEF ATES : J'ai répondu : « Merci, j'ai trouvé mon propre feu. »"
+MAYIS: Bu bir tarif gibi konuştunuz.,MAYIS: Bu bir tarif gibi konuştunuz.,MAYIS: You just talked like a recipe.,MAYIS: Das klang wie ein Rezept.,MAYIS: Ha hablado como una receta.,MAYIS : Vous avez parlé comme une recette.
+ŞEF ATEŞ: Sus da kömürü çevir.,ŞEF ATEŞ: Sus da kömürü çevir.,CHEF ATES: Be quiet and turn the coals.,CHEFKOCH ATES: Sei still und wende die Kohlen.,CHEF ATES: Calla y dale la vuelta a las brasas.,CHEF ATES : Tais-toi et retourne les braises.
+BİBO: Elimizde on bir sayfa var. Yedisi şifreli.,BİBO: Elimizde on bir sayfa var. Yedisi şifreli.,BIBO: We have eleven pages. Seven of them coded.,BIBO: Wir haben elf Seiten. Sieben davon verschlüsselt.,BIBO: Tenemos once páginas. Siete cifradas.,BIBO : On a onze pages. Sept sont chiffrées.
+MAYIS: Anahtar hâlâ yok.,MAYIS: Anahtar hâlâ yok.,MAYIS: Still no key.,MAYIS: Immer noch kein Schlüssel.,MAYIS: Todavía sin clave.,MAYIS : Toujours pas de clé.
+PIXEL: Limana bir gemi yanaştı. Kaptan seni soruyormuş.,PIXEL: Limana bir gemi yanaştı. Kaptan seni soruyormuş.,PIXEL: A ship has docked. The captain is asking for you.,PIXEL: Ein Schiff hat angelegt. Der Kapitän fragt nach dir.,PIXEL: Ha atracado un barco. El capitán pregunta por ti.,PIXEL : Un navire a accosté. Le capitaine te demande.
+BİBO: Beni mi? Ben hayatımda denize gitmedim.,BİBO: Beni mi? Ben hayatımda denize gitmedim.,BIBO: Me? I've never been to sea in my life.,BIBO: Mich? Ich war nie auf See.,BIBO: ¿A mí? Nunca he ido al mar.,BIBO : Moi ? Je n'ai jamais pris la mer.
+PIXEL: Kaptan öyle demiyor.,PIXEL: Kaptan öyle demiyor.,PIXEL: That's not what the captain says.,PIXEL: Der Kapitän sagt etwas anderes.,PIXEL: El capitán dice otra cosa.,PIXEL : Ce n'est pas ce que dit le capitaine.
+KAPTAN DENİZ: Zeynep'in torunu sen misin?,KAPTAN DENİZ: Zeynep'in torunu sen misin?,CAPTAIN DENIZ: Are you Zeynep's grandchild?,KAPITÄN DENIZ: Bist du Zeyneps Enkelkind?,CAPITÁN DENIZ: ¿Eres el nieto de Zeynep?,CAPITAINE DENIZ : Tu es le petit-enfant de Zeynep ?
+BİBO: Nine'mi herkes tanıyor galiba.,BİBO: Nine'mi herkes tanıyor galiba.,BIBO: Everyone seems to have known my grandmother.,BIBO: Anscheinend kannte jeder meine Oma.,BIBO: Parece que todos conocían a mi abuela.,BIBO : Tout le monde semble avoir connu ma grand-mère.
+KAPTAN DENİZ: Herkes değil. Ben onunla üç kez denize açıldım.,KAPTAN DENİZ: Herkes değil. Ben onunla üç kez denize açıldım.,CAPTAIN DENIZ: Not everyone. I put to sea with her three times.,KAPITÄN DENIZ: Nicht jeder. Ich bin dreimal mit ihr rausgefahren.,CAPITÁN DENIZ: No todos. Yo me hice a la mar con ella tres veces.,CAPITAINE DENIZ : Pas tout le monde. J'ai pris la mer trois fois avec elle.
+BİBO: Nine'm kasabadan hiç çıkmadı ki.,BİBO: Nine'm kasabadan hiç çıkmadı ki.,BIBO: My grandmother never left this town.,BIBO: Meine Oma hat den Ort nie verlassen.,BIBO: Mi abuela nunca salió del pueblo.,BIBO : Ma grand-mère n'a jamais quitté le village.
+KAPTAN DENİZ: Sana öyle demiş. Bana da 'torunuma söyleme' demişti.,KAPTAN DENİZ: Sana öyle demiş. Bana da 'torunuma söyleme' demişti.,CAPTAIN DENIZ: That's what she told you. She told me 'don't tell my grandchild'.,KAPITÄN DENIZ: Das hat sie dir gesagt. Mir sagte sie: 'Sag es meinem Enkelkind nicht.',CAPITÁN DENIZ: Eso te dijo. A mí me dijo 'no se lo cuentes a mi nieto'.,CAPITAINE DENIZ : C'est ce qu'elle t'a dit. À moi elle a dit « ne le dis pas à mon petit-enfant ».
+KAPTAN DENİZ: Bu sandığı otuz yıldır taşıyorum. Onundu.,KAPTAN DENİZ: Bu sandığı otuz yıldır taşıyorum. Onundu.,CAPTAIN DENIZ: I've carried this crate for thirty years. It was hers.,KAPITÄN DENIZ: Diese Kiste trage ich seit dreissig Jahren. Sie war ihre.,CAPITÁN DENIZ: Llevo treinta años cargando este baúl. Era suyo.,CAPITAINE DENIZ : Je transporte cette caisse depuis trente ans. Elle était à elle.
+BİBO: Neden şimdi getirdiniz?,BİBO: Neden şimdi getirdiniz?,BIBO: Why bring it now?,BIBO: Warum jetzt?,BIBO: ¿Por qué lo trae ahora?,BIBO : Pourquoi maintenant ?
+KAPTAN DENİZ: 'Dükkânı açtığında getir' demişti.,KAPTAN DENİZ: 'Dükkânı açtığında getir' demişti.,CAPTAIN DENIZ: She said 'bring it when the shop opens'.,"KAPITÄN DENIZ: Sie sagte: 'Bring sie, wenn der Laden öffnet.'",CAPITÁN DENIZ: Dijo: 'Tráelo cuando abra la tienda'.,CAPITAINE DENIZ : Elle a dit : « Apporte-la quand la boutique ouvrira. »
+BİBO: Baharatlar... hiç görmediğim baharatlar.,BİBO: Baharatlar... hiç görmediğim baharatlar.,BIBO: Spices... spices I've never seen.,BIBO: Gewürze... die ich nie gesehen habe.,BIBO: Especias... especias que nunca he visto.,BIBO : Des épices... que je n'ai jamais vues.
+MAYIS: Ve bir defter kapağı! Ama içi boş.,MAYIS: Ve bir defter kapağı! Ama içi boş.,MAYIS: And a notebook cover! But it's empty.,MAYIS: Und ein Heftdeckel! Aber leer.,MAYIS: ¡Y una tapa de cuaderno! Pero está vacía.,MAYIS : Et une couverture de carnet ! Mais elle est vide.
+BİBO: Demek defterin kapağı buradaymış.,BİBO: Demek defterin kapağı buradaymış.,BIBO: So the cover was here all along.,BIBO: Der Deckel war also hier.,BIBO: Así que la tapa estaba aquí.,BIBO : La couverture était donc ici.
+"KOKO: Kapak var, sayfalar dağınık. Bu tesadüf olamaz.","KOKO: Kapak var, sayfalar dağınık. Bu tesadüf olamaz.","KOKO: A cover here, pages scattered. That's no coincidence.","KOKO: Deckel hier, Seiten verstreut. Das ist kein Zufall.","KOKO: La tapa aquí, las páginas dispersas. No es casualidad.","KOKO : La couverture ici, les pages éparpillées. Ce n'est pas un hasard."
+KAPTAN DENİZ: Bu balığı doğuda böyle keserler.,KAPTAN DENİZ: Bu balığı doğuda böyle keserler.,CAPTAIN DENIZ: In the east they cut this fish like so.,KAPITÄN DENIZ: Im Osten schneidet man diesen Fisch so.,CAPITÁN DENIZ: En oriente este pescado se corta así.,"CAPITAINE DENIZ : En Orient, on coupe ce poisson ainsi."
+ŞEF ATEŞ: Ben on yıl büyük şehirde bunu öğrenemedim.,ŞEF ATEŞ: Ben on yıl büyük şehirde bunu öğrenemedim.,CHEF ATES: Ten years in the big city and I never learned that.,CHEFKOCH ATES: Zehn Jahre Grossstadt und das habe ich nie gelernt.,CHEF ATES: Diez años en la gran ciudad y no aprendí eso.,CHEF ATES : Dix ans en grande ville et je n'ai jamais appris ça.
+KAPTAN DENİZ: Pirinci yıkamayacaksın. Nişastası tutkaldır.,KAPTAN DENİZ: Pirinci yıkamayacaksın. Nişastası tutkaldır.,CAPTAIN DENIZ: Don't wash the rice. Its starch is the glue.,KAPITÄN DENIZ: Wasch den Reis nicht. Die Stärke ist der Kleber.,CAPITÁN DENIZ: No laves el arroz. Su almidón es el pegamento.,"CAPITAINE DENIZ : Ne lave pas le riz. Son amidon, c'est la colle."
+MAYIS: Ama annem hep yıkardı.,MAYIS: Ama annem hep yıkardı.,MAYIS: But my mother always washed it.,MAYIS: Aber meine Mutter hat ihn immer gewaschen.,MAYIS: Pero mi madre siempre lo lavaba.,MAYIS : Mais ma mère le lavait toujours.
+KAPTAN DENİZ: Annen pilav yapıyordu. Biz top yapıyoruz.,KAPTAN DENİZ: Annen pilav yapıyordu. Biz top yapıyoruz.,CAPTAIN DENIZ: Your mother was making pilaf. We're making parcels.,KAPITÄN DENIZ: Deine Mutter machte Pilaw. Wir machen Röllchen.,CAPITÁN DENIZ: Tu madre hacía arroz pilaf. Nosotros hacemos bocados.,"CAPITAINE DENIZ : Ta mère faisait du pilaf. Nous, on fait des bouchées."
+MUHTAR: Bu ne şimdi? Çiğ balık mı?,MUHTAR: Bu ne şimdi? Çiğ balık mı?,HEADMAN: What's this now? Raw fish?,ORTSVORSTEHER: Was soll das? Roher Fisch?,ALCALDE: ¿Y esto qué es? ¿Pescado crudo?,"MAIRE : C'est quoi, ça ? Du poisson cru ?"
+BİBO: Bir tadın.,BİBO: Bir tadın.,BIBO: Just taste it.,BIBO: Probier mal.,BIBO: Pruébelo.,BIBO : Goûtez donc.
+MUHTAR: ...Bunu kasabaya nasıl anlatacağız?,MUHTAR: ...Bunu kasabaya nasıl anlatacağız?,HEADMAN: ...How on earth do we explain this to the town?,ORTSVORSTEHER: ...Wie erklären wir das dem Ort?,ALCALDE: ...¿Y cómo le explicamos esto al pueblo?,MAIRE : ...Comment on explique ça au village ?
+NİNE: Millet 'Bibo çiğ balık satıyor' diye konuşuyor.,NİNE: Millet 'Bibo çiğ balık satıyor' diye konuşuyor.,GRANNY: Folk are saying 'Bibo is selling raw fish'.,OMA: Die Leute reden: 'Bibo verkauft rohen Fisch'.,ABUELA: La gente dice que 'Bibo vende pescado crudo'.,MAMIE : Les gens disent que « Bibo vend du poisson cru ».
+BİBO: Ne yapayım?,BİBO: Ne yapayım?,BIBO: What should I do?,BIBO: Was soll ich tun?,BIBO: ¿Qué hago?,BIBO : Qu'est-ce que je fais ?
+NİNE: Bedava dağıt. Korku ancak tadılınca geçer.,NİNE: Bedava dağıt. Korku ancak tadılınca geçer.,GRANNY: Give it away. Fear only passes once it's tasted.,OMA: Verteil es umsonst. Angst vergeht erst beim Probieren.,ABUELA: Regálalo. El miedo solo se va probándolo.,MAMIE : Distribue-le. La peur ne passe qu'en goûtant.
+KOKO: Bütün kasaba geldi.,KOKO: Bütün kasaba geldi.,KOKO: The whole town turned up.,KOKO: Der ganze Ort ist gekommen.,KOKO: Ha venido todo el pueblo.,KOKO : Tout le village est venu.
+ŞEF ATEŞ: Bedava olduğu için geldiler.,ŞEF ATEŞ: Bedava olduğu için geldiler.,CHEF ATES: They came because it was free.,"CHEFKOCH ATES: Sie kamen, weil es umsonst war.",CHEF ATES: Vinieron porque era gratis.,CHEF ATES : Ils sont venus parce que c'était gratuit.
+KOKO: Ama ikinci kez parayla gelecekler.,KOKO: Ama ikinci kez parayla gelecekler.,KOKO: But the second time they'll pay.,KOKO: Beim zweiten Mal zahlen sie.,KOKO: Pero la segunda vez pagarán.,"KOKO : Mais la deuxième fois, ils paieront."
+KAPTAN DENİZ: Buharda pişen yemek yalan söylemez.,KAPTAN DENİZ: Buharda pişen yemek yalan söylemez.,CAPTAIN DENIZ: Steamed food cannot lie.,KAPITÄN DENIZ: Gedämpftes Essen lügt nicht.,CAPITÁN DENIZ: La comida al vapor no miente.,CAPITAINE DENIZ : Un plat à la vapeur ne ment pas.
+BİBO: Nasıl yani?,BİBO: Nasıl yani?,BIBO: How do you mean?,BIBO: Wie meinst du das?,BIBO: ¿Cómo dice?,BIBO : C'est-à-dire ?
+KAPTAN DENİZ: Yağ hatayı saklar. Buhar saklamaz.,KAPTAN DENİZ: Yağ hatayı saklar. Buhar saklamaz.,CAPTAIN DENIZ: Fat hides mistakes. Steam doesn't.,KAPITÄN DENIZ: Fett versteckt Fehler. Dampf nicht.,CAPITÁN DENIZ: La grasa esconde los errores. El vapor no.,CAPITAINE DENIZ : Le gras cache les erreurs. La vapeur non.
+KAPTAN DENİZ: Zeynep bir limanda bir aşçıdan tarif istemişti.,KAPTAN DENİZ: Zeynep bir limanda bir aşçıdan tarif istemişti.,CAPTAIN DENIZ: Zeynep once asked a cook in a port for a recipe.,KAPITÄN DENIZ: Zeynep bat einmal in einem Hafen einen Koch um ein Rezept.,CAPITÁN DENIZ: Zeynep le pidió una receta a un cocinero en un puerto.,CAPITAINE DENIZ : Zeynep a demandé une recette à un cuisinier dans un port.
+BİBO: Vermiş mi?,BİBO: Vermiş mi?,BIBO: Did he give it?,BIBO: Hat er es gegeben?,BIBO: ¿Se la dio?,BIBO : Il la lui a donnée ?
+KAPTAN DENİZ: Vermemiş. Zeynep de üç gün onun mutfağında bulaşık yıkamış.,KAPTAN DENİZ: Vermemiş. Zeynep de üç gün onun mutfağında bulaşık yıkamış.,CAPTAIN DENIZ: He didn't. So Zeynep washed dishes in his kitchen for three days.,KAPITÄN DENIZ: Nein. Also spülte Zeynep drei Tage in seiner Küche.,CAPITÁN DENIZ: No. Así que Zeynep fregó platos tres días en su cocina.,CAPITAINE DENIZ : Non. Alors Zeynep a fait la vaisselle trois jours dans sa cuisine.
+BİBO: Üç gün bulaşık mı?,BİBO: Üç gün bulaşık mı?,BIBO: Three days of dishes?,BIBO: Drei Tage spülen?,BIBO: ¿Tres días fregando?,BIBO : Trois jours de vaisselle ?
+KAPTAN DENİZ: Dördüncü gün adam tarifi kendisi anlatmış. 'Sen artık misafir değilsin' demiş.,KAPTAN DENİZ: Dördüncü gün adam tarifi kendisi anlatmış. 'Sen artık misafir değilsin' demiş.,"CAPTAIN DENIZ: On the fourth day he told her the recipe himself. 'You're not a guest any more,' he said.","KAPITÄN DENIZ: Am vierten Tag erzählte er ihr das Rezept selbst. 'Du bist kein Gast mehr', sagte er.","CAPITÁN DENIZ: Al cuarto día él mismo le contó la receta. 'Ya no eres una invitada', dijo.","CAPITAINE DENIZ : Le quatrième jour, il lui a donné la recette. « Tu n'es plus une invitée », a-t-il dit."
+MAYIS: Sandığın astarında iki sayfa var! sf. 1 ve sf. 2.,MAYIS: Sandığın astarında iki sayfa var! sf. 1 ve sf. 2.,MAYIS: There are two pages in the crate's lining! p. 1 and p. 2.,MAYIS: Im Futter der Kiste sind zwei Seiten! S. 1 und S. 2.,MAYIS: ¡Hay dos páginas en el forro del baúl! pág. 1 y pág. 2.,MAYIS : Il y a deux pages dans la doublure de la caisse ! p. 1 et p. 2.
+BİBO: Başlangıç sayfaları. Bunlar şifresiz.,BİBO: Başlangıç sayfaları. Bunlar şifresiz.,BIBO: The opening pages. These aren't coded.,BIBO: Die ersten Seiten. Die sind nicht verschlüsselt.,BIBO: Las páginas iniciales. No están cifradas.,BIBO : Les premières pages. Elles ne sont pas chiffrées.
+BİBO: 'Bu defter benim değil. Okuyanın.',BİBO: 'Bu defter benim değil. Okuyanın.',BIBO: 'This notebook is not mine. It belongs to whoever reads it.',"BIBO: 'Dieses Heft gehört nicht mir. Es gehört dem, der es liest.'",BIBO: 'Este cuaderno no es mío. Es de quien lo lea.',BIBO : « Ce carnet n'est pas le mien. Il est à qui le lit. »
+KOKO: ...Zeynep.,KOKO: ...Zeynep.,KOKO: ...Zeynep.,KOKO: ...Zeynep.,KOKO: ...Zeynep.,KOKO : ...Zeynep.
+"BİBO: 'Şifreyi çözemezsen kimseye sorma. Birlikte otur, kahve iç, konuş. Cevap konuşmanın içinde.'","BİBO: 'Şifreyi çözemezsen kimseye sorma. Birlikte otur, kahve iç, konuş. Cevap konuşmanın içinde.'","BIBO: 'If you can't crack the code, don't ask anyone. Sit together, drink coffee, talk. The answer is inside the talking.'","BIBO: 'Wenn du den Code nicht knackst, frag niemanden. Setzt euch zusammen, trinkt Kaffee, redet. Die Antwort liegt im Gespräch.'","BIBO: 'Si no descifras el código, no preguntes a nadie. Sentaos juntos, tomad café, hablad. La respuesta está en la conversación.'","BIBO : « Si tu ne déchiffres pas le code, ne demande à personne. Asseyez-vous, buvez un café, parlez. La réponse est dans la conversation. »"
+"MAYIS: Bu bir ipucu mu, öğüt mü?","MAYIS: Bu bir ipucu mu, öğüt mü?",MAYIS: Is that a clue or advice?,MAYIS: Ist das ein Hinweis oder ein Rat?,MAYIS: ¿Es una pista o un consejo?,MAYIS : C'est un indice ou un conseil ?
+BİBO: Galiba ikisi de.,BİBO: Galiba ikisi de.,BIBO: I think it's both.,BIBO: Ich glaube beides.,BIBO: Creo que las dos cosas.,BIBO : Je crois que c'est les deux.
+ŞEF ATEŞ: Kasabada doğru dürüst kahve yapan yok.,ŞEF ATEŞ: Kasabada doğru dürüst kahve yapan yok.,CHEF ATES: Nobody in this town makes a decent coffee.,CHEFKOCH ATES: Hier macht niemand einen anständigen Kaffee.,CHEF ATES: En este pueblo nadie hace un café decente.,CHEF ATES : Personne ici ne fait un café correct.
+KAPTAN DENİZ: Limanda bir kız var. Su. Ondan iyisi yok.,KAPTAN DENİZ: Limanda bir kız var. Su. Ondan iyisi yok.,CAPTAIN DENIZ: There's a young woman at the port. Su. Nobody better.,KAPITÄN DENIZ: Im Hafen gibt es eine junge Frau. Su. Keine ist besser.,CAPITÁN DENIZ: Hay una chica en el puerto. Su. No hay nadie mejor.,CAPITAINE DENIZ : Il y a une fille au port. Su. Personne de meilleur.
+BİBO: Su'yu davet edelim.,BİBO: Su'yu davet edelim.,BIBO: Let's invite Su.,BIBO: Laden wir Su ein.,BIBO: Invitemos a Su.,BIBO : Invitons Su.
+PIXEL: Mektubu ben götürürüm. Postacıyım sonuçta.,PIXEL: Mektubu ben götürürüm. Postacıyım sonuçta.,"PIXEL: I'll take the letter. I am the postman, after all.",PIXEL: Ich bringe den Brief. Ich bin schliesslich der Postbote.,PIXEL: Yo llevo la carta. Para eso soy el cartero.,"PIXEL : J'apporte la lettre. Je suis le facteur, après tout."
+KAPTAN DENİZ: Gemi kalkıyor. Ama her mevsim uğrarım.,KAPTAN DENİZ: Gemi kalkıyor. Ama her mevsim uğrarım.,CAPTAIN DENIZ: The ship sails. But I'll call in every season.,KAPITÄN DENIZ: Das Schiff läuft aus. Aber ich komme jede Saison vorbei.,CAPITÁN DENIZ: El barco zarpa. Pero vendré cada temporada.,CAPITAINE DENIZ : Le navire part. Mais je passerai à chaque saison.
+BİBO: Nine'm için teşekkür ederim.,BİBO: Nine'm için teşekkür ederim.,"BIBO: Thank you, for my grandmother.","BIBO: Danke, für meine Oma.","BIBO: Gracias, por mi abuela.","BIBO : Merci, pour ma grand-mère."
+KAPTAN DENİZ: Ona sen teşekkür etme. Sen devam et.,KAPTAN DENİZ: Ona sen teşekkür etme. Sen devam et.,CAPTAIN DENIZ: Don't thank her. Carry it on.,KAPITÄN DENIZ: Danke ihr nicht. Mach weiter.,CAPITÁN DENIZ: No le des las gracias. Continúa tú.,CAPITAINE DENIZ : Ne la remercie pas. Continue.
+BİBO: On üç sayfa oldu. Kapak da elimizde.,BİBO: On üç sayfa oldu. Kapak da elimizde.,BIBO: That's thirteen pages. And we have the cover.,BIBO: Das sind dreizehn Seiten. Und wir haben den Deckel.,BIBO: Van trece páginas. Y tenemos la tapa.,BIBO : Ça fait treize pages. Et on a la couverture.
+MAYIS: Yedisi hâlâ şifreli.,MAYIS: Yedisi hâlâ şifreli.,MAYIS: Seven are still coded.,MAYIS: Sieben sind noch verschlüsselt.,MAYIS: Siete siguen cifradas.,MAYIS : Sept sont encore chiffrées.
+BİBO: Ve bir kahvecimiz geliyor.,BİBO: Ve bir kahvecimiz geliyor.,BIBO: And a coffee maker is on her way.,BIBO: Und eine Kaffeemacherin kommt.,BIBO: Y viene una cafetera.,BIBO : Et une caféière arrive.
+SU: Mektubunuzu aldım. Ama bir şartım var.,SU: Mektubunuzu aldım. Ama bir şartım var.,SU: I got your letter. But I have one condition.,SU: Ich habe euren Brief bekommen. Aber ich habe eine Bedingung.,SU: Recibí vuestra carta. Pero pongo una condición.,SU : J'ai reçu votre lettre. Mais j'ai une condition.
+BİBO: Nedir?,BİBO: Nedir?,BIBO: What is it?,BIBO: Welche?,BIBO: ¿Cuál?,BIBO : Laquelle ?
+SU: Kimse bana ne yapacağımı söylemeyecek.,SU: Kimse bana ne yapacağımı söylemeyecek.,SU: Nobody tells me what to do.,"SU: Niemand sagt mir, was ich zu tun habe.",SU: Nadie me dice lo que tengo que hacer.,SU : Personne ne me dit quoi faire.
+SU: Dükkânın üstü boş. Orayı istiyorum.,SU: Dükkânın üstü boş. Orayı istiyorum.,SU: The floor above the shop is empty. I want it.,SU: Über dem Laden steht es leer. Das will ich.,SU: El piso de arriba está vacío. Lo quiero.,SU : L'étage au-dessus est vide. Je le veux.
+MUHTAR: Orası depo.,MUHTAR: Orası depo.,HEADMAN: That's a storeroom.,ORTSVORSTEHER: Das ist ein Lager.,ALCALDE: Eso es un almacén.,MAIRE : C'est une réserve.
+SU: Artık değil.,SU: Artık değil.,SU: Not any more.,SU: Nicht mehr.,SU: Ya no.,SU : Plus maintenant.
+ŞEF ATEŞ: Ben kahveden anlarım.,ŞEF ATEŞ: Ben kahveden anlarım.,CHEF ATES: I know my coffee.,CHEFKOCH ATES: Von Kaffee verstehe ich was.,CHEF ATES: Yo sé de café.,CHEF ATES : Je m'y connais en café.
+"SU: Anlamıyorsunuz. Bir yudum alın, sonra konuşun.","SU: Anlamıyorsunuz. Bir yudum alın, sonra konuşun.","SU: You don't. Take a sip, then talk.","SU: Tun Sie nicht. Nehmen Sie einen Schluck, dann reden Sie.",SU: No sabe. Dé un sorbo y luego hable.,"SU : Non. Prenez une gorgée, puis parlez."
+ŞEF ATEŞ: ...Özür dilerim.,ŞEF ATEŞ: ...Özür dilerim.,CHEF ATES: ...I apologise.,CHEFKOCH ATES: ...Entschuldigung.,CHEF ATES: ...Le pido disculpas.,CHEF ATES : ...Je m'excuse.
+SU: İlk yudumda konuşulmaz.,SU: İlk yudumda konuşulmaz.,SU: You don't talk on the first sip.,SU: Beim ersten Schluck redet man nicht.,SU: En el primer sorbo no se habla.,SU : On ne parle pas à la première gorgée.
+MAYIS: Neden?,MAYIS: Neden?,MAYIS: Why?,MAYIS: Warum?,MAYIS: ¿Por qué?,MAYIS : Pourquoi ?
+"SU: Çünkü ilk yudum senin, ikincisi sohbetin.","SU: Çünkü ilk yudum senin, ikincisi sohbetin.","SU: Because the first sip is yours, the second belongs to the conversation.","SU: Weil der erste Schluck dir gehört, der zweite dem Gespräch.","SU: Porque el primer sorbo es tuyo, el segundo es de la charla.","SU : Parce que la première gorgée est à toi, la seconde à la conversation."
+PIXEL: Yukarısı tıklım tıklım. İnsanlar saatlerce oturuyor.,PIXEL: Yukarısı tıklım tıklım. İnsanlar saatlerce oturuyor.,PIXEL: Upstairs is packed. People sit for hours.,PIXEL: Oben ist es rappelvoll. Die Leute sitzen stundenlang.,PIXEL: Arriba está lleno. La gente se sienta durante horas.,PIXEL : C'est bondé à l'étage. Les gens restent des heures.
+KOKO: Oturup ne yapıyorlar?,KOKO: Oturup ne yapıyorlar?,KOKO: And what do they do up there?,KOKO: Und was machen sie da?,KOKO: ¿Y qué hacen ahí sentados?,KOKO : Et qu'est-ce qu'ils y font ?
+PIXEL: Konuşuyorlar. Sadece konuşuyorlar.,PIXEL: Konuşuyorlar. Sadece konuşuyorlar.,PIXEL: They talk. Just talk.,PIXEL: Sie reden. Einfach reden.,PIXEL: Hablan. Solo hablan.,"PIXEL : Ils parlent. Ils parlent, c'est tout."
+"BİBO: Nine 'birlikte otur, kahve iç, konuş' demişti.","BİBO: Nine 'birlikte otur, kahve iç, konuş' demişti.","BIBO: Grandma said 'sit together, drink coffee, talk'.","BIBO: Oma sagte: 'Setzt euch zusammen, trinkt Kaffee, redet.'","BIBO: La abuela dijo 'sentaos juntos, tomad café, hablad'.","BIBO : Mamie disait « asseyez-vous, buvez un café, parlez »."
+SU: Şifreyi masaya koyun.,SU: Şifreyi masaya koyun.,SU: Put the cipher on the table.,SU: Legt den Code auf den Tisch.,SU: Poned el cifrado sobre la mesa.,SU : Posez le code sur la table.
+"SU: Yedi sayfa, yedi sayı: 2, 5, 5, 3, 8, 1, 4.","SU: Yedi sayfa, yedi sayı: 2, 5, 5, 3, 8, 1, 4.","SU: Seven pages, seven numbers: 2, 5, 5, 3, 8, 1, 4.","SU: Sieben Seiten, sieben Zahlen: 2, 5, 5, 3, 8, 1, 4.","SU: Siete páginas, siete números: 2, 5, 5, 3, 8, 1, 4.","SU : Sept pages, sept chiffres : 2, 5, 5, 3, 8, 1, 4."
+MAYIS: Denemediğimiz kalmadı.,MAYIS: Denemediğimiz kalmadı.,MAYIS: We've tried everything.,MAYIS: Wir haben alles versucht.,MAYIS: Lo hemos probado todo.,MAYIS : On a tout essayé.
+SU: Nine'niz neyi severdi?,SU: Nine'niz neyi severdi?,SU: What did your grandmother love?,SU: Was hat eure Oma geliebt?,SU: ¿Qué le gustaba a vuestra abuela?,SU : Qu'est-ce que votre grand-mère aimait ?
+BİBO: ...Ne alaka?,BİBO: ...Ne alaka?,BIBO: ...What's that got to do with it?,BIBO: ...Was hat das damit zu tun?,BIBO: ...¿Y eso a qué viene?,BIBO : ...Quel rapport ?
+"SU: Şifreyi kuran insan, şifreyi sevdiği şeyden kurar.","SU: Şifreyi kuran insan, şifreyi sevdiği şeyden kurar.",SU: Whoever builds a cipher builds it out of what they love.,"SU: Wer einen Code baut, baut ihn aus dem, was er liebt.",SU: Quien crea un cifrado lo crea con lo que ama.,SU : Celui qui crée un code le crée avec ce qu'il aime.
+KOKO: Zeynep'in bir sözü vardı. Her sabah söylerdi.,KOKO: Zeynep'in bir sözü vardı. Her sabah söylerdi.,KOKO: Zeynep had a saying. Every morning.,KOKO: Zeynep hatte einen Spruch. Jeden Morgen.,KOKO: Zeynep tenía un dicho. Cada mañana.,KOKO : Zeynep avait une phrase. Chaque matin.
+BİBO: Neydi?,BİBO: Neydi?,BIBO: What was it?,BIBO: Welcher?,BIBO: ¿Cuál era?,BIBO : Laquelle ?
+KOKO: 'Bir sofra kurmak için önce bir sandalye çekeceksin.',KOKO: 'Bir sofra kurmak için önce bir sandalye çekeceksin.',"KOKO: 'To set a table, first you pull out a chair.'","KOKO: 'Um eine Tafel zu decken, rückst du zuerst einen Stuhl zurecht.'","KOKO: 'Para poner una mesa, primero se acerca una silla.'","KOKO : « Pour dresser une table, il faut d'abord tirer une chaise. »"
+MAYIS: BİR-SOF-RA... İkinci harf 'İ'. Beşinci harf...,MAYIS: BİR-SOF-RA... İkinci harf 'İ'. Beşinci harf...,"MAYIS: A-TA-BLE... second letter, fifth letter...","MAYIS: EI-NE-TA-FEL... zweiter Buchstabe, fünfter Buchstabe...","MAYIS: U-NA-ME-SA... segunda letra, quinta letra...","MAYIS : U-NE-TA-BLE... deuxième lettre, cinquième lettre..."
+SU: Sayıları harf sırası olarak okuyun.,SU: Sayıları harf sırası olarak okuyun.,SU: Read the numbers as letter positions.,SU: Lest die Zahlen als Buchstabenstellen.,SU: Leed los números como posiciones de letras.,SU : Lisez les chiffres comme des positions de lettres.
+MAYIS: ÇÖZÜLDÜ! Anahtar o cümle!,MAYIS: ÇÖZÜLDÜ! Anahtar o cümle!,MAYIS: CRACKED! The saying is the key!,MAYIS: GEKNACKT! Der Spruch ist der Schlüssel!,MAYIS: ¡DESCIFRADO! ¡El dicho es la clave!,MAYIS : DÉCHIFFRÉ ! La phrase est la clé !
+BİBO: Nine'm şifresini her sabah yüksek sesle söylemiş.,BİBO: Nine'm şifresini her sabah yüksek sesle söylemiş.,BIBO: My grandmother said her cipher out loud every morning.,BIBO: Meine Oma hat ihren Code jeden Morgen laut gesagt.,BIBO: Mi abuela decía su clave en voz alta cada mañana.,BIBO : Ma grand-mère disait sa clé à voix haute chaque matin.
+KOKO: Ve hiçbirimiz duymamışız.,KOKO: Ve hiçbirimiz duymamışız.,KOKO: And none of us heard it.,KOKO: Und keiner von uns hat es gehört.,KOKO: Y ninguno la oímos.,KOKO : Et aucun de nous ne l'a entendue.
+BİBO: sf. 5: 'Tuzu en sona bırak. Tuz karar demektir.',BİBO: sf. 5: 'Tuzu en sona bırak. Tuz karar demektir.',BIBO: p. 5: 'Leave the salt for last. Salt means deciding.',BIBO: S. 5: 'Lass das Salz zuletzt. Salz heisst entscheiden.',BIBO: pág. 5: 'Deja la sal para el final. La sal es decidir.',"BIBO : p. 5 : « Laisse le sel pour la fin. Le sel, c'est décider. »"
+SU: Bu bir tarif değil.,SU: Bu bir tarif değil.,SU: That isn't a recipe.,SU: Das ist kein Rezept.,SU: Eso no es una receta.,SU : Ce n'est pas une recette.
+BİBO: Farkındayım.,BİBO: Farkındayım.,BIBO: I know.,BIBO: Ich weiss.,BIBO: Lo sé.,BIBO : Je sais.
+MAYIS: Hiçbir sayfada tam bir tarif yok. Hepsi tek cümle.,MAYIS: Hiçbir sayfada tam bir tarif yok. Hepsi tek cümle.,MAYIS: No page has a full recipe. They're all single sentences.,MAYIS: Keine Seite hat ein ganzes Rezept. Alles einzelne Sätze.,MAYIS: Ninguna página tiene una receta entera. Son frases sueltas.,MAYIS : Aucune page n'a de recette complète. Que des phrases.
+ŞEF ATEŞ: Tarif kitabı değil bu. Bir kurallar kitabı.,ŞEF ATEŞ: Tarif kitabı değil bu. Bir kurallar kitabı.,CHEF ATES: This isn't a recipe book. It's a book of rules.,CHEFKOCH ATES: Das ist kein Rezeptbuch. Das ist ein Regelbuch.,CHEF ATES: Esto no es un recetario. Es un libro de reglas.,CHEF ATES : Ce n'est pas un livre de recettes. C'est un livre de règles.
+SU: Ben de yazıyorum. Her müşteriden bir cümle.,SU: Ben de yazıyorum. Her müşteriden bir cümle.,SU: I'm writing one too. One sentence from every customer.,SU: Ich schreibe auch eins. Ein Satz von jedem Gast.,SU: Yo también escribo uno. Una frase de cada cliente.,SU : J'en écris un aussi. Une phrase par client.
+BİBO: Kaç oldu?,BİBO: Kaç oldu?,BIBO: How many so far?,BIBO: Wie viele sind es?,BIBO: ¿Cuántas llevas?,BIBO : Combien ?
+SU: İki yüz on dört.,SU: İki yüz on dört.,SU: Two hundred and fourteen.,SU: Zweihundertvierzehn.,SU: Doscientas catorce.,SU : Deux cent quatorze.
+"BİBO: 4, 6, 8, 10, 13 hâlâ yok.","BİBO: 4, 6, 8, 10, 13 hâlâ yok.","BIBO: 4, 6, 8, 10 and 13 are still missing.","BIBO: 4, 6, 8, 10 und 13 fehlen noch.","BIBO: Faltan la 4, la 6, la 8, la 10 y la 13.","BIBO : Il manque encore la 4, la 6, la 8, la 10 et la 13."
+PIXEL: Beş sayfa.,PIXEL: Beş sayfa.,PIXEL: Five pages.,PIXEL: Fünf Seiten.,PIXEL: Cinco páginas.,PIXEL : Cinq pages.
+KOKO: Ve bir kişi kaldı.,KOKO: Ve bir kişi kaldı.,KOKO: And one person left.,KOKO: Und eine Person bleibt.,KOKO: Y queda una persona.,KOKO : Et il reste une personne.
+NİNE: Zeynep'in tencerelerini kim yaptı sanıyorsunuz?,NİNE: Zeynep'in tencerelerini kim yaptı sanıyorsunuz?,GRANNY: Who do you think made Zeynep's pots?,OMA: Wer hat wohl Zeyneps Töpfe gemacht?,ABUELA: ¿Quién creéis que hizo las ollas de Zeynep?,"MAMIE : Qui a fait les marmites de Zeynep, à votre avis ?"
+BİBO: Kim?,BİBO: Kim?,BIBO: Who?,BIBO: Wer?,BIBO: ¿Quién?,BIBO : Qui ?
+NİNE: Demir. Ama otuz yıldır kimseyle konuşmuyor.,NİNE: Demir. Ama otuz yıldır kimseyle konuşmuyor.,GRANNY: Demir. But he hasn't spoken to anyone in thirty years.,OMA: Demir. Aber er spricht seit dreissig Jahren mit niemandem.,ABUELA: Demir. Pero lleva treinta años sin hablar con nadie.,MAMIE : Demir. Mais il ne parle à personne depuis trente ans.
+MUHTAR: Zeynep öldüğünde dükkânını kapattı. Bir daha açmadı.,MUHTAR: Zeynep öldüğünde dükkânını kapattı. Bir daha açmadı.,HEADMAN: He shut his workshop when Zeynep died. Never opened it again.,"ORTSVORSTEHER: Als Zeynep starb, schloss er die Werkstatt. Für immer.",ALCALDE: Cerró el taller cuando murió Zeynep. No volvió a abrirlo.,MAIRE : Il a fermé l'atelier à la mort de Zeynep. Il ne l'a jamais rouvert.
+SU: O zaman kahve götürün.,SU: O zaman kahve götürün.,SU: Then take him a coffee.,SU: Dann bringt ihm Kaffee.,SU: Pues llevadle un café.,SU : Alors apportez-lui un café.
+SU: Bir fincan götürürsen misafir olursun. İki götürürsen sohbet.,SU: Bir fincan götürürsen misafir olursun. İki götürürsen sohbet.,SU: Take one cup and you're a guest. Take two and it's a conversation.,SU: Eine Tasse macht dich zum Gast. Zwei machen ein Gespräch.,"SU: Con una taza eres invitado. Con dos, es una conversación.","SU : Une tasse, tu es invité. Deux, c'est une conversation."
+BİBO: Anladım.,BİBO: Anladım.,BIBO: Understood.,BIBO: Verstanden.,BIBO: Entendido.,BIBO : Compris.
+BİBO: Usta Demir? Kahve getirdim. İki tane.,BİBO: Usta Demir? Kahve getirdim. İki tane.,BIBO: Master Demir? I've brought coffee. Two cups.,BIBO: Meister Demir? Ich habe Kaffee dabei. Zwei Tassen.,BIBO: ¿Maestro Demir? Traigo café. Dos tazas.,BIBO : Maître Demir ? J'ai apporté du café. Deux tasses.
+DEMİR: ...Zeynep de böyle gelirdi.,DEMİR: ...Zeynep de böyle gelirdi.,DEMIR: ...Zeynep used to come like that.,DEMIR: ...So kam Zeynep auch.,DEMIR: ...Zeynep venía así.,DEMIR : ...Zeynep venait comme ça.
+"DEMİR: Gir. Ama ellerini yıka. Burası bir atölye, mutfak değil.","DEMİR: Gir. Ama ellerini yıka. Burası bir atölye, mutfak değil.","DEMIR: Come in. But wash your hands. This is a workshop, not a kitchen.","DEMIR: Komm rein. Aber wasch die Hände. Das ist eine Werkstatt, keine Küche.","DEMIR: Pasa. Pero lávate las manos. Esto es un taller, no una cocina.","DEMIR : Entre. Mais lave-toi les mains. Ici c'est un atelier, pas une cuisine."
+BİBO: Nine'm de öyle derdi.,BİBO: Nine'm de öyle derdi.,BIBO: My grandmother used to say the same.,BIBO: Meine Oma sagte dasselbe.,BIBO: Mi abuela decía lo mismo.,BIBO : Ma grand-mère disait pareil.
+DEMİR: Kimden öğrendi sanıyorsun?,DEMİR: Kimden öğrendi sanıyorsun?,DEMIR: Where do you think she learned it?,DEMIR: Von wem hat sie das wohl?,DEMIR: ¿De quién crees que lo aprendió?,DEMIR : De qui crois-tu qu'elle l'a appris ?
+BİBO: Burada yüzlerce tencere var.,BİBO: Burada yüzlerce tencere var.,BIBO: There are hundreds of pots in here.,BIBO: Hier stehen Hunderte Töpfe.,BIBO: Aquí hay cientos de ollas.,BIBO : Il y a des centaines de marmites ici.
+DEMİR: Hepsi onun içindi. Hiçbirini teslim edemedim.,DEMİR: Hepsi onun içindi. Hiçbirini teslim edemedim.,DEMIR: They were all for her. I never delivered a single one.,DEMIR: Alle waren für sie. Keinen habe ich geliefert.,DEMIR: Todas eran para ella. No entregué ni una.,DEMIR : Toutes étaient pour elle. Je n'en ai livré aucune.
+DEMİR: Çünkü teslim edersem bitmiş olurdu. Ben bitmesini istemedim.,DEMİR: Çünkü teslim edersem bitmiş olurdu. Ben bitmesini istemedim.,DEMIR: Because delivering them would have meant it was over. I didn't want it over.,"DEMIR: Weil es dann vorbei gewesen wäre. Ich wollte nicht, dass es vorbei ist.",DEMIR: Porque entregarlas habría sido el final. No quería el final.,DEMIR : Parce que les livrer aurait été la fin. Je ne voulais pas que ça finisse.
+"DEMİR: Bunu al. Dibi kalın, kenarı ince. Yavaş pişirir.","DEMİR: Bunu al. Dibi kalın, kenarı ince. Yavaş pişirir.","DEMIR: Take this one. Thick base, thin sides. It cooks slowly.","DEMIR: Nimm den hier. Dicker Boden, dünne Wand. Er kocht langsam.","DEMIR: Llévate esta. Fondo grueso, pared fina. Cuece despacio.","DEMIR : Prends celle-ci. Fond épais, paroi fine. Elle cuit lentement."
+BİBO: Neden yavaş?,BİBO: Neden yavaş?,BIBO: Why slowly?,BIBO: Warum langsam?,BIBO: ¿Por qué despacio?,BIBO : Pourquoi lentement ?
+DEMİR: Çünkü acele eden çorba tuzlanır.,DEMİR: Çünkü acele eden çorba tuzlanır.,DEMIR: Because a hurried soup ends up salty.,DEMIR: Weil eine eilige Suppe salzig wird.,DEMIR: Porque la sopa con prisa sale salada.,DEMIR : Parce qu'une soupe pressée devient salée.
+BİBO: Bu cümle on dördüncü sayfada yazıyor.,BİBO: Bu cümle on dördüncü sayfada yazıyor.,BIBO: That sentence is on page fourteen.,BIBO: Dieser Satz steht auf Seite vierzehn.,BIBO: Esa frase está en la página catorce.,BIBO : Cette phrase est page quatorze.
+"DEMİR: Ben söyledim, o yazdı. Ya da o söyledi ben öğrendim. Artık bilmiyorum.","DEMİR: Ben söyledim, o yazdı. Ya da o söyledi ben öğrendim. Artık bilmiyorum.","DEMIR: I said it, she wrote it. Or she said it and I learned it. I no longer know.","DEMIR: Ich sagte ihn, sie schrieb ihn. Oder sie sagte ihn und ich lernte ihn. Ich weiss es nicht mehr.","DEMIR: Yo la dije, ella la escribió. O la dijo ella y yo la aprendí. Ya no lo sé.","DEMIR : Je l'ai dite, elle l'a écrite. Ou elle l'a dite et je l'ai apprise. Je ne sais plus."
+DEMİR: Evinin mutfağı hâlâ duruyor. Anahtarı bende.,DEMİR: Evinin mutfağı hâlâ duruyor. Anahtarı bende.,DEMIR: The kitchen in her house is still there. I have the key.,DEMIR: Die Küche in ihrem Haus steht noch. Ich habe den Schlüssel.,DEMIR: La cocina de su casa sigue ahí. Yo tengo la llave.,DEMIR : La cuisine de sa maison est toujours là. J'ai la clé.
+BİBO: Nine'min evi mi?,BİBO: Nine'min evi mi?,BIBO: My grandmother's house?,BIBO: Das Haus meiner Oma?,BIBO: ¿La casa de mi abuela?,BIBO : La maison de ma grand-mère ?
+DEMİR: Senin evin. Sadece henüz girmedin.,DEMİR: Senin evin. Sadece henüz girmedin.,DEMIR: Your house. You just haven't walked in yet.,DEMIR: Dein Haus. Du bist nur noch nicht hineingegangen.,DEMIR: Tu casa. Solo que aún no has entrado.,DEMIR : Ta maison. Tu n'y es simplement pas encore entré.
+BİBO: Elim titriyor.,BİBO: Elim titriyor.,BIBO: My hand is shaking.,BIBO: Meine Hand zittert.,BIBO: Me tiembla la mano.,BIBO : Ma main tremble.
+KOKO: Bizim de. Gir hadi.,KOKO: Bizim de. Gir hadi.,"KOKO: So is ours. Go on, in you go.","KOKO: Unsere auch. Los, geh rein.","KOKO: La nuestra también. Venga, entra.","KOKO : La nôtre aussi. Allez, entre."
+BİBO: Her şey yerli yerinde. Sanki dün çıkmış.,BİBO: Her şey yerli yerinde. Sanki dün çıkmış.,BIBO: Everything is in its place. As if she left yesterday.,BIBO: Alles steht an seinem Platz. Als wäre sie gestern gegangen.,BIBO: Todo está en su sitio. Como si se hubiera ido ayer.,BIBO : Tout est à sa place. Comme si elle était partie hier.
+MAYIS: Masada bir bardak var. Yarısı dolu.,MAYIS: Masada bir bardak var. Yarısı dolu.,MAYIS: There's a glass on the table. Half full.,MAYIS: Auf dem Tisch steht ein Glas. Halb voll.,MAYIS: Hay un vaso en la mesa. Medio lleno.,MAYIS : Il y a un verre sur la table. À moitié plein.
+BİBO: Rafta beş defter daha var!,BİBO: Rafta beş defter daha var!,BIBO: There are five more notebooks on the shelf!,BIBO: Im Regal stehen fünf weitere Hefte!,BIBO: ¡Hay cinco cuadernos más en el estante!,BIBO : Il y a cinq autres carnets sur l'étagère !
+SU: Beş mi? Ama biz beş sayfa arıyorduk.,SU: Beş mi? Ama biz beş sayfa arıyorduk.,SU: Five? But we were looking for five pages.,SU: Fünf? Wir suchten doch fünf Seiten.,SU: ¿Cinco? Pero buscábamos cinco páginas.,SU : Cinq ? Mais on cherchait cinq pages.
+MAYIS: Bunlar boş. Hepsi bomboş.,MAYIS: Bunlar boş. Hepsi bomboş.,MAYIS: These are blank. Every one of them.,MAYIS: Die sind leer. Alle.,MAYIS: Están en blanco. Todos.,MAYIS : Ils sont vierges. Tous.
+DEMİR: Boş değil. Doldurulmamış.,DEMİR: Boş değil. Doldurulmamış.,DEMIR: Not blank. Unfilled.,DEMIR: Nicht leer. Ungefüllt.,DEMIR: No están en blanco. Están sin llenar.,DEMIR : Pas vierges. Pas encore remplis.
+"BİBO: Beş eksik sayfa da burada, bir kutuda.","BİBO: Beş eksik sayfa da burada, bir kutuda.","BIBO: The five missing pages are here too, in a box.","BIBO: Die fünf fehlenden Seiten sind auch hier, in einer Schachtel.","BIBO: Las cinco páginas que faltaban también están aquí, en una caja.","BIBO : Les cinq pages manquantes sont là aussi, dans une boîte."
+KOKO: Yani hiç saklanmamış. Sadece evinde durmuş.,KOKO: Yani hiç saklanmamış. Sadece evinde durmuş.,KOKO: So they were never hidden. They just sat in her house.,KOKO: Also waren sie nie versteckt. Sie lagen einfach in ihrem Haus.,KOKO: O sea que nunca se escondieron. Estaban en su casa.,KOKO : Elles n'ont donc jamais été cachées. Elles étaient chez elle.
+BİBO: 'Kimse tek başına sofra kuramaz.',BİBO: 'Kimse tek başına sofra kuramaz.',BIBO: 'Nobody sets a table alone.',BIBO: 'Niemand deckt allein eine Tafel.',BIBO: 'Nadie pone una mesa solo.',BIBO : « Personne ne dresse une table seul. »
+ŞEF ATEŞ: ...Bunu bana yazmış sanki.,ŞEF ATEŞ: ...Bunu bana yazmış sanki.,CHEF ATES: ...It's as if she wrote that for me.,CHEFKOCH ATES: ...Als hätte sie das für mich geschrieben.,CHEF ATES: ...Como si lo hubiera escrito para mí.,CHEF ATES : ...On dirait qu'elle l'a écrit pour moi.
+BİBO: 'Rakibin komşundur. Komşun ortağındır. Ortağın ailendir.',BİBO: 'Rakibin komşundur. Komşun ortağındır. Ortağın ailendir.',BIBO: 'Your rival is your neighbour. Your neighbour is your partner. Your partner is your family.',BIBO: 'Dein Konkurrent ist dein Nachbar. Dein Nachbar ist dein Partner. Dein Partner ist deine Familie.',BIBO: 'Tu rival es tu vecino. Tu vecino es tu socio. Tu socio es tu familia.',BIBO : « Ton rival est ton voisin. Ton voisin est ton associé. Ton associé est ta famille. »
+ŞEF ATEŞ: Bu kesinlikle bana yazılmış.,ŞEF ATEŞ: Bu kesinlikle bana yazılmış.,CHEF ATES: That was definitely written for me.,CHEFKOCH ATES: Das war eindeutig für mich.,CHEF ATES: Eso sin duda lo escribió para mí.,"CHEF ATES : Ça, c'était clairement pour moi."
+"BİBO: 'Bir çırak al. Öğretmek, öğrenmenin ikinci yarısıdır.'","BİBO: 'Bir çırak al. Öğretmek, öğrenmenin ikinci yarısıdır.'",BIBO: 'Take an apprentice. Teaching is the second half of learning.',BIBO: 'Nimm einen Lehrling. Lehren ist die zweite Hälfte des Lernens.',BIBO: 'Toma un aprendiz. Enseñar es la segunda mitad de aprender.',BIBO : « Prends un apprenti. Enseigner est la seconde moitié d'apprendre. »
+"MAYIS: Koko usta, ağlıyor musunuz?","MAYIS: Koko usta, ağlıyor musunuz?","MAYIS: Master Koko, are you crying?","MAYIS: Meister Koko, weinst du?","MAYIS: Maestro Koko, ¿está llorando?","MAYIS : Maître Koko, tu pleures ?"
+KOKO: Un kaçtı gözüme.,KOKO: Un kaçtı gözüme.,KOKO: Flour got in my eye.,KOKO: Mir ist Mehl ins Auge geraten.,KOKO: Se me ha metido harina en el ojo.,KOKO : J'ai de la farine dans l'œil.
+BİBO: 'Uzak bir yere git. Dönünce mutfağın büyümüş olur.',BİBO: 'Uzak bir yere git. Dönünce mutfağın büyümüş olur.',BIBO: 'Go somewhere far. Your kitchen will be bigger when you come back.',"BIBO: 'Geh weit weg. Wenn du zurückkommst, ist deine Küche gewachsen.'","BIBO: 'Vete lejos. Al volver, tu cocina habrá crecido.'","BIBO : « Pars loin. À ton retour, ta cuisine aura grandi. »"
+SU: Kaptan haklıymış demek.,SU: Kaptan haklıymış demek.,SU: So the captain was right.,SU: Der Kapitän hatte also recht.,SU: Así que el capitán tenía razón.,SU : Le capitaine avait donc raison.
+BİBO: 'Son sayfayı sen yazacaksın.',BİBO: 'Son sayfayı sen yazacaksın.',BIBO: 'You will write the last page.',BIBO: 'Die letzte Seite schreibst du.',BIBO: 'La última página la escribirás tú.',"BIBO : « La dernière page, c'est toi qui l'écriras. »"
+MAYIS: Son sayfa on üç mü?,MAYIS: Son sayfa on üç mü?,MAYIS: Is the last page thirteen?,MAYIS: Ist die letzte Seite die dreizehnte?,MAYIS: ¿La última página es la trece?,"MAYIS : La dernière page, c'est la treize ?"
+BİBO: Hayır. On beş sayfa var. On dördü dolu.,BİBO: Hayır. On beş sayfa var. On dördü dolu.,BIBO: No. There are fifteen pages. Fourteen are filled.,BIBO: Nein. Es sind fünfzehn Seiten. Vierzehn sind voll.,BIBO: No. Hay quince páginas. Catorce están escritas.,BIBO : Non. Il y a quinze pages. Quatorze sont remplies.
+DEMİR: Defteri ben dağıttım.,DEMİR: Defteri ben dağıttım.,DEMIR: I was the one who scattered the notebook.,DEMIR: Ich habe das Heft verteilt.,DEMIR: Fui yo quien repartió el cuaderno.,DEMIR : C'est moi qui ai dispersé le carnet.
+BİBO: Siz mi?,BİBO: Siz mi?,BIBO: You did?,BIBO: Sie?,BIBO: ¿Usted?,BIBO : Vous ?
+DEMİR: O öyle istedi. 'Hepsini bir yere koyma. Aramazlarsa bulmazlar' dedi.,DEMİR: O öyle istedi. 'Hepsini bir yere koyma. Aramazlarsa bulmazlar' dedi.,"DEMIR: She wanted it so. 'Don't keep it all in one place. If they don't search, they won't find,' she said.","DEMIR: Sie wollte es so. 'Leg nicht alles an einen Ort. Wer nicht sucht, findet nicht', sagte sie.","DEMIR: Ella lo quiso así. 'No lo guardes todo en un sitio. Si no buscan, no encuentran', dijo.","DEMIR : Elle l'a voulu ainsi. « Ne mets pas tout au même endroit. Qui ne cherche pas ne trouve pas », disait-elle."
+BİBO: Neden böyle bir şey istesin?,BİBO: Neden böyle bir şey istesin?,BIBO: Why would she want that?,BIBO: Warum sollte sie das wollen?,BIBO: ¿Por qué iba a querer eso?,BIBO : Pourquoi aurait-elle voulu ça ?
+"DEMİR: Çünkü defteri bulmanı değil, dağıttığı insanları bulmanı istedi.","DEMİR: Çünkü defteri bulmanı değil, dağıttığı insanları bulmanı istedi.",DEMIR: Because she didn't want you to find the notebook. She wanted you to find the people she gave it to.,"DEMIR: Weil sie nicht wollte, dass du das Heft findest, sondern die Menschen, an die sie es gab.","DEMIR: Porque no quería que encontraras el cuaderno, sino a las personas a las que lo repartió.","DEMIR : Parce qu'elle ne voulait pas que tu trouves le carnet, mais les gens à qui elle l'a confié."
+"BİBO: Dede Tohum, Koko, Şef Ateş, Kaptan Deniz, Su, siz...","BİBO: Dede Tohum, Koko, Şef Ateş, Kaptan Deniz, Su, siz...","BIBO: Grandpa Seed, Koko, Chef Ates, Captain Deniz, Su, you...","BIBO: Opa Samen, Koko, Chefkoch Ates, Kapitän Deniz, Su, Sie...","BIBO: El abuelo Semilla, Koko, el chef Ates, el capitán Deniz, Su, usted...","BIBO : Papy Graine, Koko, le chef Ates, le capitaine Deniz, Su, vous..."
+DEMİR: Ve Mayıs. Onu sen buldun. O senin sayfan.,DEMİR: Ve Mayıs. Onu sen buldun. O senin sayfan.,DEMIR: And Mayis. You found her. She is your page.,DEMIR: Und Mayis. Die hast du gefunden. Sie ist deine Seite.,DEMIR: Y Mayis. A ella la encontraste tú. Es tu página.,DEMIR : Et Mayis. C'est toi qui l'as trouvée. Elle est ta page.
+MAYIS: Kapağı taktım. On dört sayfa yerinde.,MAYIS: Kapağı taktım. On dört sayfa yerinde.,MAYIS: I've fitted the cover. Fourteen pages in place.,MAYIS: Ich habe den Deckel angebracht. Vierzehn Seiten sitzen.,MAYIS: He puesto la tapa. Catorce páginas en su sitio.,MAYIS : J'ai remis la couverture. Quatorze pages en place.
+BİBO: Bir sayfa boş.,BİBO: Bir sayfa boş.,BIBO: One page is blank.,BIBO: Eine Seite ist leer.,BIBO: Una página está en blanco.,BIBO : Une page est vierge.
+MUHTAR: Kasaba kış şenliği yapıyor. Meydanı size veriyoruz.,MUHTAR: Kasaba kış şenliği yapıyor. Meydanı size veriyoruz.,HEADMAN: The town is holding a winter festival. The square is yours.,ORTSVORSTEHER: Der Ort feiert ein Winterfest. Der Platz gehört euch.,ALCALDE: El pueblo hace una fiesta de invierno. La plaza es vuestra.,MAIRE : Le village organise une fête d'hiver. La place est à vous.
+BİBO: Hepimize.,BİBO: Hepimize.,BIBO: To all of us.,BIBO: Uns allen.,BIBO: A todos nosotros.,BIBO : À nous tous.
+MUHTAR: Öyle dedim zaten.,MUHTAR: Öyle dedim zaten.,HEADMAN: That's what I said.,ORTSVORSTEHER: Das sagte ich doch.,ALCALDE: Eso he dicho.,MAIRE : C'est ce que j'ai dit.
+PIXEL: Meydana yüz sandalye koyduk.,PIXEL: Meydana yüz sandalye koyduk.,PIXEL: We've put a hundred chairs in the square.,PIXEL: Wir haben hundert Stühle auf den Platz gestellt.,PIXEL: Hemos puesto cien sillas en la plaza.,PIXEL : On a mis cent chaises sur la place.
+MUHTAR: Az. İki yüz koy.,MUHTAR: Az. İki yüz koy.,HEADMAN: Not enough. Make it two hundred.,ORTSVORSTEHER: Zu wenig. Mach zweihundert.,ALCALDE: Pocas. Pon doscientas.,MAIRE : Pas assez. Mets-en deux cents.
+MAYIS: Kar başladı!,MAYIS: Kar başladı!,MAYIS: It's started snowing!,MAYIS: Es fängt an zu schneien!,MAYIS: ¡Ha empezado a nevar!,MAYIS : Il commence à neiger !
+KOKO: Hamur soğukta daha iyi dinlenir. Kar bizden yana.,KOKO: Hamur soğukta daha iyi dinlenir. Kar bizden yana.,KOKO: Dough rests better in the cold. The snow is on our side.,KOKO: Teig ruht besser in der Kälte. Der Schnee ist auf unserer Seite.,KOKO: La masa reposa mejor con frío. La nieve está de nuestra parte.,KOKO : La pâte repose mieux au froid. La neige est avec nous.
+KAPTAN DENİZ: Gemiyi kışlığa çektim. Bu şenliği kaçırmam.,KAPTAN DENİZ: Gemiyi kışlığa çektim. Bu şenliği kaçırmam.,CAPTAIN DENIZ: I've laid the ship up for winter. I'm not missing this festival.,KAPITÄN DENIZ: Das Schiff liegt im Winterlager. Dieses Fest lasse ich nicht aus.,CAPITÁN DENIZ: He amarrado el barco para el invierno. No me pierdo esta fiesta.,CAPITAINE DENIZ : J'ai mis le navire à l'hivernage. Je ne rate pas cette fête.
+DEDE TOHUM: Ben zaten hiç gitmedim ki.,DEDE TOHUM: Ben zaten hiç gitmedim ki.,GRANDPA SEED: I never went anywhere in the first place.,OPA SAMEN: Ich bin ja nie weggegangen.,ABUELO SEMILLA: Si yo nunca me fui.,PAPY GRAINE : De toute façon je ne suis jamais parti.
+BİBO: Tek bir uzun masa kuralım. Herkes aynı masada otursun.,BİBO: Tek bir uzun masa kuralım. Herkes aynı masada otursun.,BIBO: Let's set one long table. Everyone at the same table.,BIBO: Lasst uns eine lange Tafel decken. Alle an einem Tisch.,BIBO: Pongamos una sola mesa larga. Todos en la misma mesa.,BIBO : Dressons une seule longue table. Tout le monde à la même table.
+MUHTAR: Kasabada böyle şey yapılmadı hiç.,MUHTAR: Kasabada böyle şey yapılmadı hiç.,HEADMAN: This town has never done such a thing.,ORTSVORSTEHER: So etwas gab es hier noch nie.,ALCALDE: En este pueblo nunca se ha hecho algo así.,MAIRE : On n'a jamais fait ça dans ce village.
+BİBO: O zaman ilk biz yapalım.,BİBO: O zaman ilk biz yapalım.,BIBO: Then let us be the first.,BIBO: Dann sind wir die Ersten.,BIBO: Pues seamos los primeros.,BIBO : Alors soyons les premiers.
+KOKO: Ekmek benden.,KOKO: Ekmek benden.,KOKO: Bread's on me.,KOKO: Das Brot übernehme ich.,KOKO: El pan lo pongo yo.,"KOKO : Le pain, c'est moi."
+ŞEF ATEŞ: Ateş benden.,ŞEF ATEŞ: Ateş benden.,CHEF ATES: The fire's on me.,CHEFKOCH ATES: Das Feuer übernehme ich.,CHEF ATES: El fuego lo pongo yo.,"CHEF ATES : Le feu, c'est moi."
+SU: Kahve benden.,SU: Kahve benden.,SU: Coffee's on me.,SU: Den Kaffee übernehme ich.,SU: El café lo pongo yo.,"SU : Le café, c'est moi."
+DEDE TOHUM: Toprak benden.,DEDE TOHUM: Toprak benden.,GRANDPA SEED: The soil's on me.,OPA SAMEN: Die Erde übernehme ich.,ABUELO SEMILLA: La tierra la pongo yo.,"PAPY GRAINE : La terre, c'est moi."
+MAYIS: Peki siz ne yapacaksınız Bibo abi?,MAYIS: Peki siz ne yapacaksınız Bibo abi?,"MAYIS: And what will you do, Bibo?","MAYIS: Und was machst du, Bibo?","MAYIS: ¿Y usted qué hará, Bibo?","MAYIS : Et toi, Bibo, tu fais quoi ?"
+BİBO: Ben sandalye çekeceğim.,BİBO: Ben sandalye çekeceğim.,BIBO: I'll pull out the chairs.,BIBO: Ich rücke die Stühle zurecht.,BIBO: Yo acercaré las sillas.,"BIBO : Moi, je tirerai les chaises."
+NİNE: Elli yıldır bu meydanda yemek yenmedi.,NİNE: Elli yıldır bu meydanda yemek yenmedi.,GRANNY: No one has eaten in this square for fifty years.,OMA: Seit fünfzig Jahren hat auf diesem Platz niemand gegessen.,ABUELA: Hace cincuenta años que no se come en esta plaza.,MAMIE : Cela fait cinquante ans qu'on ne mange plus sur cette place.
+NİNE: Kimse ilk tabağı koymaya cesaret edemedi.,NİNE: Kimse ilk tabağı koymaya cesaret edemedi.,GRANNY: Nobody dared put down the first plate.,"OMA: Niemand traute sich, den ersten Teller hinzustellen.",ABUELA: Nadie se atrevió a poner el primer plato.,MAMIE : Personne n'a osé poser la première assiette.
+BİBO: Masanın başına bir boş sandalye koydum.,BİBO: Masanın başına bir boş sandalye koydum.,BIBO: I've set an empty chair at the head of the table.,BIBO: Am Kopf der Tafel steht ein leerer Stuhl.,BIBO: He puesto una silla vacía a la cabecera.,BIBO : J'ai mis une chaise vide en bout de table.
+DEMİR: Biliyorum kimin için.,DEMİR: Biliyorum kimin için.,DEMIR: I know who it's for.,"DEMIR: Ich weiss, für wen.",DEMIR: Sé para quién es.,DEMIR : Je sais pour qui.
+MUHTAR: Kasabalılar! Bu sofrayı kuran tek bir kişi değil.,MUHTAR: Kasabalılar! Bu sofrayı kuran tek bir kişi değil.,HEADMAN: People of the town! No single person set this table.,ORTSVORSTEHER: Leute! Diese Tafel hat nicht einer allein gedeckt.,ALCALDE: ¡Vecinos! Esta mesa no la ha puesto una sola persona.,MAIRE : Habitants ! Cette table n'a pas été dressée par une seule personne.
+MUHTAR: Ve kimse aç kalkmayacak.,MUHTAR: Ve kimse aç kalkmayacak.,HEADMAN: And nobody leaves hungry.,ORTSVORSTEHER: Und niemand geht hungrig.,ALCALDE: Y nadie se levantará con hambre.,MAIRE : Et personne ne repartira le ventre vide.
+MAYIS: Çocuklar mutfağa girmek istiyor.,MAYIS: Çocuklar mutfağa girmek istiyor.,MAYIS: The children want to come into the kitchen.,MAYIS: Die Kinder wollen in die Küche.,MAYIS: Los niños quieren entrar en la cocina.,MAYIS : Les enfants veulent entrer en cuisine.
+KOKO: Alsınlar önlükleri.,KOKO: Alsınlar önlükleri.,KOKO: Let them take the aprons.,KOKO: Sollen sie sich Schürzen nehmen.,KOKO: Que cojan los delantales.,KOKO : Qu'ils prennent les tabliers.
+ŞEF ATEŞ: Ama ateşe yaklaşmasınlar. Ben bakarım.,ŞEF ATEŞ: Ama ateşe yaklaşmasınlar. Ben bakarım.,CHEF ATES: But keep them away from the fire. I'll watch it.,CHEFKOCH ATES: Aber weg vom Feuer. Darauf passe ich auf.,CHEF ATES: Pero que no se acerquen al fuego. Yo vigilo.,CHEF ATES : Mais qu'ils ne s'approchent pas du feu. Je surveille.
+MAYIS: Bugün ben usta oldum galiba.,MAYIS: Bugün ben usta oldum galiba.,MAYIS: I think I became a master today.,"MAYIS: Ich glaube, heute bin ich Meisterin geworden.",MAYIS: Creo que hoy me he hecho maestra.,MAYIS : Je crois que je suis devenue maîtresse aujourd'hui.
+KOKO: Bir yılda mı?,KOKO: Bir yılda mı?,KOKO: In one year?,KOKO: In einem Jahr?,KOKO: ¿En un año?,KOKO : En un an ?
+MAYIS: Siz öğrettiniz.,MAYIS: Siz öğrettiniz.,MAYIS: You taught me.,MAYIS: Du hast es mir beigebracht.,MAYIS: Usted me enseñó.,MAYIS : C'est toi qui m'as appris.
+KOKO: Hayır. Sen öğrendin. Farkı büyük.,KOKO: Hayır. Sen öğrendin. Farkı büyük.,KOKO: No. You learned. That's a big difference.,KOKO: Nein. Du hast gelernt. Das ist ein grosser Unterschied.,KOKO: No. Tú aprendiste. La diferencia es grande.,KOKO : Non. C'est toi qui as appris. La différence est grande.
+SU: İki yüz on dört cümle oldu. Hepsi müşterilerden.,SU: İki yüz on dört cümle oldu. Hepsi müşterilerden.,SU: Two hundred and fourteen sentences now. All from customers.,SU: Zweihundertvierzehn Sätze. Alle von Gästen.,SU: Ya van doscientas catorce frases. Todas de clientes.,SU : Deux cent quatorze phrases. Toutes des clients.
+BİBO: Bu da bir defter.,BİBO: Bu da bir defter.,BIBO: That's a notebook too.,BIBO: Das ist auch ein Heft.,BIBO: Eso también es un cuaderno.,"BIBO : Ça aussi, c'est un carnet."
+SU: Bu SENİN defterin değil ama.,SU: Bu SENİN defterin değil ama.,SU: But it isn't YOUR notebook.,SU: Aber es ist nicht DEIN Heft.,SU: Pero no es TU cuaderno.,SU : Mais ce n'est pas TON carnet.
+KAPTAN DENİZ: Bu sandık artık boş. Sen doldur.,KAPTAN DENİZ: Bu sandık artık boş. Sen doldur.,CAPTAIN DENIZ: This crate is empty now. You fill it.,KAPITÄN DENIZ: Diese Kiste ist jetzt leer. Füll du sie.,CAPITÁN DENIZ: Este baúl está vacío. Llénalo tú.,CAPITAINE DENIZ : Cette caisse est vide maintenant. Remplis-la.
+BİBO: Neyle?,BİBO: Neyle?,BIBO: With what?,BIBO: Womit?,BIBO: ¿Con qué?,BIBO : Avec quoi ?
+KAPTAN DENİZ: Gideceğin yerlerle.,KAPTAN DENİZ: Gideceğin yerlerle.,CAPTAIN DENIZ: With the places you'll go.,"KAPITÄN DENIZ: Mit den Orten, die du sehen wirst.",CAPITÁN DENIZ: Con los lugares a los que irás.,CAPITAINE DENIZ : Avec les endroits où tu iras.
+DEDE TOHUM: Sırası geldi.,DEDE TOHUM: Sırası geldi.,GRANDPA SEED: The time has come.,OPA SAMEN: Die Zeit ist gekommen.,ABUELO SEMILLA: Ha llegado el momento.,PAPY GRAINE : Le moment est venu.
+BİBO: Neyin sırası?,BİBO: Neyin sırası?,BIBO: Time for what?,BIBO: Die Zeit wofür?,BIBO: ¿El momento de qué?,BIBO : Le moment de quoi ?
+"DEDE TOHUM: Zeynep bana bir cümle söyletmişti: 'Ona söyle, borcumu ödedim.'","DEDE TOHUM: Zeynep bana bir cümle söyletmişti: 'Ona söyle, borcumu ödedim.'",GRANDPA SEED: Zeynep made me promise one sentence: 'Tell them I paid my debt.',"OPA SAMEN: Zeynep liess mich einen Satz versprechen: 'Sag ihm, ich habe meine Schuld bezahlt.'",ABUELO SEMILLA: Zeynep me hizo prometer una frase: 'Dile que pagué mi deuda'.,PAPY GRAINE : Zeynep m'a fait promettre une phrase : « Dis-lui que j'ai payé ma dette. »
+BİBO: Ne borcu?,BİBO: Ne borcu?,BIBO: What debt?,BIBO: Welche Schuld?,BIBO: ¿Qué deuda?,BIBO : Quelle dette ?
+DEDE TOHUM: Gençken dükkânım battı. Zeynep üç yıl bedava un verdi.,DEDE TOHUM: Gençken dükkânım battı. Zeynep üç yıl bedava un verdi.,GRANDPA SEED: My shop went under when I was young. Zeynep gave me flour free for three years.,OPA SAMEN: Als junger Mann ging mein Laden pleite. Zeynep gab mir drei Jahre lang Mehl umsonst.,ABUELO SEMILLA: De joven quebré. Zeynep me dio harina gratis tres años.,"PAPY GRAINE : Jeune, ma boutique a coulé. Zeynep m'a donné de la farine gratuitement trois ans."
+"DEDE TOHUM: Sana kasa taşıdım, borç ödedim sandım. Meğer o başlangıçmış.","DEDE TOHUM: Sana kasa taşıdım, borç ödedim sandım. Meğer o başlangıçmış.",GRANDPA SEED: I carried crates for you thinking I'd repaid it. Turns out that was only the start.,"OPA SAMEN: Ich trug dir Kisten und dachte, ich hätte es abbezahlt. Es war nur der Anfang.",ABUELO SEMILLA: Te llevé cajas creyendo que saldaba la deuda. Resulta que era el principio.,PAPY GRAINE : Je t'ai porté des caisses en croyant rembourser. C'était seulement le début.
+"MAYIS: Bibo abi, son sayfa hâlâ boş.","MAYIS: Bibo abi, son sayfa hâlâ boş.","MAYIS: Bibo, the last page is still blank.","MAYIS: Bibo, die letzte Seite ist immer noch leer.","MAYIS: Bibo, la última página sigue en blanco.","MAYIS : Bibo, la dernière page est encore vierge."
+BİBO: Biliyorum. Ne yazacağımı da biliyorum.,BİBO: Biliyorum. Ne yazacağımı da biliyorum.,BIBO: I know. And I know what to write.,"BIBO: Ich weiss. Und ich weiss, was ich schreibe.",BIBO: Lo sé. Y sé qué voy a escribir.,BIBO : Je sais. Et je sais quoi écrire.
+KOKO: Ama o birinci sayfada yazıyor.,KOKO: Ama o birinci sayfada yazıyor.,KOKO: But that's written on the first page.,KOKO: Aber das steht auf der ersten Seite.,KOKO: Pero eso está en la primera página.,KOKO : Mais c'est écrit sur la première page.
+"BİBO: Evet. Defter böyle bitmiyor, böyle başlıyor.","BİBO: Evet. Defter böyle bitmiyor, böyle başlıyor.",BIBO: Yes. The notebook doesn't end that way — it begins that way.,"BIBO: Ja. So endet das Heft nicht, so beginnt es.",BIBO: Sí. El cuaderno no termina así: empieza así.,"BIBO : Oui. Le carnet ne finit pas ainsi, il commence ainsi."
+BİBO: Defteri dükkâna koymuyorum. Meydana koyuyorum.,BİBO: Defteri dükkâna koymuyorum. Meydana koyuyorum.,BIBO: I'm not putting the notebook in the shop. I'm putting it in the square.,BIBO: Ich lege das Heft nicht in den Laden. Ich lege es auf den Platz.,BIBO: No pongo el cuaderno en la tienda. Lo pongo en la plaza.,BIBO : Je ne mets pas le carnet dans la boutique. Je le mets sur la place.
+MUHTAR: Ya çalınırsa?,MUHTAR: Ya çalınırsa?,HEADMAN: What if it's stolen?,ORTSVORSTEHER: Und wenn es gestohlen wird?,ALCALDE: ¿Y si lo roban?,MAIRE : Et si on le vole ?
+BİBO: Çalınamaz. Kopyalanır.,BİBO: Çalınamaz. Kopyalanır.,BIBO: It can't be stolen. It can be copied.,BIBO: Es kann nicht gestohlen werden. Nur kopiert.,BIBO: No se puede robar. Se copia.,BIBO : On ne peut pas le voler. On le copie.
+PIXEL: On yedi kişi defteri elle kopyaladı.,PIXEL: On yedi kişi defteri elle kopyaladı.,PIXEL: Seventeen people have copied the notebook by hand.,PIXEL: Siebzehn Leute haben das Heft abgeschrieben.,PIXEL: Diecisiete personas han copiado el cuaderno a mano.,PIXEL : Dix-sept personnes ont recopié le carnet à la main.
+SU: Yarın kırk olur.,SU: Yarın kırk olur.,SU: Tomorrow it'll be forty.,SU: Morgen sind es vierzig.,SU: Mañana serán cuarenta.,"SU : Demain, ils seront quarante."
+DEMİR: Zeynep tam bunu istiyordu.,DEMİR: Zeynep tam bunu istiyordu.,DEMIR: This is exactly what Zeynep wanted.,DEMIR: Genau das wollte Zeynep.,DEMIR: Esto es justo lo que quería Zeynep.,DEMIR : C'est exactement ce que voulait Zeynep.
+"BİBO: Nine, dükkânı açtım.","BİBO: Nine, dükkânı açtım.","BIBO: Grandma, I opened the shop.","BIBO: Oma, ich habe den Laden eröffnet.","BIBO: Abuela, he abierto la tienda.","BIBO : Mamie, j'ai ouvert la boutique."
+BİBO: Ama asıl açtığım dükkân değilmiş.,BİBO: Ama asıl açtığım dükkân değilmiş.,BIBO: But it turns out a shop isn't what I opened.,"BIBO: Aber es war gar kein Laden, den ich eröffnet habe.",BIBO: Pero resulta que no abrí una tienda.,BIBO : Mais ce n'est pas une boutique que j'ai ouverte.
+BİBO: Sofraymış.,BİBO: Sofraymış.,BIBO: It was a table.,BIBO: Es war eine Tafel.,BIBO: Era una mesa.,BIBO : C'était une table.
+MKT_TIP_MERGE,"AYNI İKİ ÜRÜNÜ ÜST ÜSTE SÜRÜKLE","DRAG TWO MATCHING ITEMS TOGETHER","ZIEH ZWEI GLEICHE WAREN ZUSAMMEN","ARRASTRA DOS ARTÍCULOS IGUALES JUNTOS","FAIS GLISSER DEUX ARTICLES IDENTIQUES"
+MKT_F_CUSTOMER_LEFT,Müşteri beklemekten vazgeçti,A customer got tired of waiting,Ein Kunde hatte das Warten satt,Un cliente se cansó de esperar,Un client s'est lassé d'attendre
+MKT_DEMAND_TODAY,Bugün pazar %s istiyor,Today the market wants %s,Heute möchte der Markt %s,Hoy el mercado quiere %s,Aujourd'hui le marché veut %s
+SHELL_CR_MUSIC_OWN,Müzik © Umuty — özgün, kod ile bestelendi.,Music © Umuty — original, composed in code.,Musik © Umuty — original, im Code komponiert.,Música © Umuty — original, compuesta en código.,Musique © Umuty — originale, composée en code.

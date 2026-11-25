@@ -1,0 +1,362 @@
+[
+ {
+  "id": "pazar_sandik",
+  "bolge": 0,
+  "mekanik": "sandik",
+  "yuva": 0,
+  "ad": "Sandık",
+  "renk": "#C9803E",
+  "zincir": 0
+ },
+ {
+  "id": "pazar_saksi",
+  "bolge": 0,
+  "mekanik": "saksi",
+  "yuva": 1,
+  "ad": "Fide Saksısı",
+  "renk": "#8FBF5A",
+  "zincir": 1
+ },
+ {
+  "id": "pazar_firin",
+  "bolge": 0,
+  "mekanik": "firin",
+  "yuva": 2,
+  "ad": "Fırın",
+  "renk": "#FF8A3E",
+  "zincir": 2
+ },
+ {
+  "id": "pazar_devir_3",
+  "bolge": 0,
+  "mekanik": "sandik",
+  "yuva": 3,
+  "ad": "Kasa",
+  "renk": "#B4772F",
+  "zincir": 3
+ },
+ {
+  "id": "pazar_devir_4",
+  "bolge": 0,
+  "mekanik": "saksi",
+  "yuva": 4,
+  "ad": "Sera",
+  "renk": "#6FBF4A",
+  "zincir": 4
+ },
+ {
+  "id": "manav_sandik",
+  "bolge": 1,
+  "mekanik": "sandik",
+  "yuva": 0,
+  "ad": "Kasa",
+  "renk": "#B4772F",
+  "zincir": 3
+ },
+ {
+  "id": "manav_saksi",
+  "bolge": 1,
+  "mekanik": "saksi",
+  "yuva": 1,
+  "ad": "Sera",
+  "renk": "#6FBF4A",
+  "zincir": 4
+ },
+ {
+  "id": "manav_firin",
+  "bolge": 1,
+  "mekanik": "firin",
+  "yuva": 2,
+  "ad": "Terazi",
+  "renk": "#E8A33D",
+  "zincir": 5
+ },
+ {
+  "id": "manav_devir_1",
+  "bolge": 1,
+  "mekanik": "saksi",
+  "yuva": 3,
+  "ad": "Fide Saksısı",
+  "renk": "#8FBF5A",
+  "zincir": 1
+ },
+ {
+  "id": "manav_devir_2",
+  "bolge": 1,
+  "mekanik": "firin",
+  "yuva": 4,
+  "ad": "Fırın",
+  "renk": "#FF8A3E",
+  "zincir": 2
+ },
+ {
+  "id": "firin_sandik",
+  "bolge": 2,
+  "mekanik": "sandik",
+  "yuva": 0,
+  "ad": "Un Çuvalı",
+  "renk": "#D8C09A",
+  "zincir": 6
+ },
+ {
+  "id": "firin_saksi",
+  "bolge": 2,
+  "mekanik": "saksi",
+  "yuva": 1,
+  "ad": "Maya Kabı",
+  "renk": "#C8A24A",
+  "zincir": 7
+ },
+ {
+  "id": "firin_firin",
+  "bolge": 2,
+  "mekanik": "firin",
+  "yuva": 2,
+  "ad": "Taş Fırın",
+  "renk": "#E2622F",
+  "zincir": 8
+ },
+ {
+  "id": "firin_devir_4",
+  "bolge": 2,
+  "mekanik": "saksi",
+  "yuva": 3,
+  "ad": "Sera",
+  "renk": "#6FBF4A",
+  "zincir": 4
+ },
+ {
+  "id": "firin_devir_5",
+  "bolge": 2,
+  "mekanik": "firin",
+  "yuva": 4,
+  "ad": "Terazi",
+  "renk": "#E8A33D",
+  "zincir": 5
+ },
+ {
+  "id": "izgara_sandik",
+  "bolge": 3,
+  "mekanik": "sandik",
+  "yuva": 0,
+  "ad": "Kömür Kutusu",
+  "renk": "#4A4A52",
+  "zincir": 9
+ },
+ {
+  "id": "izgara_saksi",
+  "bolge": 3,
+  "mekanik": "saksi",
+  "yuva": 1,
+  "ad": "Marine Kabı",
+  "renk": "#A8523A",
+  "zincir": 10
+ },
+ {
+  "id": "izgara_firin",
+  "bolge": 3,
+  "mekanik": "firin",
+  "yuva": 2,
+  "ad": "Izgara",
+  "renk": "#FF6A2A",
+  "zincir": 11
+ },
+ {
+  "id": "izgara_devir_7",
+  "bolge": 3,
+  "mekanik": "saksi",
+  "yuva": 3,
+  "ad": "Maya Kabı",
+  "renk": "#C8A24A",
+  "zincir": 7
+ },
+ {
+  "id": "izgara_devir_8",
+  "bolge": 3,
+  "mekanik": "firin",
+  "yuva": 4,
+  "ad": "Taş Fırın",
+  "renk": "#E2622F",
+  "zincir": 8
+ },
+ {
+  "id": "deniz_sandik",
+  "bolge": 4,
+  "mekanik": "sandik",
+  "yuva": 0,
+  "ad": "Buz Kasası",
+  "renk": "#7FC8F5",
+  "zincir": 12
+ },
+ {
+  "id": "deniz_saksi",
+  "bolge": 4,
+  "mekanik": "saksi",
+  "yuva": 1,
+  "ad": "Pirinç Küpü",
+  "renk": "#EDE3C8",
+  "zincir": 13
+ },
+ {
+  "id": "deniz_firin",
+  "bolge": 4,
+  "mekanik": "firin",
+  "yuva": 2,
+  "ad": "Buhar Tenceresi",
+  "renk": "#C0C6CC",
+  "zincir": 14
+ },
+ {
+  "id": "deniz_devir_10",
+  "bolge": 4,
+  "mekanik": "saksi",
+  "yuva": 3,
+  "ad": "Marine Kabı",
+  "renk": "#A8523A",
+  "zincir": 10
+ },
+ {
+  "id": "deniz_devir_11",
+  "bolge": 4,
+  "mekanik": "firin",
+  "yuva": 4,
+  "ad": "Izgara",
+  "renk": "#FF6A2A",
+  "zincir": 11
+ },
+ {
+  "id": "icecek_sandik",
+  "bolge": 5,
+  "mekanik": "sandik",
+  "yuva": 0,
+  "ad": "Kasa Rafı",
+  "renk": "#8A6FB0",
+  "zincir": 15
+ },
+ {
+  "id": "icecek_saksi",
+  "bolge": 5,
+  "mekanik": "saksi",
+  "yuva": 1,
+  "ad": "Damıtıcı",
+  "renk": "#9FD8C8",
+  "zincir": 16
+ },
+ {
+  "id": "icecek_firin",
+  "bolge": 5,
+  "mekanik": "firin",
+  "yuva": 2,
+  "ad": "Espresso",
+  "renk": "#5A3A2A",
+  "zincir": 17
+ },
+ {
+  "id": "icecek_devir_13",
+  "bolge": 5,
+  "mekanik": "saksi",
+  "yuva": 3,
+  "ad": "Pirinç Küpü",
+  "renk": "#EDE3C8",
+  "zincir": 13
+ },
+ {
+  "id": "icecek_devir_14",
+  "bolge": 5,
+  "mekanik": "firin",
+  "yuva": 4,
+  "ad": "Buhar Tenceresi",
+  "renk": "#C0C6CC",
+  "zincir": 14
+ },
+ {
+  "id": "mutfak_sandik",
+  "bolge": 6,
+  "mekanik": "sandik",
+  "yuva": 0,
+  "ad": "Alet Çekmecesi",
+  "renk": "#8C8C94",
+  "zincir": 18
+ },
+ {
+  "id": "mutfak_saksi",
+  "bolge": 6,
+  "mekanik": "saksi",
+  "yuva": 1,
+  "ad": "Kurutma Rafı",
+  "renk": "#B8B2A0",
+  "zincir": 19
+ },
+ {
+  "id": "mutfak_firin",
+  "bolge": 6,
+  "mekanik": "firin",
+  "yuva": 2,
+  "ad": "Ocak",
+  "renk": "#FF9E3D",
+  "zincir": 20
+ },
+ {
+  "id": "mutfak_devir_16",
+  "bolge": 6,
+  "mekanik": "saksi",
+  "yuva": 3,
+  "ad": "Damıtıcı",
+  "renk": "#9FD8C8",
+  "zincir": 16
+ },
+ {
+  "id": "mutfak_devir_17",
+  "bolge": 6,
+  "mekanik": "firin",
+  "yuva": 4,
+  "ad": "Espresso",
+  "renk": "#5A3A2A",
+  "zincir": 17
+ },
+ {
+  "id": "senlik_sandik",
+  "bolge": 7,
+  "mekanik": "sandik",
+  "yuva": 0,
+  "ad": "Hediye Kutusu",
+  "renk": "#D8443C",
+  "zincir": 21
+ },
+ {
+  "id": "senlik_saksi",
+  "bolge": 7,
+  "mekanik": "saksi",
+  "yuva": 1,
+  "ad": "Kar Yığını",
+  "renk": "#DCE8F0",
+  "zincir": 22
+ },
+ {
+  "id": "senlik_firin",
+  "bolge": 7,
+  "mekanik": "firin",
+  "yuva": 2,
+  "ad": "Şömine",
+  "renk": "#FF7A45",
+  "zincir": 23
+ },
+ {
+  "id": "senlik_devir_19",
+  "bolge": 7,
+  "mekanik": "saksi",
+  "yuva": 3,
+  "ad": "Kurutma Rafı",
+  "renk": "#B8B2A0",
+  "zincir": 19
+ },
+ {
+  "id": "senlik_devir_20",
+  "bolge": 7,
+  "mekanik": "firin",
+  "yuva": 4,
+  "ad": "Ocak",
+  "renk": "#FF9E3D",
+  "zincir": 20
+ }
+]

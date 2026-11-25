@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "game_id": "merge_meme_market",
+  "public_name": "Merge Meme Market",
+  "runtime_roots": [
+    "games/merge-shitpost-market/godot/assets",
+    "games/merge-shitpost-market/godot/audio"
+  ],
+  "allowed_license_status": [
+    "internal_original",
+    "cc0_1_0",
+    "public_domain",
+    "ofl_1_1"
+  ],
+  "banned_material": [
+    "brand_logos",
+    "real_meme_faces",
+    "celebrity_or_streamer_likeness",
+    "song_clips",
+    "fan_art",
+    "social_media_screenshots",
+    "unclear_no_copyright_claims"
+  ],
+  "external_sources": [],
+  "assets": [
+    {
+      "asset_id": "merge_market_production_atlas_v1",
+      "source_path": "games/merge-shitpost-market/godot/data/atlas_sources/merge_market_production_atlas_v1.json",
+      "export_target": "games/merge-shitpost-market/godot/assets/generated/merge_market_production_atlas_v1.png",
+      "license_status": "internal_original",
+      "usage": "production_sprite_atlas_seed"
+    }
+  ],
+  "audio": [
+    {
+      "asset_id": "merge_shitpost_market_audio_ui_select",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_select.ogg",
+      "export_target": "games/merge-shitpost-market/godot/audio/cc0/kenney/common/ui_select.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "merge_shitpost_market_audio_ui_confirm",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_confirm.ogg",
+      "export_target": "games/merge-shitpost-market/godot/audio/cc0/kenney/common/ui_confirm.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "merge_shitpost_market_audio_ui_back",
+      "source_path": "audio/rendered/cc0/kenney/common/ui_back.ogg",
+      "export_target": "games/merge-shitpost-market/godot/audio/cc0/kenney/common/ui_back.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "merge_shitpost_market_audio_merge_pop",
+      "source_path": "audio/rendered/cc0/kenney/merge-meme-market/merge_pop.ogg",
+      "export_target": "games/merge-shitpost-market/godot/audio/cc0/kenney/merge-meme-market/merge_pop.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "merge_shitpost_market_audio_merge_win",
+      "source_path": "audio/rendered/cc0/kenney/merge-meme-market/merge_win.ogg",
+      "export_target": "games/merge-shitpost-market/godot/audio/cc0/kenney/merge-meme-market/merge_win.ogg",
+      "license_status": "cc0_1_0",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "merge_shitpost_market_audio_merge_loop",
+      "source_path": "audio/rendered/merge-meme-market/merge_loop.wav",
+      "export_target": "games/merge-shitpost-market/godot/audio/merge-meme-market/merge_loop.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_pop_v01",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_pop_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_pop/merge_pop_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_pop_v02",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_pop_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_pop/merge_pop_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_pop_v03",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_pop_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_pop/merge_pop_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_combo_v01",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_combo_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_combo/merge_combo_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_combo_v02",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_combo_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_combo/merge_combo_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_combo_v03",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_combo_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_combo/merge_combo_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_event_booth_v01",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_event_booth_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_event_booth/merge_event_booth_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_event_booth_v02",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_event_booth_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_event_booth/merge_event_booth_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_event_booth_v03",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_event_booth_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_event_booth/merge_event_booth_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_win_v01",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_win_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_win/merge_win_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_win_v02",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_win_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_win/merge_win_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_merge_win_v03",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/merge_win_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/merge_win/merge_win_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_ui_confirm_v01",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/ui_confirm_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/ui_confirm/ui_confirm_v01.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_ui_confirm_v02",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/ui_confirm_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/ui_confirm/ui_confirm_v02.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    },
+    {
+      "asset_id": "merge_meme_market_audio_variant_ui_confirm_v03",
+      "source_path": "games/merge-shitpost-market/godot/data/audio_sources/ui_confirm_variants.json",
+      "export_target": "games/merge-shitpost-market/godot/audio/internal/variants/ui_confirm/ui_confirm_v03.wav",
+      "license_status": "internal_original",
+      "usage": "runtime_audio_sfx_variant"
+    }
+  ]
+}

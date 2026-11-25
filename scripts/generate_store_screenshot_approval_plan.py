@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Generate live-capture approval plans for store screenshot candidates."""
+
+from __future__ import annotations
+
+import json
+from collections import Counter
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+STORE_ROOT = ROOT / "store"
+GAME_SLUGS = [
+    "meme-dash-arena",
+    "merge-shitpost-market",
+    "parkur-fail-simulator",
+    "chaos-street-arena",
+]
+TARGET_LABELS = {
+    "apple_iphone_6_9": "Apple iPhone 6.9 screenshot upload",
+    "apple_ipad_13": "Apple iPad 13 screenshot upload",
+    "google_phone": "Google Play phone screenshot upload",
+}
+
+
+def load_json(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write_json(path: Path, payload: dict) -> None:
+    path.write_text(json.dumps(payload, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
+
+
+def approval_entry(slug: str, screenshot: dict) -> dict:
+    target = str(screenshot.get("target", "google_phone"))
+    locale = str(screenshot.get("locale", "en"))
+    stage_id = int(screenshot.get("stage_id", 1))
+    return {
+        "game_slug": slug,
+        "locale": locale,
+        "target": target,
+        "index": int(screenshot.get("index", 1)),
+        "candidate_path": screenshot.get("path", ""),
+        "candidate_source": "metadata_backed_composite",
+        "candidate_license_status": screenshot.get("license_status", "internal_original"),
+        "target_label": TARGET_LABELS.get(target, target),
+        "target_width": int(screenshot.get("width", 0)),
+        "target_height": int(screenshot.get("height", 0)),
+        "runtime_project_path": f"games/{slug}/godot",
+        "runtime_scene": "res://scenes/main.tscn",
+        "runtime_stage_source": screenshot.get("runtime_stage_source", f"games/{slug}/godot/data/stages.json"),
+        "capture_stage_id": stage_id,
+        "capture_stage_display_name": screenshot.get("display_name", ""),
+        "capture_locale": locale,
+        "approval_status": "pending_live_capture_review",
+        "upload_preview_status": "not_uploaded",
+        "replacement_policy": "approve candidate only after upload-preview review, otherwise replace with a live gameplay capture from the listed stage",
+        "must_show": [
+            str(screenshot.get("title", "")),
+            str(screenshot.get("subtitle", "")),
+            str(screenshot.get("display_name", "")),
+            "visible polished runtime gameplay or metadata-backed scene composition",
+            "no real meme faces, brands, copyrighted characters, song references, celebrity likenesses, or social-media screenshots",
+        ],
+        "acceptance_criteria": [
+            "image dimensions match the store target exactly",
+            "text is readable in the target locale without clipping or overlap",
+            "visuals are representative of the listed runtime stage and current in-game systems",
+            "candidate uses only internal-original or documented OFL/CC0-safe assets",
+            "App Store Connect or Google Play upload preview has no unsafe crop, scaling, or readability issue",
+        ],
+        "review_evidence_required": [
+            "upload preview screenshot or live device capture path",
+            "reviewer initials/date",
+            "final decision: approved_candidate or replaced_with_live_capture",
+        ],
+    }
+
+
+def generate_for_game(slug: str) -> dict:
+    manifest_path = STORE_ROOT / slug / "screenshots" / "screenshot_manifest.json"
+    manifest = load_json(manifest_path)
+    screenshots = manifest.get("screenshots", [])
+    entries = [approval_entry(slug, screenshot) for screenshot in screenshots]
+    counts = Counter(entry["approval_status"] for entry in entries)
+    target_counts = Counter(entry["target"] for entry in entries)
+    locale_counts = Counter(entry["locale"] for entry in entries)
+    plan_path = STORE_ROOT / slug / "screenshots" / "screenshot_approval_plan.json"
+    plan = {
+        "schema_version": 1,
+        "game_slug": slug,
+        "source": "scripts/generate_store_screenshot_approval_plan.py",
+        "screenshot_manifest_path": str(manifest_path.relative_to(ROOT)),
+        "total_candidates": len(entries),
+        "approval_status_counts": dict(sorted(counts.items())),
+        "target_counts": dict(sorted(target_counts.items())),
+        "locale_counts": dict(sorted(locale_counts.items())),
+        "strict_release_gate": "all entries must be approved_candidate or replaced_with_live_capture before strict release",
+        "entries": entries,
+    }
+    write_json(plan_path, plan)
+    manifest["approval_plan_path"] = str(plan_path.relative_to(ROOT))
+    manifest["approval_status_counts"] = plan["approval_status_counts"]
+    manifest["strict_release_gate"] = plan["strict_release_gate"]
+    write_json(manifest_path, manifest)
+    return plan
+
+
+def write_status(plans: list[dict]) -> None:
+    lines = [
+        "# Store Screenshot Approval Status",
+        "",
+        "Generated by `scripts/generate_store_screenshot_approval_plan.py`.",
+        "",
+        "These plans do not claim final approval. They turn the remaining live-capture/upload-preview review into a tracked release gate.",
+        "",
+        "| Game | Candidates | Pending | Plan |",
+        "| --- | ---: | ---: | --- |",
+    ]
+    for plan in plans:
+        slug = plan["game_slug"]
+        pending = int(plan.get("approval_status_counts", {}).get("pending_live_capture_review", 0))
+        plan_path = f"store/{slug}/screenshots/screenshot_approval_plan.json"
+        lines.append(f"| `{slug}` | {plan['total_candidates']} | {pending} | `{plan_path}` |")
+    lines.extend(
+        [
+            "",
+            "Strict release requirement: every entry must have upload-preview or live-capture evidence and a final approval decision.",
+        ]
+    )
+    (STORE_ROOT / "SCREENSHOT_APPROVAL_STATUS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def main() -> int:
+    plans = [generate_for_game(slug) for slug in GAME_SLUGS]
+    write_status(plans)
+    print(f"Generated screenshot approval plans for {len(plans)} games.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

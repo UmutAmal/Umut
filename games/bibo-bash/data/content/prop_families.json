@@ -1,0 +1,1028 @@
+{
+ "families": [
+  {
+   "id": "prop_box",
+   "name": "Kasa",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/box.glb"
+  },
+  {
+   "id": "prop_box_large",
+   "name": "Büyük Kasa",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/box-large.glb"
+  },
+  {
+   "id": "prop_box_open",
+   "name": "Açık Kasa",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/box-open.glb"
+  },
+  {
+   "id": "prop_box_large_open",
+   "name": "Devrik Kasa",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/box-large-open.glb"
+  },
+  {
+   "id": "prop_chest",
+   "name": "Sandık",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/chest.glb"
+  },
+  {
+   "id": "prop_barrel",
+   "name": "Fıçı",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/barrel.glb"
+  },
+  {
+   "id": "prop_barrel_open",
+   "name": "Açık Fıçı",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/barrel-open.glb"
+  },
+  {
+   "id": "prop_bench",
+   "name": "Bank",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/bench.glb"
+  },
+  {
+   "id": "prop_bench_short",
+   "name": "Kısa Bank",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/bench-short.glb"
+  },
+  {
+   "id": "prop_resource_planks",
+   "name": "Kereste",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/resource-planks.glb"
+  },
+  {
+   "id": "prop_resource_wood",
+   "name": "Odun Yığını",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/resource-wood.glb"
+  },
+  {
+   "id": "prop_signpost",
+   "name": "Tabela",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/signpost.glb"
+  },
+  {
+   "id": "prop_signpost_single",
+   "name": "Tek Tabela",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/signpost-single.glb"
+  },
+  {
+   "id": "prop_fence",
+   "name": "Çit",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/fence.glb"
+  },
+  {
+   "id": "prop_fence_doorway",
+   "name": "Çit Kapısı",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/fence-doorway.glb"
+  },
+  {
+   "id": "prop_fence_fortified",
+   "name": "Takviyeli Çit",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/fence-fortified.glb"
+  },
+  {
+   "id": "prop_sled",
+   "name": "Kızak",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/sled.glb"
+  },
+  {
+   "id": "prop_sled_long",
+   "name": "Uzun Kızak",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/sled-long.glb"
+  },
+  {
+   "id": "prop_bedroll_frame",
+   "name": "Karyola",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/bedroll-frame.glb"
+  },
+  {
+   "id": "prop_floor_wood",
+   "name": "Ahşap Zemin",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/floor-wood.glb"
+  },
+  {
+   "id": "prop_floor_old",
+   "name": "Eski Zemin",
+   "malzeme": "tahta",
+   "health": 2,
+   "hype_value": 50,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 6,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "snappy_splinter: kısa çatırtı, 6 kıymık dışa-yukarı, 0.15 sn toparlanma",
+   "model": "res://assets/models/props2/floor-old.glb"
+  },
+  {
+   "id": "prop_metal_panel",
+   "name": "Metal Panel",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/metal-panel.glb"
+  },
+  {
+   "id": "prop_metal_panel_narrow",
+   "name": "Dar Panel",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/metal-panel-narrow.glb"
+  },
+  {
+   "id": "prop_metal_panel_screws",
+   "name": "Vidalı Panel",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/metal-panel-screws.glb"
+  },
+  {
+   "id": "prop_metal_panel_screws_half",
+   "name": "Yarım Panel",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/metal-panel-screws-half.glb"
+  },
+  {
+   "id": "prop_metal_panel_screws_narrow",
+   "name": "İnce Panel",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/metal-panel-screws-narrow.glb"
+  },
+  {
+   "id": "prop_structure_metal",
+   "name": "Metal Yapı",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/structure-metal.glb"
+  },
+  {
+   "id": "prop_structure_metal_wall",
+   "name": "Metal Duvar",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/structure-metal-wall.glb"
+  },
+  {
+   "id": "prop_structure_metal_roof",
+   "name": "Metal Çatı",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/structure-metal-roof.glb"
+  },
+  {
+   "id": "prop_structure_metal_floor",
+   "name": "Metal Zemin",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/structure-metal-floor.glb"
+  },
+  {
+   "id": "prop_structure_metal_doorway",
+   "name": "Metal Kapı",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/structure-metal-doorway.glb"
+  },
+  {
+   "id": "prop_bucket",
+   "name": "Kova",
+   "malzeme": "plastik",
+   "health": 2,
+   "hype_value": 60,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 8,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "bouncy_snap: zıplayan parçalar, tiz kırılma",
+   "model": "res://assets/models/props2/bucket.glb"
+  },
+  {
+   "id": "prop_cash_register",
+   "name": "Yazar Kasa",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/cash-register.glb"
+  },
+  {
+   "id": "prop_ticket_machine",
+   "name": "Bilet Makinesi",
+   "malzeme": "plastik",
+   "health": 2,
+   "hype_value": 60,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 8,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "bouncy_snap: zıplayan parçalar, tiz kırılma",
+   "model": "res://assets/models/props2/ticket-machine.glb"
+  },
+  {
+   "id": "prop_lantern",
+   "name": "Fener",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/lantern.glb"
+  },
+  {
+   "id": "prop_lantern_hanging",
+   "name": "Asma Fener",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/lantern-hanging.glb"
+  },
+  {
+   "id": "prop_column",
+   "name": "Sütun",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/column.glb"
+  },
+  {
+   "id": "prop_tool_axe",
+   "name": "Balta",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/tool-axe.glb"
+  },
+  {
+   "id": "prop_tool_hammer",
+   "name": "Çekiç",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/tool-hammer.glb"
+  },
+  {
+   "id": "prop_tool_pickaxe",
+   "name": "Kazma",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/tool-pickaxe.glb"
+  },
+  {
+   "id": "prop_tool_hoe",
+   "name": "Çapa",
+   "malzeme": "metal",
+   "health": 4,
+   "hype_value": 90,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 4,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "clang_dent: çınlayan darbe, ağır parça, uzun sönüm",
+   "model": "res://assets/models/props2/tool-hoe.glb"
+  },
+  {
+   "id": "prop_bottle",
+   "name": "Şişe",
+   "malzeme": "cam",
+   "health": 1,
+   "hype_value": 120,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 12,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "shatter_spray: tek vuruşta patlar, 12 küçük parça geniş yayılır",
+   "model": "res://assets/models/props2/bottle.glb"
+  },
+  {
+   "id": "prop_bottle_large",
+   "name": "Büyük Şişe",
+   "malzeme": "cam",
+   "health": 1,
+   "hype_value": 120,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 12,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "shatter_spray: tek vuruşta patlar, 12 küçük parça geniş yayılır",
+   "model": "res://assets/models/props2/bottle-large.glb"
+  },
+  {
+   "id": "prop_cabin_window_a",
+   "name": "Pencere",
+   "malzeme": "cam",
+   "health": 1,
+   "hype_value": 120,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 12,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "shatter_spray: tek vuruşta patlar, 12 küçük parça geniş yayılır",
+   "model": "res://assets/models/props2/cabin-window-a.glb"
+  },
+  {
+   "id": "prop_cabin_window_b",
+   "name": "İkinci Pencere",
+   "malzeme": "cam",
+   "health": 1,
+   "hype_value": 120,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 12,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "shatter_spray: tek vuruşta patlar, 12 küçük parça geniş yayılır",
+   "model": "res://assets/models/props2/cabin-window-b.glb"
+  },
+  {
+   "id": "prop_cabin_window_c",
+   "name": "Üçüncü Pencere",
+   "malzeme": "cam",
+   "health": 1,
+   "hype_value": 120,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 12,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "shatter_spray: tek vuruşta patlar, 12 küçük parça geniş yayılır",
+   "model": "res://assets/models/props2/cabin-window-c.glb"
+  },
+  {
+   "id": "prop_cabin_window_large",
+   "name": "Geniş Pencere",
+   "malzeme": "cam",
+   "health": 1,
+   "hype_value": 120,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 12,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "shatter_spray: tek vuruşta patlar, 12 küçük parça geniş yayılır",
+   "model": "res://assets/models/props2/cabin-window-large.glb"
+  },
+  {
+   "id": "prop_lights_colored",
+   "name": "Renkli Işık",
+   "malzeme": "plastik",
+   "health": 2,
+   "hype_value": 60,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 8,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "bouncy_snap: zıplayan parçalar, tiz kırılma",
+   "model": "res://assets/models/props2/lights-colored.glb"
+  },
+  {
+   "id": "prop_lights_red",
+   "name": "Kırmızı Işık",
+   "malzeme": "plastik",
+   "health": 2,
+   "hype_value": 60,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 8,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "bouncy_snap: zıplayan parçalar, tiz kırılma",
+   "model": "res://assets/models/props2/lights-red.glb"
+  },
+  {
+   "id": "prop_lights_green",
+   "name": "Yeşil Işık",
+   "malzeme": "plastik",
+   "health": 2,
+   "hype_value": 60,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 8,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "bouncy_snap: zıplayan parçalar, tiz kırılma",
+   "model": "res://assets/models/props2/lights-green.glb"
+  },
+  {
+   "id": "prop_tent",
+   "name": "Çadır",
+   "malzeme": "kumas",
+   "health": 2,
+   "hype_value": 40,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 3,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "muffled_flop: boğuk düşüş, az parça, hızlı durur",
+   "model": "res://assets/models/props2/tent.glb"
+  },
+  {
+   "id": "prop_tent_canvas",
+   "name": "Branda Çadır",
+   "malzeme": "kumas",
+   "health": 2,
+   "hype_value": 40,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 3,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "muffled_flop: boğuk düşüş, az parça, hızlı durur",
+   "model": "res://assets/models/props2/tent-canvas.glb"
+  },
+  {
+   "id": "prop_tent_canvas_half",
+   "name": "Yarım Çadır",
+   "malzeme": "kumas",
+   "health": 2,
+   "hype_value": 40,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 3,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "muffled_flop: boğuk düşüş, az parça, hızlı durur",
+   "model": "res://assets/models/props2/tent-canvas-half.glb"
+  },
+  {
+   "id": "prop_structure_canvas",
+   "name": "Branda",
+   "malzeme": "kumas",
+   "health": 2,
+   "hype_value": 40,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 3,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "muffled_flop: boğuk düşüş, az parça, hızlı durur",
+   "model": "res://assets/models/props2/structure-canvas.glb"
+  },
+  {
+   "id": "prop_bedroll",
+   "name": "Yatak Rulosu",
+   "malzeme": "kumas",
+   "health": 2,
+   "hype_value": 40,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 3,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "muffled_flop: boğuk düşüş, az parça, hızlı durur",
+   "model": "res://assets/models/props2/bedroll.glb"
+  },
+  {
+   "id": "prop_bedroll_packed",
+   "name": "Sarılı Yatak",
+   "malzeme": "kumas",
+   "health": 2,
+   "hype_value": 40,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 3,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "muffled_flop: boğuk düşüş, az parça, hızlı durur",
+   "model": "res://assets/models/props2/bedroll-packed.glb"
+  },
+  {
+   "id": "prop_rock_a",
+   "name": "Kaya",
+   "malzeme": "tas",
+   "health": 5,
+   "hype_value": 110,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 5,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "crack_rubble: gecikmeli çatlama, ağır moloz, yerde kalır",
+   "model": "res://assets/models/props2/rock-a.glb"
+  },
+  {
+   "id": "prop_rock_b",
+   "name": "İkinci Kaya",
+   "malzeme": "tas",
+   "health": 5,
+   "hype_value": 110,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 5,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "crack_rubble: gecikmeli çatlama, ağır moloz, yerde kalır",
+   "model": "res://assets/models/props2/rock-b.glb"
+  },
+  {
+   "id": "prop_rock_c",
+   "name": "Üçüncü Kaya",
+   "malzeme": "tas",
+   "health": 5,
+   "hype_value": 110,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 5,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "crack_rubble: gecikmeli çatlama, ağır moloz, yerde kalır",
+   "model": "res://assets/models/props2/rock-c.glb"
+  },
+  {
+   "id": "prop_rocks_large",
+   "name": "Büyük Kayalar",
+   "malzeme": "tas",
+   "health": 5,
+   "hype_value": 110,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 5,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "crack_rubble: gecikmeli çatlama, ağır moloz, yerde kalır",
+   "model": "res://assets/models/props2/rocks-large.glb"
+  },
+  {
+   "id": "prop_rocks_medium",
+   "name": "Orta Kayalar",
+   "malzeme": "tas",
+   "health": 5,
+   "hype_value": 110,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 5,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "crack_rubble: gecikmeli çatlama, ağır moloz, yerde kalır",
+   "model": "res://assets/models/props2/rocks-medium.glb"
+  },
+  {
+   "id": "prop_rocks_small",
+   "name": "Küçük Kayalar",
+   "malzeme": "tas",
+   "health": 5,
+   "hype_value": 110,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 5,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "crack_rubble: gecikmeli çatlama, ağır moloz, yerde kalır",
+   "model": "res://assets/models/props2/rocks-small.glb"
+  },
+  {
+   "id": "prop_resource_stone",
+   "name": "Taş Yığını",
+   "malzeme": "tas",
+   "health": 5,
+   "hype_value": 110,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 5,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "crack_rubble: gecikmeli çatlama, ağır moloz, yerde kalır",
+   "model": "res://assets/models/props2/resource-stone.glb"
+  },
+  {
+   "id": "prop_floor_stone",
+   "name": "Taş Zemin",
+   "malzeme": "tas",
+   "health": 5,
+   "hype_value": 110,
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "debris_count": 5,
+   "tint_hex": "#FFFFFF",
+   "break_feel": "crack_rubble: gecikmeli çatlama, ağır moloz, yerde kalır",
+   "model": "res://assets/models/props2/floor-stone.glb"
+  }
+ ]
+}

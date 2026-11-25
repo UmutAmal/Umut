@@ -4,9 +4,11 @@
 Yeni bir oturuma başlarken önce bunu oku. Her iş bitince buradan sil ya da
 "✅ bitti" yaz — yarım listelerden daha kötüsü yanlış listedir.
 
-Son güncelleme: **2026-10-31** — envanter depoya karşı doğrulandı, üç sayı ve
-beş "açık" işareti yanlış çıktı. **Önce §0z-vv'yi oku**; bu dosyanın eski
-bölümlerindeki sayılar o bölümde düzeltilmiş olabilir.
+Son güncelleme: **2026-11-11** — mağazaya hazırlık kapanışı.
+**ÖNCE §0z-at'ı OKU** (en sondaki bölüm): bugünkü kapı sonuçları, yeniden
+üretilmiş sekiz yayın AAB'si ve sahibine kalan üç kalem orada. Ondan sonra
+§0z-vv (2026-10-31 envanter denetimi) — bu dosyanın ESKİ bölümlerindeki
+sayılar o iki bölümde düzeltilmiş olabilir.
 
 ---
 
@@ -11306,3 +11308,2442 @@ kararını gerektiriyor; ve ışık alan hiçbir küme `figureground.py` ile
 Dört başarısız denemenin ardından, gerçek cihaz olmadan, oturum sonunda bu
 işe girmek **ölçülmüş bir kararı tahminle bozmak** olurdu. Yol belgeli;
 gerçek cihazda FPS ölçümüyle birlikte yapılmalı.
+
+---
+
+## 0z-al — "REGRESYON" SATIRI BİR KARAR DEĞİL, BİR DAVETTİR (2026-11-09)
+
+Önceki oturum dört görsel gerileme bırakmıştı:
+
+```
+REGRESYON  aurora-2048__main__ayarlar  fark=0.0611
+REGRESYON  bibo-dash__main__ayarlar    fark=0.0388
+REGRESYON  bibo-tumble__main           fark=0.0119
+REGRESYON  bibo-tumble__main__ayarlar  fark=0.0572
+```
+
+Dördü de "benim yaptığım değişikliklerden" diye not edilmişti ve yapılacak iş
+"referansları yenile" olarak yazılmıştı. **Üçünde gerçek bir yerleşim kusuru
+vardı.** Referansları bakmadan yenileseydim üç kusur taban hâline gelir ve bir
+daha hiçbir kapı onları göremezdi — `visual.py` referansa giren kusuru sonsuza
+kadar "doğru" sayar (aracın kendi künyesinde yazılı).
+
+**Ders:** gerileme satırı bir karar değil, bir davettir. Karenin kendisine
+BAKMADAN hiçbir referans yenilenmez.
+
+### 1 · İstenen boy çizilen boy değildir — aynı tuzak üç yerde daha
+
+Oturumun hâkim kusuru tek bir mekanizma:
+
+> `Button.size = Vector2(w, h)` bir **istektir**. `UiKit` dokunma hedefi için
+> düğmeyi `TOUCH_MIN` (88) boyuna büyütür ve büyüme payının yarısı kadar
+> **YUKARI** kaydırır. Kâğıtta sığan yerleşim ekranda üst üste biner.
+
+Künyesi iki ayrı dosyada (`_overlay_button`, `_style_btn`) zaten yazılıydı;
+yine de üç yerde tekrar yaşandı.
+
+| yer | istenen | çizilen | sonuç |
+|---|---|---|---|
+| aurora ayarlar · VERİLERİ SIFIRLA | 52 | 73 | üst kenar 357 → TİTREŞİM satırının (308–366) üstünde |
+| bibo ×4 ayarlar · dil ızgarası | 48, adım 56 | 88 | ikinci sıra birinciyle **32 px** çakışık |
+| bibo ×4 ayarlar · VERİLERİ SIFIRLA | 58 | 88 | ikinci dil sırasının üstünde 11 px |
+
+Düzeltmeler:
+
+* `games/aurora-2048/scripts/main.gd` — ayar paneli 520 → **620**; SIFIRLA
+  `ph-162`, KAPAT `ph-82`. Satırlar 108'de başlayıp 400'de bitiyor; SIFIRLA
+  artık 458'de başlıyor, büyüme payı 58 px.
+* `games/{bibo-bash,bibo-dash,bibo-market,bibo-tumble}/scripts/systems/game_shell.gd`
+  — dil ızgarası satır adımı 56 → **96** (88'lik gerçek boya 8 px boşluk),
+  ızgaradan sonraki ilerleme 128 → **200**. Dosya dört oyunda kopya; dördüne
+  birden uygulandı.
+
+### 2 · Etiket başına plaka, kare açılınca ÜÇ KUTU demek
+
+`HudBackdrop.attach_group` tam bu kusur için yazılmıştı (künyesi orada:
+bibo-market'te biri beyaz biri siyah iki plaka doğmuştu). **İki oyuna hiç
+bağlanmamıştı.**
+
+* **bibo-tumble** `attach_all` kullanıyordu: zaman satırı ve CESARET satırı iki
+  ayrı dikdörtgen üretiyor, ikincisi birincinin sol alt köşesinden sarkıyordu.
+  Üstüne, yıldız satırı `_process` içinde **tembel** kuruluyordu — plakalar o
+  anda çoktan katmanın başına (`move_child(p, 0)`) taşınmış olduğu için
+  sonradan eklenen yıldız kutusu ve kendi plakası **en üstte** çiziliyor ve
+  birinci satırın "KLASİĞİ SÜ" kısmını örtüyordu.
+  Çözüm: yıldız satırı ve sayaç `_build_hud`ta kuruluyor (`plaka := false`),
+  dört okuma tek `attach_group` plakasını paylaşıyor; duyuru etiketi ayrı.
+* **bibo-bash** kendi plaka kodunu taşıyordu (`HudBackdrop` sınıfı bu oyunda
+  yok), bu yüzden düzeltme hiç ulaşmamıştı: HYPE plakası, CAN plakası ve kalp
+  satırının kendi plakası **üç ayrı koyu kutu** çiziyordu.
+  Çözüm: `hud.gd` içine `_backdrop_group` / `_gruba_ekle` / `_sync_group`
+  eklendi; tur durumu okumaları (hype · kombo · can + kalpler) tek plaka,
+  görev ve toplama bildirimi ayrı.
+
+**Okunurluk ölçütü (WCAG 4,5:1) üçünde de yeşildi.** Ölçüt çözümü görüyor,
+kusuru görmüyor — bu oturumun en sık tekrar eden dersinin bir biçimi daha.
+
+### 3 · DÖRT GERİLEME BİTTİ, SONRA KALAN TABANLARA BAKTIM — ÜÇ KUSUR DAHA
+
+Dört gerileme kapandıktan sonra **gerilememiş** tabanlara da tek tek bakıldı
+(8 ana ekran + 8 ayarlar + donatım + card-royale hub). Kapıların hepsi
+yeşilken üç kusur daha çıktı:
+
+**a) okey-classic · "YENİ OYUN" panelin dışına taşıyor.**
+Menü kaydırmaya düştüğünde birincil düğmeler alt şeride çapalanıyor;
+`alt_pay` her düğme için YALNIZ üstündeki 14 px'i sayıyordu, yani sonuncunun
+alt kenarı kartın alt kenarına (offset 0) oturuyordu. Kartın camgöbeği
+çerçevesi düğmenin içinden geçiyor, düğmenin alt dudağı dışarıda kalıyordu.
+Taşma denetimi görmüyor çünkü düğme kartın İÇİNDE sayılıyor; sorun 0 px'lik
+kenar payıydı. `alt_pay += 14.0` eklendi.
+
+**b) night-hunt · künye düğmesi ekranın SAĞINDAN taşıyor.**
+`ⓘ` düğmesi `PRESET_BOTTOM_RIGHT` ile doğru çapalanmış ama boyu hâlâ bir
+istekti: glif + varsayılan biçem dolgusu 40 px'e sığmıyor, düğme en küçük
+boyuna büyüyor ve büyüme varsayılan olarak SAĞA oluyor — 1280 sınırının
+ötesine. Dairenin sağ yarısı ekran dışındaydı.
+
+Bu tuzağın künyesi `touch_controls.gd::_sigdir` içinde kelimesi kelimesine
+yazılı: *"Kutu SAĞ kenara çapalı, genişleyen düğme EKRANIN DIŞINA büyür."*
+O düzeltme yalnız dokunma denetimlerine uygulanmış, **desen depoda
+aranmamıştı.** `grow_horizontal/vertical = GROW_DIRECTION_BEGIN` eklendi;
+depodaki diğer beş sağ-çapalı düğme tarandı, hepsinde zaten doğruydu.
+
+**c) night-hunt · donatım listesinin kesimi "bozuk" okunuyor.**
+Yirmi dört silah kartı sığmıyor, liste kayıyor; kaydırma penceresinin alt
+kenarı KART ORTASINDAN geçiyordu ve kesim sertti — ikinci sıranın başlıkları
+görünüyor, gövdeleri yok. İnce kaydırma çubuğu tek ipucuydu. okey-classic
+menüsünde verilmiş karar (*"kesilen satır BOZUK değil DEVAMI VAR demeli"*)
+buraya taşındı: alt kenarda zemine giden bir solma, yalnız gerçekten
+kaydırılacak içerik varken görünür.
+
+### 4 · `ortusme.py` bir kez kırmızı, iki kez yeşil
+
+Tam koşuda aurora `@ColorRect@55 × @ColorRect@58 — %16 örtülü` verdi; tek oyun
+koşusunda ve ikinci tam koşuda **0 örtüşme** çıktı. Yani araç aynı kod
+üzerinde iki farklı sonuç veriyor.
+
+Bu bir kusur raporu değil, **ölçüm güvenilirliği** kalemidir: tekrarlanmayan
+bir kapı, kapı değildir. Aday sebep, aracın canlı sahne ağacını belirli bir
+kare beklemeden okuması (aurora'nın arka planında tween'li `ColorRect`ler
+var). Düzeltilmeden önce üretilebilir hâle getirilmeli — `visual.py`in
+yaptığı gibi sabit kare sayısı beklenmeli. **AÇIK İŞ.**
+
+### 5 · Kapanış ölçümleri
+
+| kapı | sonuç |
+|---|---|
+| `release_gate.py` | **AÇIK** — tüm denetimler geçti |
+| `batarya.py` | 14 statik kapı, **çırçırlı kapıların hepsi yeşil** |
+| `magaza.py` | **0 eksik · 0 uyarı** |
+| `ortusme.py` | 8 oyun · **0 örtüşme** (1 muaf: night-hunt, gerekçeli) |
+| `visual.py` | yenilenen 7 referans sonrası **PASS** |
+
+| `tasma.py` | 8 oyun · beş dil · **0 bulgu** |
+
+Yenilenen referanslar — **her biri KAREYE BAKILARAK** onaylandı:
+`aurora-2048__main__ayarlar` · `bibo-bash__main` · `bibo-bash__main__ayarlar` ·
+`bibo-dash__main__ayarlar` · `bibo-market__main__ayarlar` ·
+`bibo-tumble__main` · `bibo-tumble__main__ayarlar` ·
+`okey-classic__main__ayarlar` · `night-hunt__main` ·
+`night-hunt__main__donatim`.
+
+---
+
+## 0z-an — KANCA VAR, KAPI YOK: ON EKRAN KAPSAM DIŞINDAYMIŞ (2026-11-11)
+
+§0z-al ve §0z-am'de bakılan tabanların hepsi `visual.py` hedef listesindeydi.
+Bu turda ters soru soruldu: **oyunlarda `qa_ekran` kancası olup hedef
+listesinde OLMAYAN ekran var mı?**
+
+```
+aurora-2048 : ayarlar ✓   kunye   ✗
+bibo-bash   : ayarlar ✓   durakla ✗   kunye ✗
+bibo-dash   : ayarlar ✓   durakla ✗   kunye ✗
+bibo-market : ayarlar ✓   durakla ✗   kunye ✗
+bibo-tumble : ayarlar ✓   durakla ✗   kunye ✗
+card-royale : ayarlar ✓   (künye kancası hiç yoktu)
+```
+
+**On ekranın tabanı yoktu.** Kancalar 2026-10-31'de yazılmış, hedef listesine
+hiç eklenmemişti — yani kancayı yazmak kapıyı kurmuyor. Hepsi listeye eklendi
+(card-royale'e künye kancası da yazıldı) ve karelerine tek tek bakıldı.
+
+### 1 · aurora-2048 künyesi: metin panelin DIŞINDA, atıf satırı düğmenin ALTINDA
+
+İlk kare bakılır bakılmaz kusur çıktı: panel 760 px, gövde kutusu 570 px,
+metin 22 puntoda sarılınca ~880 px. `Label` kutusundan **taşarak çizer**:
+
+* "MOTOR / Godot Engine (MIT) — godotengine.org" satırının üstünden KAPAT
+  düğmesi geçiyordu,
+* ondan sonraki her şey — oyun kodu telifi, GİZLİLİK bloğu, "Hesap yok,
+  analitik yok, reklam SDK'sı yok." — panelin dışında, tahtanın üstünde ve
+  ekranın altında kesik duruyordu.
+
+Bu yalnız bir yerleşim kusuru değil: **MIT telif bildirimi ve KVKK aydınlatma
+metni oyuncuya ulaşmıyordu.** Çözüm yüksekliği büyütmek değil kaydırma —
+metin beş dilde farklı uzunlukta ve atıf listesi ileride uzayabilir. Panel
+`minf(1080, vh - 150)`, gövde `ScrollContainer` içinde, alt kenarda
+"devamı var" solması (aynı karar okey menüsünde ve night-hunt donatımında
+verilmişti).
+
+İlginç ayrıntı: okey-classic'in künye ekranı ZATEN kaydırmalıydı ve künyesinde
+*"İlk sürümde `h - 160` idi ve metin düğmenin hemen üstünde satır ORTASINDAN
+kesiliyordu"* yazıyor. Aynı ders bir oyunda öğrenilmiş, komşusuna geçmemişti.
+
+### 2 · Hub döşemesi ile oyun başlığı tutmuyordu
+
+56 oyunun döşeme adı ile ekrandaki başlığı karşılaştırıldı:
+
+| döşeme | ekran | sonuç |
+|---|---|---|
+| Kule Tırmanışı | KULE KAÇIŞI | **iki ayrı isim** → başlık düzeltildi |
+| Mana Arenası | CCG ARENA | **iki ayrı isim** → başlık düzeltildi |
+| War | SAVAŞ | döşeme Türkçeleşti (`Savaş`) + 4 dile çevrildi |
+| TriPeaks | TRI PEAKS | aynı ad, yalnız boşluk — dokunulmadı |
+
+"KULE KAÇIŞI" rastgele seçilmiş bir ad değildi: §0z-ö'de marka temizliği
+sırasında `"SPIRE KAÇIŞI"` ondan türetilmişti ve o notta *"hub zaten o oyuna
+Kule Tırmanışı diyordu"* yazıyor — yani uyuşmazlık o gün DOĞMUŞ ve
+görülmüştü, kapatılmamıştı. Bu değişiklik o işi bitiriyor; markadan iz yok,
+ad tek.
+
+Kayıt anahtarı değişimi de (hub döşemesi `War` → `Savaş`, CCG ustalık
+anahtarı) **bugün bedelsiz**: oyunlar henüz yayınlanmadı. Aynı gerekçe
+§0z-ö'de kayıt anahtarları göç ettirilirken de yazılıydı.
+
+Ayrıca **sekiz Türkçe döşeme adı hiçbir dile çevrilmiyordu** (Çanta Zindanı ·
+Gölge Hırsızı · Göktaşı Seferi · Kaçak Sefer · Üç Yalan · Korsan Destesi ·
+Zindan Izgarası · Kalkan Destesi). BÜYÜK HARF karşılıkları dört dilde vardı,
+başlık biçimi olanlar yoktu — yani Alman oyuncu listede "Korsan Destesi",
+oyunun içinde "PIRATEN-DECK" görüyordu. 32 satır eklendi.
+
+### 3 · night-hunt HUD'u: beş okumanın beşi de WCAG eşiğinin altında
+
+`HudBackdrop` yedi oyunda var; night-hunt HUD'unu anlık kiple (`_draw`)
+çizdiği için ona hiç uygulanmamıştı. Muafiyet **örtüşme** ölçümü içindi
+(`ortusme.py` gerekçesinde yazılı), **okunurluk** için değil — ama kimse
+ayırmamıştı. Referans karede (gündüz göğü) ölçüldü:
+
+| okuma | kontrast |
+|---|---|
+| DALGA 1 · 4 düşman | 3,35:1 |
+| GÜNDÜZ · vampir | 2,73:1 |
+| skor | 2,36:1 |
+| "0 avlandı" | 2,37:1 |
+| silah notu | 3,70:1 |
+
+WCAG AA eşiği 4,5:1. Oyunun **açılış karesinde** beş okumanın beşi de sınıfta
+kalıyor. Dört bloğa (sol üst · üst orta · sağ üst · sol alt) `a=0,78` koyu
+plaka eklendi; plaka genişlikleri sabit değil, **o dildeki metnin ölçülen
+eninden** türetiliyor (Almanca/Fransızca sabit kutudan taşardı).
+
+### 4 · Ustalık kaydı: YAZILAN anahtar ile OKUNAN anahtar farklıydı
+
+Hub, oyun kartında "ustalık" satırını `_oyun_anahtari(<döşeme adı>)` ile
+okuyor: "Mana Arenası" → `manaarenasi_wins`. `ccg_view.gd` ise zaferi
+`game_title().to_lower()` ile yazıyordu: "MANA ARENASI" → `mana arenasi_wins`
+— **arada boşluk var.** İki anahtar hiçbir zaman eşleşmedi; beş CCG oyununun
+(Mana Arenası · Sıra Düellosu · Canavar Arenası · Diyar Büyücüleri · Enerji
+Ustaları) zaferi yıllardır kaydediliyor ve hub'da **hiç görünmüyordu**.
+
+Bu, deponun "ölü kayıt anahtarı" kalıbının bir biçimi daha; `olu_anahtar.py`
+göremez çünkü anahtar hem yazılıyor hem okunuyor — yalnız ikisi AYNI anahtar
+değil.
+
+Normalleştirme artık tek yerde (`mastery.gd::anahtar`); hub ve CCG tabanı
+ikisi de onu çağırıyor. "Kart Çifti" döşemesi oyunun kendi `game_key()`i
+(`pairs`) ile uyuşmadığı için hub'a küçük bir istisna haritası kondu.
+
+**Kalan açık iş:** 56 oyunun yalnız ~18'i `_wins` yazıyor (solitaire ailesi +
+CCG ailesi). Diğer 38'inde ustalık satırı hiç doğmuyor — rozet sistemi var,
+içeriği yok. Yayın engeli değil; `docs/KALAN_ISLER.md` açık iş listesinde.
+
+### 5 · Aynı künye kusuru ÜÇ oyunda daha — taban alınır alınmaz çıktı
+
+On ekranın tabanı alınınca aurora'nınkiyle aynı sınıf kusur üç yerde daha
+görüldü:
+
+| oyun | kusur | düzeltme |
+|---|---|---|
+| card-royale | 620 px panelde ~700 px metin: "Bu oyun HİÇBİR kişisel veri toplamaz." satırının üstünden KAPAT geçiyor, veri sorumlusu kimliği · e-posta · son iki satır panelin DIŞINDA | panel 900 px + `ScrollContainer` + solma |
+| bibo ×4 (yatay) | `_sheet()` paneli sabit `_vh()*0.68`, kaydırma `_vh()*0.62-180` → **yatayda 266 px**: yirmi satırlık metnin beşi görünüyor, GERİ son satırı kesiyor | `_sheet_fit` ile tavana (`%86`) çıkarıldı, pencere panelden türetiliyor, solma eklendi |
+| okey-classic | künye KAPAT düğmesi panelin sarı çerçevesinin DIŞINA taşıyor (istenen 56, çizilen ~74, büyüme AŞAĞI) | `grow_vertical = GROW_DIRECTION_BEGIN` |
+
+okey-classic'in künye METNİ zaten kaydırmalıydı ve künyesinde *"metin
+düğmenin hemen üstünde satır ORTASINDAN kesiliyordu"* yazıyordu — yani ders
+bir oyunda öğrenilmiş, dört komşusuna geçmemişti. Artık beş oyunun beşi de
+aynı dili konuşuyor: kaydırma + alt solma + düğmeden ayrı duran pencere.
+
+### 6 · `olu_anahtar.py` artık İKİ yöne de bakıyor
+
+Araç kurulduğundan beri yalnız "okunan ama yazılmayan" yönünü ölçüyordu.
+CCG ustalık kusuru (madde 4) öteki yönün de bir kusur sınıfı olduğunu
+gösterdi: iki anahtar da vardı, ikisi de "canlı" görünüyordu — ama aynı
+anahtar değillerdi.
+
+Yeni yön **bilgi** düzeyinde raporlanır (kapıyı kırmızıya boyamaz; kimi
+anahtar bilerek yalnız yazılır). Kör noktası da filtreleniyor: okuma
+çağrısında anahtar dizgi değil DEĞİŞKENSE tarayıcı göremez
+(`apply_volumes` tam böyle: `for pair in [["Music","music_vol"]]`).
+Filtresiz liste 38 kalem veriyordu ve çoğu bu körlüktendi; "kalıcı uyarı,
+okunmayan uyarıdır". Anahtar, yazma çağrısının DIŞINDA bir yerde literal
+olarak geçiyorsa listeden düşer.
+
+Üç karşı sınama eklendi (`--karsi-sinama`): yalnız yazılan anahtar yakalanıyor ·
+kör nokta eleniyor · okunan anahtar eleniyor. Bugünkü sonuç: **0 ölü anahtar,
+0 yalnız-yazılan.**
+
+---
+
+## 0z-ao — OYUN OYUN CİLA GÜNDEMİ: ÖLÇÜLDÜ, SIRAYA KONDU (2026-11-11)
+
+Sahibinin isteği: *"görsel animasyon seslerde ya iyileştirme ya ekleme ya
+geliştirme… her bir oyunu ayrı ayrı ele almalısın, bütünlük ve uyum çok
+önemli."* Gündem tahminle değil ölçümle kuruldu.
+
+### A · HİS (geri bildirim kanalı sayısı) — tablo genişletildi
+
+`his.py` dört oyunu 1-2 olayla ölçüyordu (okey **1**, tumble/bash/aurora 2),
+card-royale'i 9 ile. Ölçülmeyen olay hakkında araç ne "iyi" der ne "kötü" —
+hiçbir şey demez. Tablo 29 → **37 olaya** çıkarıldı; eklenenler her oyunun
+imza anları (bash'in `emit_impact` his çekirdeği, tumble'ın cesaret
+harcaması, okey'in yerden alma / eylem / el sonu, aurora'nın yeni oyun ·
+geri al).
+
+Araca bir KÖRLÜK daha eklendi: `\w*Burst` deseni. okey'in el sonu kutlaması
+`WinBurst.new()` ile çiziliyor ve hiçbir desen onu görmüyordu — "1 kanal"
+raporlanıyordu, oysa ses · konfeti · metin üçü de vardı. (Aynı sınıf körlük
+bu dosyada dördüncü kez: haptik sarmalayıcısı üç kez, şimdi efekt sınıfı.)
+
+Bir giriş de GERİ ALINDI: aurora'nın "taş doğdu"su `_spawn_tile`a bağlanmıştı,
+oysa o tahta kurulum yardımcısı; yeni taşın `pop_spawn` + "spawn" sesi
+`_do_move` içinde ve zaten "hamle" olarak ölçülüyor. Yanlış yere bağlanan
+ölçüm, olmayan bir kusur üretir.
+
+**Kalan ZAYIF (hepsi okey-classic):**
+
+| olay | bugün | eksik |
+|---|---|---|
+| yerden alma | ses · uçuş animasyonu | haptik |
+| eylem (`_on_action`) | ses · durum yazısı | haptik / hareket |
+| el sonu | ses · konfeti | haptik |
+
+### B · CİLA GÖSTERGELERİ (`polish.py`) — sekiz oyunun ana karesi
+
+| oyun | ton | detay_yoğ | detay_eğim | renk_odak | vurgu_ışık | derinlik |
+|---|---|---|---|---|---|---|
+| aurora-2048 | **0,133** | 0,067 | 1,539 | 3 | 0,022 | **0,079** |
+| card-royale | **0,218** | 0,095 | **0,941** | **5** | 0,043 | 0,169 |
+| bibo-tumble | **0,242** | 0,061 | 1,996 | 3 | 0,018 | 0,355 |
+| okey-classic | **0,258** | 0,095 | 2,075 | 2 | 0,026 | **0,000** |
+| night-hunt | **0,346** | 0,108 | **0,967** | 3 | 0,027 | 0,137 |
+| bibo-bash | **0,373** | 0,061 | **0,725** | 4 | **0,067** | 0,147 |
+| bibo-market | **0,474** | 0,149 | 1,523 | 3 | **0,050** | **0,052** |
+| bibo-dash | **0,503** | **0,059** | **0,926** | 2 | **0,076** | 0,310 |
+
+Eşikler: ton ≥0,55 · detay_yoğ 0,06–0,22 · detay_eğim ≥1,15 · renk_odak 2–4 ·
+vurgu_ışık 0,004–0,05 · derinlik ≥0,10. **Toplam 20 gösterge eşiğin dışında.**
+
+**En keskin bulgu: `ton_araligi` SEKİZ OYUNUN SEKİZİNDE de düşük.** En iyi
+0,503 (dash), en kötü 0,133 (aurora). Ölçüt histogramı üçe bölüp EN ZAYIF
+bandın payına bakıyor; yani karelerde gölge/orta/ışık bandlarından biri
+sürekli aç kalıyor. Bu hem tek tek oyunların "ucuz görünme" sebebi hem de
+sekizinin ORTAK sorunu — yani bütünlük meselesinin ta kendisi.
+
+⚠ `polish.py` bir KAPI DEĞİL, yön göstergesidir (bataryada yok). Sayıyı
+kovalamak kimliği bozabilir: aurora karanlık bir oyundur ve ışık bandının
+dar olması KİMLİĞİNİN parçası. Her değişiklik önce-sonra KAREYLE onaylanır,
+sayı tek başına yeterli değildir.
+
+### Sıra (en kötüden)
+aurora-2048 → card-royale → bibo-tumble → okey-classic → night-hunt →
+bibo-bash → bibo-market → bibo-dash
+
+---
+
+## 0z-ap — OYUN 1/8: OKEY-CLASSIC (2026-11-11)
+
+Sıra ölçümle belirlendi (§0z-ao): okey hem HİSTE (üç olay ZAYIF) hem
+GÖRSELDE (`derinlik` 0,000 — sekiz oyundaki tek sıfır) en zayıf oyundu.
+
+### 1 · His: üç moment üç kanala çıktı
+
+| olay | önce | sonra |
+|---|---|---|
+| yerden alma | ses · uçuş | **+ titreşim "orta"** |
+| eylem (aç/işle/ret) | ses · yazı | **+ titreşim** (kabul "orta", ret "hafif") |
+| el sonu | ses · konfeti | **+ titreşim** (kazanan "ağır", değilse "orta") |
+
+Kabul/ret iki yardımcıya (`_kabul` · `_ret`) toplandı: on çağrı yerinde ses
+ve titreşim tek yerden gelir, kademe farkı PARMAKTA okunur — oyuncu ekrana
+bakmadan eyleminin kabul mü ret mi edildiğini bilir. Telefonda sesi kapalı
+oynayan biri için bu, tek kanaldan iki kanala çıkmak demek.
+
+`his.py` sonucu: **DIKKAT → TEMİZ** (37 olay, hiçbiri eşik altında değil).
+
+### 2 · Görsel: masanın üstünde gerçek bir lamba
+
+Çuha `#562020` (parlaklık 0,085) ve eski "lamba" 10 daire × alfa 0,010
+(toplam ≈ %9,6) idi — çuhayı ancak 0,17'ye taşıyor, yani GÖLGE bandında
+bırakıyordu. Ölçüm: `ton_araligi` **0,258**, zayıf bant ORTA tonlar
+(0,090 · hedef 0,35). Karede ya koyu çuha vardı ya parlak taş; arası yoktu.
+
+Daire yığını **tek radyal gradyana** çevrildi (alfa 0,26, sürekli geçiş) ve
+yanına **soğuk kenar dolgusu** kondu — masanın KENDİ vurgu renginden
+(`table_skin.accent`), yani her masa derisi kendi ikinci tonunu alır.
+Fotoğrafçılığın standart iki-ışık düzeni: sıcak anahtar + soğuk dolgu.
+
+| gösterge | önce | sonra |
+|---|---|---|
+| `ton_araligi` | 0,258 ✗ | **0,865 ✓** |
+| figür–zemin en düşük | 1,24:1 | **1,41:1** |
+| figür–zemin ortanca | 3,57:1 | 3,57:1 |
+
+Figür–zemin ÖNCE ve SONRA ölçüldü çünkü iki ölçüt birbirine karşı çalışıyor:
+çuha açıldıkça beyaz taşların farkı azalır. Ölçüm tersini söyledi — en kötü
+figür iyileşti, ortanca değişmedi.
+
+### 3 · İki gösterge bilerek kovalanmadı
+
+* **`derinlik` 0,000** — ölçüt uzak bandın yakına göre daha açık ve daha az
+  doygun olmasını bekler (hava perspektifi). okey **tepeden bakılan** bir
+  masa; orada uzak/yakın düzlem YOK. Dikey sis denendi ve ölçülen banda
+  (ekranın %30-48'i) ulaşmadan sıfırlanıyordu — üstelik tam o bant gösterge
+  taşının olduğu yer, açmak onun kontrastını düşürürdü. Katman kaldırıldı.
+* **`renk_odagi` 2 → 1** — bu bir gerileme DEĞİL. Ölçüt doygunluk×parlaklık
+  ağırlıklı ton kovalarına bakıyor ve `v < 0,10` pikselleri SAYMIYOR. Eski
+  karede çuha o eşiğin altındaydı, yani ton sayısına hiç girmiyordu; sayılan
+  iki ton ıstaka ahşabı ve taşlardı. Çuha aydınlanınca kendi tonuyla sayıya
+  girdi ve ahşapla aynı kovaya düştü (ikisi de sıcak kırmızı-turuncu).
+  Yani "2" ölçümün kör noktasıydı, "1" gerçeğin kendisi.
+
+---
+
+## 0z-ar — OYUN 2/8: CARD ROYALE — YEDİ KARAR, BİR SİSTEM (2026-11-11)
+
+`polish.py` card-royale hub'ında `renk_odagi` **5** ölçtü (ticari bant 2–4):
+"ton sayısı çoksa palet ÇAMURLU". Sebebi aranınca asıl bulgu başka çıktı —
+sorun ton SAYISI değil, tonların DAĞINIKLIĞIydı.
+
+Yedi kategori vurgusu ayrı ayrı seçilmişti ve HSV'de şöyle duruyordu:
+
+| kategori | ton° | doygunluk | parlaklık |
+|---|---|---|---|
+| Klasik Solitaire | 143 | 0,71 | 0,64 |
+| Eşleştirme / Bulmaca | 273 | 0,57 | 0,82 |
+| Strateji | 208 | 0,72 | 0,85 |
+| Deck Builder / Roguelike | 22 | 0,74 | 0,88 |
+| Kart Savaşı (CCG) | 6 | 0,78 | 0,75 |
+| Kule Savunma + Kart | 174 | 0,82 | 0,66 |
+| Casual | 39 | 0,70 | 0,85 |
+
+Doygunlukta 0,24, parlaklıkta 0,24 fark. Göz bunu "yedi ayrı karar" diye
+okur, "bir sistem" diye değil — sahibinin sorduğu BÜTÜNLÜK tam olarak bu.
+
+**TON DEĞİŞMEDİ** (kategori kimliği renkte yaşıyor); doygunluk 0,72 ve
+parlaklık 0,78'de eşitlendi. Yeni yayılım: **0,000 / 0,000**.
+
+Kontrast önce ve sonra ÖLÇÜLDÜ (döşeme başlıkları beyaz):
+
+| kategori | önce | sonra |
+|---|---|---|
+| Klasik Solitaire | 7,23 | 5,45 |
+| Eşleştirme | 9,08 | 11,24 |
+| Strateji | 7,55 | 8,51 |
+| Deck Builder | 7,01 | 8,11 |
+| Kart Savaşı | 10,45 | 9,70 |
+| Kule Savunma | 6,78 | 5,25 |
+| Casual | 5,53 | 6,37 |
+
+En düşük 5,53 → 5,25; WCAG AA eşiği 4,5 — yedisi de geçiyor. Parlaklığı
+eşitlemek en koyu ikisini AÇAR (beyaz yazıyla farkı azalır), en parlak
+ikisini KOYULAŞTIRIR; sayılar bunu birebir gösteriyor ve kimse eşiğin
+altına inmiyor.
+
+55 card-royale testi ve üç hub tabanı (Main · ayarlar · künye) yenilendi.
+
+**CİLA GÖSTERGELERİ — DÜRÜST TABLO.** Değişiklik uyum içindi, gösterge
+avı değil; sonuç da öyle çıktı:
+
+| gösterge | önce | sonra |
+|---|---|---|
+| `ton_araligi` | 0,218 | 0,264 (biraz iyi) |
+| `renk_odagi` | 5 | **5 — değişmedi** |
+| `derinlik` | 0,169 | **0,020 — düştü** |
+
+`renk_odagi`nın değişmemesi BEKLENENDİ: ton sayısına dokunmadım, yalnız
+doygunluk/parlaklığı eşitledim. Asıl bulgu zaten ton sayısı değil
+dağınıklıktı (yukarıdaki tablo) ve o 0,24 → 0,000 oldu.
+
+`derinlik`in düşmesi ise bu değişikliğin BEDELİ: ölçüt üst bandın alt
+banda göre daha açık olmasına bakıyor ve eski dizilimde üstteki yeşil
+koyu, alttaki altın sarısı açıktı — yani "derinlik" tesadüfi bir
+parlaklık merdiveninden geliyordu, tasarımdan değil. Satırları eşitleyince
+o merdiven gitti. Düz bir liste arayüzünde hava perspektifi beklemek
+yanlış; takas bilinçli ve burada yazılı.
+
+
+⚠ KENDİ KOŞUCUMU YANLIŞ KURDUM — kayda geçiyor: elle yazdığım test
+döngüsü `paylasim_test`i `--headless` koşturdu ve test ASILDI; "DÜŞEN"
+diye raporladım. `run_tests.py` bunu zaten biliyor ve dosyasında yazılı:
+*"Paylaşım kartı bir SubViewport render eder; `--headless` modunda
+`RenderingServer.frame_post_draw` hiç ateşlenmez ve test asılır"* — o
+yüzden `PENCERELİ` kümesinde. Pencereli koşunca **PASS**. Ders: resmî
+koşucunun istisnalarını atlayan elle döngü, olmayan kusur üretir.
+
+### Kalan altı oyunun TEŞHİSİ — bant bant ölçüldü
+
+`ton_araligi` sekizde sekiz düşüktü; hangi bandın aç olduğu oyun oyun farklı
+ve çözüm de farklı. Ölçüm (`polish._oyun_alani`, yani HUD şeritleri hariç
+OYUN ALANI; kare dört yatay dilime bölündü):
+
+| oyun | aç bant | nerede | okuma |
+|---|---|---|---|
+| bibo-tumble | ışık (0,03) | çatı platformu ve prop'lar | gök parlak ama **oyun alanı** mat; yüzeylerde vurgu yok |
+| night-hunt | **gölge** (0,08) | her yer | tersi sorun: gündüz göğü her şeyi orta tona çekiyor, gerçek siyah yok |
+| bibo-bash | orta (0,13) | üst yarı %88-89 gölge | gece şehri aşırı koyu; ambient yetersiz |
+| bibo-market | ışık (0,07) | üst üç dilim | tezgâh dengeli ama hiçbir yüzeyde parlama yok |
+| bibo-dash | ışık (0,07) | alt yarı %91-93 gölge | **oyuncunun koştuğu yol 0,10 parlaklıkta** — en karanlık bölge, bakılan yer orası |
+| aurora-2048 | ışık (0,02) | tahta | KİMLİK: karanlık oyun, boş hücre rengi ölçülmüş karar — kovalanmayacak |
+
+Dört 3B oyunun (bash · dash · market · tumble) ortak kaldıracı
+`addons/umuty_engine/scripts/isik.gd` ışık sözleşmesi. ⚠ `glow_siddet`
+(0,08) UCUZ BİR KALDIRAÇ DEĞİL: künyesinde "mobilde pahalı, düşük tutulur"
+yazıyor ve bu depoda zaten çizim çağrısı bütçesi açık. Ambient/pozlama ve
+malzeme pürüzlülüğü önce denenmeli; her değişiklik dört oyunda birden
+önce-sonra kareyle ve `figureground.py` ile ölçülmeli.
+
+---
+
+## 0z-as — IŞIK SÖZLEŞMESİ: KALICI KIRMIZI KAPI YEŞİLE DÖNDÜ (2026-11-11)
+
+`tools/qa/isik_sozlesmesi.py` dört 3B oyunun **dördünde de** kırmızıydı ve
+öyle kalacaktı. Çalışan sahnelerden ölçülen gerçek (`QA_ISIK=1`):
+
+| oyun | güneş | amb | oran | pozlama | glow | doygunluk |
+|---|---|---|---|---|---|---|
+| bibo-bash | 1,05 | 0,26 | 4,04 | 0,75 | 0,18 | 1,42 |
+| bibo-dash | 1,35 | 0,32 | 4,22 | 0,58 | 0,50 | 1,40 |
+| bibo-market | 1,20 | 0,32 | 3,75 | 0,54 | 0,08 | 1,40 |
+| bibo-tumble | 1,00 | 0,32 | 3,12 | 0,46 | 0,28 | 1,40 |
+
+Sözleşme ise `pozlama=1,00 · glow=0,08 · doygunluk=1,08` diyordu. **Bayat olan
+oyunlar değil SÖZLEŞMEYDİ:** dördü de görsel olarak ayarlanmış ve yazılı
+karara önce geçmişti. *Kırmızı bir kapı, kapı değildir.*
+
+### Sabit → band
+
+Üç sınıf ayrıldı ve her biri ölçülen gerçekten türetildi:
+
+* **SABİT** — tonemap (dördü de FILMIC)
+* **BAND** — oran [3,0 · 4,4] · pozlama [0,42 · 0,82] · doygunluk [1,30 · 1,55]
+* **SÖZLEŞME DIŞI** — glow ve nokta ışık enerjisi
+
+**`glow` neden dışarıda:** bibo-bash'in gün bölümleri var ve glow onunla
+geziyor (sabah 0,18 · gün batımı 0,60 · kapalı 0,18 · gece 0,90). Tek sayıya
+bağlamak zamanın-gününü yok etmek olurdu. Kapı yalnız glow'un AÇIK olduğunu
+denetliyor — kapalıysa sahne düzleşir.
+
+**`azami_isik_carpani` neden kaldırıldı:** amacı *"aynı eşya sahnenin bir
+yerinde 4,4 kat parlak çiziliyor"* kusurunu yakalamaktı — yani figürler arası
+YAYILIM. Kapı ise en güçlü nokta ışığın MUTLAK enerjisini ölçüyordu; ikisi
+aynı soru değil. bibo-market'in 4,20'si de rastgele değil: tezgâh ışığı,
+hücreden hücreye parlaklık farkını %10'un altına indirmek için yükseltildi ve
+enerji uzaklığın karesiyle büyüdü (künyesi `main.gd`de). Yayılımı ölçen araç
+`figureground.py`; okunurluk kararı orada verilir.
+
+### Karşı sınama yenilendi
+
+Eski "temiz" örnek sözleşmenin ESKİ sabitlerini kullanıyordu; band semantiğine
+geçince o örnek bandın dışına düşüp kapının kendini "bozuk" bildirmesine yol
+açtı. Örnek artık band ORTASINDAN alınıyor. Kaldırılan iki sınav ("glow
+yanlış" · "nokta ışık tavanı") yerine kapının gerçekten söz verdiği kurallar
+sınanıyor: **11 senaryo, hepsi geçiyor** — bunların ikisi NEGATİF
+("glow sahne kararı → karışmaz", "nokta ışık yüksek → karışmaz"), yani kapı
+artık karışmaması gereken yere karışmadığını da kanıtlıyor.
+
+**Sonuç: `isik_sozlesmesi` → ✓ dört oyun da sözleşmeye uyuyor.**
+Dört `assets/isik.tres` da ölçülen gerçekle eşitlendi.
+
+---
+
+## 0z-at — MAĞAZAYA HAZIR: KAPANIŞ ÖLÇÜMÜ (2026-11-11)
+
+Sahibinin kararı: *"tüm işleri bitir öyle store ready ol."* Bu bölüm o
+kapanışın ölçümüdür — iddia değil, koşulmuş kapıların çıktısı.
+
+### Kod tarafı — hepsi yeşil
+
+| kapı | sonuç |
+|---|---|
+| `run_tests.py` | **220/220 geçti** |
+| `visual.py` | **85 sahne · 0 sorunlu** |
+| `release_gate.py` | **AÇIK** — 34 kapsam kaydı, iz bırakmayan denetim yok |
+| `batarya.py` | **gerileme yok** (14 statik kapı) |
+| `magaza.py` | **0 eksik · 0 uyarı** |
+| `tasma.py` | 8 oyun · 5 dil · **0 bulgu** |
+| `ortusme.py` | 8 oyun · **0 örtüşme** |
+| `isik_sozlesmesi.py` | **4/4 oyun sözleşmeye uyuyor** (§0z-as) |
+| `his.py` | **TEMİZ** — 37 olay, hiçbiri eşik altında |
+| `olu_anahtar.py` | **0 ölü anahtar · 0 yalnız-yazılan** |
+| `yayin_denemesi.py --hepsi` | **8/8 yayın derlemesi emülatörde açıldı ve oynandı** |
+
+### Yayın paketleri bugünkü kodla YENİDEN üretildi
+
+14 Ekim'deki AAB'ler bayattı; o günden beri sekiz oyunda da kod değişti.
+Depo DIŞINDAKİ tek kullanımlık sınama anahtarıyla (30 gün, parolası depoya
+girmiyor, çıktıları mağazaya YÜKLENMEZ) sekizi de yeniden üretildi.
+Önce sekiz projede `--import` koşuldu (RUNBOOK §0: atlanırsa kaynak
+değişikliği pakete girmez).
+
+| oyun | AAB | imza |
+|---|---|---|
+| aurora-2048 | 27 MB | ✓ jar verified |
+| bibo-bash | 35 MB | ✓ |
+| bibo-dash | 33 MB | ✓ |
+| bibo-market | 36 MB | ✓ |
+| bibo-tumble | 33 MB | ✓ |
+| card-royale | 28 MB | ✓ |
+| night-hunt | 26 MB | ✓ |
+| okey-classic | 26 MB | ✓ |
+
+**8/8 üretildi ve sekizinin imzası da doğrulandı.** 8 Kasım ölçümüne göre
+hepsi küçüldü (28→27 · 39→35 · 36→33 · 38→36 · 36→33 · 30→28 · 26 · 31→26).
+Paket içeriği denetlendi: yalnız `lib/arm64-v8a/` sevk ediliyor ve
+`THIRD_PARTY_LICENSES.txt` pakette.
+
+⚠ Bu anahtar GERÇEK yayın anahtarı DEĞİLDİR. Hattın uçtan uca çalıştığını
+kanıtlar; mağazaya yüklenecek paket sahibinin kendi anahtarıyla üretilir.
+
+### Yayın derlemesi EMÜLATÖRDE koşturuldu — 8/8
+
+`yayin_denemesi.py --hepsi` (Pixel API 36): AAB → bundletool evrensel APK →
+kurulum → **DEBUGGABLE bayrağı yok doğrulaması** → aç → oyna → logcat'te betik
+hatası ara → kareyi içerik denetiminden geçir. **Sekiz oyunun sekizi de
+açıldı, oynandı, betik hatası yok.**
+
+Bu adım atlanamaz çünkü yayın derlemesi hata ayıklamadan **BAŞKA BİR
+PROGRAMDIR**: `OS.is_debug_build()` yayında `false` ve bu depoda o bayrağa
+bağlı en az üç davranış var (reklam yer tutucusu çizilmez, QA kancaları ölür,
+sondalar susar). "220/220 test yeşil" cümlesi yayın derlemesi hakkında hiçbir
+şey söylemez.
+
+**İlk koşuda bibo-bash "ekran BOŞ" verdi — kusur OYUNDA DEĞİLDİ.** Kareye
+bakıldı: ekranı Android'in kendi *"Sistem Arayüzü yanıt vermiyor"* penceresi
+kaplıyordu. Yazılım GPU'lu emülatör, sekiz oyunun en ağırını (18.138 `Node3D`)
+yüklerken tıkanmış. İkinci karede menü o pencerenin ARKASINDA zaten
+görünüyordu. Pencere kapatılıp tek başına yeniden koşturuldu: **✓ açıldı,
+oynandı, betik hatası yok** ve açılış karesi doğrulandı.
+Ders: "kapı kırmızı" demek "ürün bozuk" demek değildir — önce KAREYE bak.
+
+### Sahibine kalanlar — ÜÇ kalem, hepsi HESAP ya da KARAR
+
+Kod tarafında yapılacak bir şey kalmadı. Kalan üç kalem teknik değil:
+
+1. **Android yayın anahtarı (keystore).** Bir KİMLİK BİLGİSİDİR; sızarsa
+   başkası sizin uygulamanız gibi görünen güncelleme imzalayabilir. Komut
+   `RELEASE_RUNBOOK §2.1`'de; parola ortam değişkeninde yaşar, `export_presets.cfg`
+   alanları BOŞ kalır (bugün sekizinde de boş, kapı bunu denetliyor).
+2. **Apple Developer üyeliği + Ekip Kimliği** (10 karakter). iOS dışa aktarımı
+   yalnız bu eksikten duruyor; Xcode projesi üretiliyor ve derleniyor (§3.1b).
+3. **Gizlilik politikası adresi.** Sayfa hazır ve iki dilli; şu an ÖZEL —
+   mağazalar genel erişime açık bağlantı istiyor (§2.1b).
+
+Ayrıca mağaza hesabı açılışında: IARC yaş derecelendirme anketi
+(`docs/STORE_YAS_DERECELENDIRME.md` cevapları hazır) ve Play Veri Güvenliği
+formu (`docs/STORE_DATA_SAFETY.md`).
+
+### Bilinçli açık bırakılanlar (yayın engeli DEĞİL)
+
+| kalem | neden |
+|---|---|
+| çizim çağrısı 283–496 (bütçe 200) | kare süresi ve üçgen bütçede; dört hipotez denendi, dördü de çizimi değiştirmedi. Kalan yol bir SAHNE KARMAŞIKLIĞI kararı ve gerçek cihazda FPS ölçümü ister (§0z-jj) |
+| `olu_deger` 54 aday | rapor; silmek için tek tek doğrulama gerek |
+| bibo-bash arena kapağı 9/80 | içerik kapısı, kasıtlı |
+| ustalık satırı 56 oyunun ~18'inde | `_wins` yalnız solitaire + CCG ailesinde yazılıyor; rozet sistemi var, içeriği eksik (§0z-an/4) |
+| `polish.py` göstergeleri | kapı DEĞİL, yön göstergesi. Teşhisler §0z-ao'da; aurora'nın karanlığı ve dash/tumble'ın değer hiyerarşisi ÖLÇÜLMÜŞ kararlar, sayı uğruna bozulmadı |
+
+---
+
+# §0z-au — DOKUZUNCU OYUN: MOZAİK SUDOKU (2026-11-12)
+
+Sahibin talebi: *"Sıradaki projelere başla ve diğerleri gibi bitirene kadar
+devam et: Block puzzle oyunu özgün olsun, Sudoku çok modlu çeşitli ve mümkün
+olduğunca ses görsellik bakımından güzel olsun, Binayı yıkmadan kule dikme
+oyunu üst üste yerleştirilenlerden. Sen zaten standartlarımızı biliyorsun
+hangi sırayla gidileceğini de güzel bir ArGe ve standartlara göre bir iş
+bekliyorum."*
+
+Sıra kararı ve pazar taraması: `docs/YENI_PROJELER_ARGE.md`.
+**SUDOKU → BLOCK PUZZLE → KULE.** Gerekçe: sudoku'da mekanik riski sıfır
+(kurallar yüz yıllık), block puzzle'da tek gerçek tasarım riski var (özgün
+kısıt `denge.py` kapısından geçmeden sanat üretilmez), kule en yüksek teknik
+risk (tek 3B oyun). Sudoku ayrıca 2B ızgara + kalem kipi + rakam tuşu
+kabuğunu kuruyor ve block puzzle onu devralıyor.
+
+Oyun tasarım belgesi: `docs/game-design/mozaik-sudoku.md`.
+
+## Ne bitti
+
+| katman | durum |
+|---|---|
+| Çekirdek (kural · çözücü · varyant · üretici) | 12 varyant tek veri modelinde |
+| İçerik | **1962 bulmaca**, her biri tek-çözüm KANITLI |
+| Arayüz | salon · 12 tahta · ayarlar · künye · duraklat · bitiş |
+| Ses | 4 özgün parça · 33 efekt (16'sı perdeli rakam tonu) — üçüncü taraf ses YOK |
+| Görsel | palet ölçümle kuruldu · 12 varyant karosu · mozaik desenleri |
+| Dil | tr · en · de · es · fr (kural cümleleri dâhil) |
+| Mağaza | 5 listeleme · ikon seti · öne çıkan görsel · 6×2 ekran görüntüsü |
+| Kapılar | derleme · test · görsel (17 taban) · taşma · örtüşme · his · i18n · anahtar · ölü anahtar · içerik · mağaza |
+
+## Ölçülen sonuçlar
+
+```
+uretim_kaniti   341 denetim · 0 başarısız   (karşı testler ÖNCE)
+paket_kaniti   2022 denetim · 0 başarısız   (1962 bulmaca tek tek)
+acilis_test     141 denetim · 0 başarısız
+görsel           17 taban · fark 0.0000
+taşma             0 bulgu (beş dil)
+örtüşme          15 opak panel · 0 örtüşme
+his               7 olay · hepsi ≥3 kanal
+i18n/anahtar      0 eksik · 0 sızıntı
+ölü anahtar       0
+içerik            12 varyant · 47/48 kova · 1962 bulmaca · 4 ses havuzu · 4 parça
+```
+
+## Yol boyunca bulunan ve düzeltilen GERÇEK kusurlar
+
+Bunlar not olarak duruyor çünkü hepsi **testler yeşilken** vardı ve yedisi
+ancak KAREYE BAKINCA ya da bir kapı doğru popülasyona yöneltilince çıktı.
+
+| # | kusur | nasıl bulundu | ders |
+|---|---|---|---|
+| 1 | `ardisik_acik` bayrağı 1. aşamada açılıyordu; çözücü "hiçbir komşusu ardışık olmayan sudoku" arıyordu | üretim 15 dk'da bitmedi | yavaşlık sanılan şey YANLIŞ KURALDI |
+| 2 | killer kafes toplamı yalnız ÜST sınırdan denetleniyordu | killer üretimi 2 dk | eksik kısıt = budamasız arama |
+| 3 | aday maskesi düğüm başına sıfırdan hesaplanıyordu | ölçüm | artırımlı güncelleme 20× |
+| 4 | ek kısıtlar düz listede aranıyordu (dizin yok) | ölçüm | erişim deseni kuralın kendisi kadar önemli |
+| 5 | `draw_string` konumu TABAN ÇİZGİSİ; rakamlar yarım boy yukarıda | **ekran görüntüsüne bakınca** | hiçbir test bunu göremezdi |
+| 6 | sandviç ipuçları plakanın DIŞINDA, koyu zeminde koyu mürekkeple → görünmez | **ekran görüntüsüne bakınca** | varyantın tek ipucu kaynağı kayıptı |
+| 7 | `UiKit.palet` HİÇ atanmamıştı → ölçülmüş palet oyunda kullanılmıyordu | `figureground.py` 1,22:1 dedi, paleti düzeltmek hiçbir şeyi değiştirmedi | **yazmak bağlamak değildir** |
+| 8 | titreşim ayarı `haptik_on` yazıyor, motor `haptic_on` okuyor | `olu_anahtar.py` | ayar hiçbir şey yapmıyordu |
+| 9 | salon karoları on iki varyantta aynı görünüyordu | **ekran görüntüsüne bakınca** | "her varyant farklı" vaadi karo düzeyinde hiç tutulmamıştı |
+| 10 | ses yolları çalışma anında birleşiyordu → 30 dosya tarayıcılara görünmez | `icerik.py` "0 referans" | kodu ÖLÇÜLEBİLİR yaz |
+| 11 | tekrar eden olaylarda tek örnek (matkap etkisi) | `icerik.py` çeşitlilik sütunu | havuz eklendi (4 olay, 11 dosya) |
+| 12 | mağaza karesi 01 ile 03 neredeyse aynı | kapı "GÖZLE bak" dedi | haklıydı, kare değiştirildi |
+
+Araç tarafında düzeltilen iki kör nokta:
+- `his.py` ses kanalı `_ses.cal()` geçidini görmüyordu (aynı sınıf körlük
+  dördüncü kez — künye dosyada).
+- `sudoku_ses.py` perde yönü ölçümü İKİ KEZ değiştirildi: ağırlık merkezi →
+  ZCR → baskın tepe. İlk ikisi sönümlenen FM çanlarda yanlış yön veriyordu.
+  `tools/qa/pitchdir.py` aynı kör noktayı taşıyor; künye yazıldı.
+
+## Bilinçli açık bırakılanlar
+
+| kalem | neden |
+|---|---|
+| `mini` varyantında "zor" yok | 6×6'da matematiksel olarak çıkmıyor (240 denemede 0). Arayüz o zorluğu SUNMUYOR — var olmayan bir düğme göstermek yanlış etiketli tahtadan beterdir |
+| `klasik/zor` 32, `sandvic/zor` 23 bulmaca (hedef 60/30) | tohum bütçesi doldu; kovalar dolu ama hedefin altında. Paket yeniden üretilerek artırılabilir, oynanışı etkilemiyor |
+| `figureground.py` kapsamı dışında | aracın ölçüm modeli kapsayıcı yönetimindeki düğümlere uymuyor; gerekçe ve YERİNE KONAN ölçüm aracın dosyasında |
+| `olu_deger` 4 aday | dördü de paylaşılan `addons` alanı; Python araçları `.tres`ten okuyor |
+
+## Sahibine kalan (bu oyun için)
+
+Diğer sekiz oyunla **aynı üç kalem**: Android yayın anahtarı, Apple Ekip
+Kimliği, gizlilik sayfasının genel adresi. Oyuna özel ek bir kalem YOK.
+
+## Yayın hattı — UÇTAN UCA DOĞRULANDI (2026-11-12)
+
+| adım | sonuç |
+|---|---|
+| `--export-release "Android Release"` | **27 MB AAB** üretildi |
+| `jarsigner -verify` | `jar verified` |
+| paket içeriği | yalnız `lib/arm64-v8a/` · `THIRD_PARTY_LICENSES.txt` pakette |
+| `yayin_denemesi.py` (emülatör, YAYIN derlemesi) | **✓ açıldı, oynandı, betik hatası yok** |
+
+İmza, depo dışındaki tek kullanımlık SINAMA anahtarıyla atıldı
+(`/Volumes/ZA/.umuty-dogrulama/`, `OKU_BENI.txt`); bu anahtarla üretilen
+hiçbir şey mağazaya yüklenmez. `export_presets.cfg` keystore alanları BOŞ
+kaldı — gerçek anahtar sahibinindir.
+
+Yayın karesi bakıldı: SANDVİÇ/ORTA tahtası, oluk ipuçları (18 · 0 · 15 · 35
+solda, 27 üstte) görünür, sayaç 00:08 · 0 hata · 55 boş — yani iki rakam
+gerçekten kondu. Hata ayıklama derlemesiyle aynı görünüyor.
+
+> ⚠ Yine de **gerçek telefonda oynanmadı** — diğer sekizi gibi. Emülatör
+> gerçek cihaz değildir; dokunma hassasiyeti, termal davranış ve gerçek GPU
+> hâlâ ölçülmedi.
+
+---
+
+# §0z-av — "GÖRSELLER BERBAT" (2026-11-12)
+
+Sudoku'nun bütün kapıları yeşilken sahibi tek cümle yazdı: **"görseller
+berbat."** Haklıydı ve bu, deponun en eski eleştirisinin (`umuty-asil-sorun`)
+dokuzuncu oyunda aynen tekrarlanmasıydı.
+
+## Teşhis — kapı yeşili neyi ölçmüyordu
+
+Ölçülen her şey doğruydu: kontrast 4,5:1 üstünde, taşma yok, örtüşme yok,
+dokunma hedefi 88 px, palet tek kaynaktan. Ölçülmeyen tek şey **malzeme**:
+
+| katman | o günkü hâli |
+|---|---|
+| arka plan | düz `#141516` dolgu |
+| tahta | düz gri dikdörtgen + saç teli ızgara |
+| dolu/boş hücre | ikisi de düz renk; fark yalnız rakamın varlığı |
+| seçim | düz çamgöbeği yıkama |
+| salon karosu | 12 gri diyagram, yedisi birbirinin aynı |
+| rakam tuşu | jenerik yuvarlatılmış düğme |
+
+Kıyas elimizde zaten vardı: **aurora-2048**. Onun iyi durmasının sebebi
+indirilmiş varlık değil — görünüşü kodda yazılmış ama ZANAATLE: gradyan
+gökyüzü, parçacık, parlama, gerçek malzeme, gölge.
+
+## Yapılan — iki gölgelendirici, tek malzeme dili
+
+Dil aurora'dan AYRI seçildi: oyunun adı Mozaik, o yüzden gök değil
+**loş aydınlatılmış duvara asılı sırlı çini pano**.
+
+- `shaders/mozaik_fon.gdshader` — gece duvarı: derin gradyan · pano ışığı ·
+  soluk kayan duvar mozaiği · süzülen toz · vinyet
+- `shaders/mozaik_yuzey.gdshader` — çini pano: dış gölge · pervaz ışığı ·
+  kum dokusu · derz · kabartma sırlı karo (düşey sır gradyanı, SICAK üst
+  parlama, iç kenar ışığı, çatlak) · oyuk boş hücre · nabız atan seçim halkası
+
+**Tek çizim çağrısı.** Hücre başına düğüm koymak 81 (16×16'da 256) düğüm ve o
+kadar çizim çağrısı demekti; bütçe 150. Bütün yüzey tek gölgelendiricide,
+hücre durumları NxN'lik küçük bir dokudan okunuyor (9×9'da 81 piksel).
+
+Aynı yüzey üç yerde kullanılıyor — tahta (kip 0), salon karosu ve rakam tuşu
+(kip 1). Menüyle oyun arasında malzeme sürekliliği bu yüzden var.
+
+## Salonda vaadin yeniden tutulması
+
+Gölgelendiriciye geçerken karoların imza desenleri kaybolmuştu ve on iki
+karonun yedisi yine birbirinin aynıydı. Aksan sırlı hücreler artık varyantın
+GERÇEK kuralından geliyor: köşegende köşegen, hiperde dört ek bölge, merkezde
+kutu merkezleri, sandviçte kenar şeridi, ardışıkta komşu ÇİFTLER, termometrede
+bağlı zincir, kafeste öbekler.
+
+## Kendi hatalarım — üçü de SESSİZDİ
+
+| # | hata | belirti |
+|---|---|---|
+| 1 | `fragment()` içinde `return` (Godot yasaklıyor) | gölgelendirici derlenmedi, motor sessizce DÜZ BEYAZ levha çizdi |
+| 2 | yüzey geometrisi `kur()` içinde, yerleşimden ÖNCE hesaplanıyordu | `size` sıfır → yüzey sıfır boy → tahta TAMAMEN boş göründü (rakamlar da koyu mürekkeple siyah zemine düşüyordu) |
+| 3 | malzeme kuruldu, alanları yazıldı, düğüme HİÇ bağlanmadı (`yuz.material = m` yok) | on iki bembeyaz dikdörtgen · çıktıda TEK SATIR hata yok |
+
+Üçü de aynı sınıf: **yanlış bir şey yapılmadı, bir şey YAPILMADI.** 1 ve 3
+yalnız KAREYE BAKINCA görüldü; hiçbir test göremezdi.
+
+## Kareye bakınca çıkan oyun kusurları
+
+- kafes toplamı ile kalem işaretleri aynı köşede ÜST ÜSTE biniyordu →
+  kalem bloğu kafes başı hücresinde aşağı kayıyor
+- pano ve gölgesi denetimin dışına taşıyor, yuvarlatılmış köşeler kesiliyordu
+  → kenar payı hücre biriminde ayrıldı (`PLAKA_PAY` + `GOLGE_PAY`)
+- salon karosunda ad ve yıldız panonun ÜSTÜNE düşüyordu (açık çini üstünde
+  beyaz yazı) → etiket panonun ALTINA, gece zemine alındı
+- karo ızgarası dikdörtgendi → kare kenar hesabı eklendi
+- üç sayaç boşlukta çıplak yazıydı → çini fişlere alındı
+
+## Ölçüm sonrası
+
+```
+görsel        17 taban yeniden kaydedildi · fark 0.0000
+taşma          0 bulgu (beş dil)
+örtüşme       27 opak panel · 0 örtüşme
+açılış       141 denetim · 0 başarısız
+palet kabuk   30 küme — dokuz oyun içinde aurora'dan (23) sonra EN DÜŞÜK;
+              çırçır tabanı kuruldu
+```
+
+> ⚠ Bu bölüm bir ders olarak duruyor: **kapı yeşili "güzel" demek değildir.**
+> Ölçülen şey okunurluktu ve okunurluk tamamdı; eksik olan malzemeydi ve
+> onu ölçen bir kapı YOK. Tek yol bakmak.
+
+---
+
+# §0z-aw — BAKINCA ÇIKAN İKİ KUSUR + İKİ KAPI SONUCU (2026-11-12)
+
+## 1. Sudoku tahtası hâlâ "tek beyaz levha"ydı
+
+§0z-av'de gölgelendirici yazıldı ve 17 taban 0.0000 ile kaydedildi; kapılar
+yeşildi. **Kareye tekrar bakınca** şu görüldü: pano, derz ve karo
+birbirinden yüzde birkaç farklıydı. Mozaik vardı ama OKUNMUYORDU.
+
+Sebep kodda tek satırdı: karo rengi panodan türetiliyordu
+(`vec3 a = pano_ust + 0.050`). Düzeltme — **yatak koyu, karo açık**:
+
+| katman | önce | sonra |
+|---|---|---|
+| pano gövdesi (yatak) | `panel` (açık) | `kenar`.darkened(0,06–0,24) |
+| karo | `pano_ust + 0,05` | `panel`.lightened(0,10) → .darkened(0,11) |
+| derz karışımı | 0,52 | **0,90** |
+| derz payı | 0,055 | 0,070 (boşta **0,118**) |
+| boş hücre | panel −%7 | panel −%9 + üst dudak gölgesi |
+
+⚠ **BOŞ/DOLU AYRIMI DEĞERDE DEĞİL DERİNLİKTE.** Oyuğu koyulaştırarak
+ayırmak hesaplandı: %26 koyulukta kalem işaretinin kontrastı 3,0:1'e
+düşüyor (eşik 4,5:1). Ayrım bu yüzden paydan ve gölgeden geliyor — boş
+yuva daha içeri çekilir, etrafındaki harç kalınlaşır, üst dudağı gölgeli
+alt dudağı ışıklıdır, sırı YOKTUR.
+
+İkinci etki: harç koyulaşınca **koyu mürekkeple çizilen bölge sınırı
+görünmez oldu** — jigsaw'ın düzensiz bölgeleri okunamaz hâle gelmişti.
+Sınır artık karo rengiyle çiziliyor (koyu harcın üstünde açık derz).
+
+## 2. "PARÇALI" varyantı baştan beri KLASİK sudoku veriyordu
+
+Jigsaw karesine bakarken bölge sınırlarının **düzenli 3×3 kutu** olduğu
+görüldü. Sonda yazıldı:
+
+```
+jigsaw: 200/200 tohumda bölgeler DÜZENLİ KUTU (yedek yol)
+_jigsaw_dene: 2000/2000 deneme "sıkıştı"
+```
+
+Yani varyant hiç çalışmamış; ad, açıklama, rozet ve 149 bulmaca yanlış
+bilgi veriyordu.
+
+**Kök sebep bir satırdı ve sessizdi:**
+
+```gdscript
+(hucreler[b2] as PackedInt32Array).append(tohum)   # YAZMAZ
+```
+
+`Packed*Array` bir DEĞER tipidir; `as` ile yapılan dönüşüm geçici bir
+kopya üretir, `append` o kopyaya gider ve kaybolur. Hata yok, uyarı yok.
+Bölgeler hiç büyümediği için üretici her denemede sıkışıyor, 60 denemenin
+ardından düzenli kutu yedeğine düşüyordu. Depo tarandı: aynı desen başka
+bir yerde YOK.
+
+**Kanıt testi bunu göremiyordu.** `uretim_kaniti.gd` "27 grup · her bölge
+9 hücre · her hücre tam bir bölgede · bölgeler bitişik" diye bakıyordu ve
+düzenli kutu düzeni dördünü de sağlıyor. Eklenen denetim: *jigsaw
+bölgeleri DÜZENLİ KUTU DEĞİL* (40 tohum, kutuya düşen 0 olmalı).
+
+**Yeni üretici üç kez yazıldı; ikisi ölçümle elendi.**
+
+| yol | fikir | neden bırakıldı |
+|---|---|---|
+| 2 | serbest karıştırma (yalnız bağlılık + eşit boy) | bölgeler güzel düzensiz ama **bulmacalar çözülemez**: rastgele bağlı eşit boylu bir dokuz-bölge bölüntüsü geçerli bir jigsaw sudoku kabul etmek ZORUNDA değil. `uret()` bulmaca başına **25 sn**'yi aştı |
+| 3 | çözülebilirlik yapı değişmezi | doğru ama kısıt sert: 40 tohumun 2'sinde HİÇBİR takas tutmadı → o tohumlar düzenli kutu çıktı, **birinci kusur seyrelmiş hâliyle geri geldi** |
+| **4** | **3 + "kutu düzeni YASAK"** | **kullanılan yol** |
+
+Dördüncü yol: aramasız bir klasik sudoku çözümü kurulur, düzenli kutular o
+çözüm için geçerli bölgelerdir, oradan başlanır. İki adımlı hücre geçişi
+ancak **üç koşul birden** sağlanırsa kabul edilir — iki bölge de bağlı, iki
+bölge de 9 hücre, iki bölgede de rakam tekrarı yok. Üçüncü koşul temel
+çözümü geçerli tutar, yani bölüntünün en az bir çözümü olduğu KANITLIDIR.
+Sonuç düzenli kutuya eşitse taze rastgelelikle yeniden karıştırılır; altı
+turda da kutu çıkarsa `push_error` — sessiz geçiş yok.
+
+⚠ İki komşu hücreyi DOĞRUDAN takas etmek her zaman başarısızdır ve bu da
+ölçüldü (0/243 takas tuttu): B'den gelen hücrenin A içindeki tek komşusu,
+aynı anda A'dan çıkan hücredir. Geçiş bu yüzden iki adımlı.
+
+⚠ Üretici, kendi rastgele araması bütçeyi aşarsa temel çözüme düşer
+(jigsaw'da arama tohumların üçte birinde bütçeyi aşıyor). **Bedeli
+çeşitliliktir ve bilerek ödeniyor:** o bulmacaların çözümü kanonik kalıbın
+permütasyonlarından gelen dar bir aileden çıkar; ipucu silme rastgele
+olduğu için bulmacalar yine de birbirine benzemiyor.
+
+```
+ölçüm (120 tohum)   kutu bölge %31,8 · TAMAMEN kutu 0/120 · kusurlu bölge 0
+                    kural kurma 58,7 ms · uret() 25/25 · 897 ms/bulmaca
+```
+
+Jigsaw bulmacaları **yeniden üretildi** — eski çözümler yeni bölgelere
+uymuyordu.
+
+⚠ Ayrıca bulundu: tek varyant yenilenirken `paket.gd` dosyaya
+`bulmaca_sayisi = 240` yazıyordu (o koşuda üretilen sayı), dosyada 1962
+bulmaca dururken. Sayaç artık DOSYADAN sayılıyor.
+
+## 3. Block puzzle kapısı: YARGI VERİLEMEDİ (ÖNCEKİ CÜMLE GERİ ALINDI)
+
+⚠ Bu bölümde önce **"mekanik ÖLDÜ"** yazıyordu. O cümle geri alındı.
+
+Sekiz aday (A–H), üç ızgara kenarı, 600 oturum/politika → hiçbiri geçmedi.
+Ama **karşıt test de geçmedi**: cezası doğrudan bir politikanın amaç
+fonksiyonu olan bir kontrol ve oturumu sabit uzunluğa kesen ikinci bir
+kontrol, ikisi de kazanan politikayı değiştiremedi. Kapı bu modelde
+hiçbir şeye GEÇTİ diyemiyor; dolayısıyla "hiçbir aday geçmedi" cümlesi
+adaylar hakkında BİR ŞEY SÖYLEMİYOR.
+
+Yapısal sebep: `desen` politikası tabanda ötekileri %41,6 farkla geçiyor
+ve hamle başına verilen hiçbir ceza/ödül bu sıralamayı değiştiremiyor.
+
+Veriden okunabilen: **tabanda karar var** (yayılım %41,6, rastgele %6),
+**adayların kattığı karar yok**. Kapı "karar var mı" sorusunu ölçüyor;
+block puzzle'da cevap zaten evet. Bizi durduran soru "klondan farklı mı?"
+ve onu bu araç ölçemez.
+
+Kapı artık kontrol düşünce yargı VERMİYOR (çıkış kodu 3). Ayrıntı
+`docs/YENI_PROJELER_ARGE.md` ekinde; karar sahibinin.
+
+## 4. Kule kapısı: E · KAT İŞLEVİ GEÇTİ
+
+2/3 süpürme noktası. σ=0,160'ta düşmesi bir tasarım talimatı: işlev
+dengesi **geç oyun katmanı** olmalı, ilk dakikalarda oyun saf zamanlama
+olarak oynanabilmeli.
+
+---
+
+# §0z-ax — PAYANDA (ONUNCU OYUN) — PROTOTİP OYNANIR (2026-11-12)
+
+Kule oyunu kapıyı geçti (`E · KAT İŞLEVİ`), adı ön elemeden çıktı
+(`Payanda`, bkz. `docs/LEGAL_IP_CHECK.md` §10) ve prototip oynanır durumda.
+
+## Yapılanlar
+
+| parça | durum |
+|---|---|
+| çekirdek model (`kule.gd` · `vinc.gd` · `kat.gd`) | saf mantık, düğümsüz |
+| **model kanıtı** | 22 denetim · Python kapı modeliyle 14 kat BİREBİR aynı |
+| arayüz | salon · oyun · ayarlar · künye · duraklat · bitiş |
+| ses | 17 efekt + 4 özgün parça, hepsi depoda sentezlendi |
+| yerelleştirme | beş dil (tr · en · de · es · fr) |
+| görsel taban | 7 sahne, hepsi **fark 0.0000** |
+
+## Ölçümler
+
+```
+görsel        7 sahne · 7 taban · fark 0.0000 · eşik 0.0100 (en düşük)
+taşma         0 bulgu (beş dil)
+örtüşme       5 opak panel · 0 örtüşme
+his           temas 4 kanal · bırakma 3 · denge 4
+ölü anahtar   0
+çizim çağrısı 69 (13 kat) · 68 (45 kat) · bütçe 200, hedef 150
+kare          8,3 ms (bütçe 16,67)
+model kanıtı  22/0
+```
+
+## ⚠ MODEL KAPIYLA AYNI KALMAK ZORUNDA
+
+Oyunun özgünlük iddiası `denge_kule.py` kapısının yargısına dayanıyor ve o
+yargı PYTHON'daki bir modeli ölçtü. `tests/model_kaniti.gd` iki modelin aynı
+sayıları ürettiğini kanıtlıyor: sabitler + 14 katlık adım adım karşılaştırma
++ çarpan formülünün uçları. Bir sabit değişirse test kırmızıya döner ve
+değiştiren kişi kapıyı yeniden koşmak zorunda kalır.
+
+İlk taslak GDD'de BAŞKA bir işlev kuralı yazmıştım ("her 4 konut katına 1
+asansör, dengesizse yarım puan") ve o kural ÖLÇÜLMEMİŞTİ. GDD kapının
+ölçtüğü kurala hizalandı: üç işlev (%60/%25/%15 hedef oran) ve sapmayla
+ölçeklenen çarpan `max(0,40 · 1,35 − sapma × 0,80)`.
+
+## Yol boyunca bulunan beş sessiz kusur
+
+1. **Yerleşim anchor aritmetiğiyle kuruluyordu** — düğüm ağaca eklendiğinde
+   ebeveynin boyu 0 olduğu için menünün sol yarısı ekran DIŞINDA kaldı.
+   Kapsayıcıya geçildi.
+2. **`qa_ekran()` `void` dönüyordu** — `shoot.gd` dönüş değerine bakıyor;
+   kare hiç alınmadı ve araç sessizce `None` döndü.
+3. **Görsel taban belirlenimsizdi** — "Sonsuz" kipi tohumu duvar saatinden
+   alıyor, yani her yakalamada BAŞKA bir kule. `visual.py` farkı gürültü
+   sayıp eşiği 0,18'e kalibre ediyordu; o eşikte referans hiçbir şey
+   ölçmez. QA ekranları artık sabit tohumla kuruluyor (eşik 0,0100).
+4. **Ayar anahtarları değişkenle yazılıyordu** — `olu_anahtar.py` üçünü de
+   "okunuyor, hiç yazılmıyor" gördü. Anahtarlar harfi harfine yazıldı.
+5. **Bütçe menüde ölçülüyordu** — oyun salonda başladığı için `perf.py`
+   14 çağrı görüp "tamam" dedi. `QA_EKRAN` kancası eklendi; dolu kule
+   ölçüldü (69) ve 45 katta da aynı çıktı (68).
+
+## Araçlara eklenenler
+
+`visual.py` (7 sahne) · `his.py` (3 olay) · `muzik.py` (4 kimlik) ·
+`tools/assets/payanda_ses.py` (yeni) · `his.py` ışık kanalına `parla*`
+deseni (aynı sınıf körlük BEŞİNCİ kez: depo Türkçe yazıyor, araç
+İngilizce arıyordu).
+
+## Mağaza hazırlığı (2026-11-12, aynı oturum)
+
+| parça | durum |
+|---|---|
+| uygulama ikonu | 7 boyut, `make_icons.py` ile üretildi — amblem: üst üste üç kat, biri KAYMIŞ |
+| öne çıkan görsel | 1024×500 · slogan "Yükseklik değil alan" |
+| ekran görüntüsü | 5 sahne × 2 dil (tr · en) · 1080×1652 · oran 1,53 (Play sınırı 2,0) |
+| mağaza metni | beş dil, uzun açıklama dâhil |
+| `export_presets.cfg` | Android debug + release + iOS · `com.umuty.payanda` |
+| imzalama | **keystore alanları BOŞ** — parola depoya yazılmaz, ortam değişkeninden gelir |
+| üçüncü taraf lisansları | `THIRD_PARTY_LICENSES.txt` + `assets/LICENSES/README.md` |
+| ses bus düzeni | ÖLÇÜLDÜ (`bus.py --yaz`): SFX +9 LU · sapma 9,2 → 0,2 LU |
+
+## Yol boyunca bulunan İKİ YAYIN KUSURU (başka oyunlarda)
+
+### 1. Sudoku'nun iOS paket adı okey-classic'inkiydi
+
+`games/sudoku-mozaik/export_presets.cfg` içinde
+`application/bundle_identifier="com.umuty.okey"` yazıyordu — kopyala-yapıştır.
+iOS'ta iki uygulama aynı paket adını kullanamaz; gönderim ya reddedilir ya
+okey-classic'in üstüne yazar. **Android tarafı doğruydu**, bu yüzden hiçbir
+Android kapısı görmedi. Dokuz oyun tarandı, yalnız bu birinde vardı.
+
+### 2. Gizlilik politikası dokuzuncu oyunu KAPSAMIYORDU
+
+`docs/PRIVACY_POLICY.md` kapsam satırı sekiz oyun sayıyordu. Mozaik Sudoku
+bu kapıdan **AÇIK** notuyla geçip "mağazaya hazır" sayılmıştı ve belgede adı
+yoktu. Belgenin kendi içindeki 2026-08-02 notu aynı hatayı anlatıp şunu
+yazıyordu: *"Kapsamda olmayan bir oyunu bu politikayla yayına vermek mağaza
+reddi sebebidir."* **Ders yazılıydı, nöbetçi yoktu.**
+
+Kapsam on oyuna çıkarıldı (sürüm 1.2.0) ve nöbetçi yazıldı:
+`release_gate.denetim_gizlilik_kapsami` — her oyunun `package/name` değerinin
+gizlilik belgesinde geçtiğini doğruluyor. Onsuz on birinci oyunda aynı şey
+olurdu.
+
+## ⚠ EMÜLATÖRDE İLK DOKUNUŞ: OYUN OYNANMIYORDU
+
+On bir kapı yeşilken emülatörde oyun açıldı, menü çalıştı, oyun ekranı
+geldi — ve **dokunmak kat bırakmadı.** KAT sayacı 0'da kaldı.
+
+Sebep tek satırdı:
+
+```gdscript
+# kule_view.gd _ready()
+mouse_filter = Control.MOUSE_FILTER_STOP   # tam ekran kaplayan görünüm
+```
+
+Girdi kökteki `_gui_input`te işleniyor; tam ekran kaplayan çocuk düğüm
+bütün dokunuşları tüketince kök HİÇ çağrılmadı.
+
+**Hiçbir kapı bunu göremezdi** ve sebebi yapısal: görsel taban, taşma,
+örtüşme, his, açılış testi, model kanıtı, çizim bütçesi, ölü anahtar,
+çeviri ve yayın kapısı — hepsi ya KOD OKUYOR ya KARE YAKALIYOR. Hiçbiri
+parmakla dokunmuyor. `qa_ekran` kancaları bile modeli doğrudan sürüyor
+(`_durum.birak(...)`), girdi yolundan geçmiyor.
+
+Depo kuralı bunu zaten yazıyordu — `kapi-acik-yanilticidir` — ve bu kusur
+emülatördeki İLK denemede çıktı.
+
+⚠ `tools/qa/oyna.py` `PAKETLER` sözlüğünde dokuzuncu ve onuncu oyun YOKTU;
+yani o araçla hiç oynanamazlardı. İkisi de eklendi.
+
+### İkinci oturum: TASARIM KUSURU (yine elle oynayınca)
+
+Dokunma düzeltildikten sonra oyun cihazda oynandı: kat düştü, kule devrildi,
+çöküş sebebi ekranda yazdı, rekor kaydedildi — **döngü uçtan uca çalışıyor.**
+
+Ama ilk oynayışta başka bir şey çıktı: zamanlamayı ıskalayan İLK dokunuş
+`KAT 0 · DEVRİLDİ` ekranı açıyordu. Henüz kurulmamış bir binayı devirmek
+hem oynanış hem anlatı olarak yanlış — ortada devrilecek bir şey yok, blok
+temelin yanına düşüyor. Sahibin cümlesi de bunu söylüyordu: oyun YIKMA
+değil İNŞA oyunu.
+
+**Kural:** kule hiç kurulmamışken (kat == 0) ıskalanan blok KAYBEDİLİR,
+vinç yenisini getirir. Kat 1'den itibaren kural kapının ölçtüğü kuraldır.
+
+⚠ **MODEL DOSYASINA DOKUNULMADI.** Kural `oyun_durumu.gd` içinde, yani OYUN
+katmanında; `kule.gd` birebir aynı kaldı ve `model_kaniti.gd` hâlâ yeşil.
+Özgünlük iddiası `denge_kule.py`nin ölçtüğü modele dayanıyor; o model
+değişirse kapı yeniden koşmak zorunda kalırdı.
+
+## Kalanlar (yayına kadar)
+
+- **release AAB** — imza anahtarı SAHİBİNDE; `GODOT_ANDROID_KEYSTORE_RELEASE_*`
+  ortam değişkenleri olmadan üretilemez (`docs/RELEASE_RUNBOOK.md` §2.1)
+- **emülatörde elle oynama** — `kapı AÇIK yanıltıcıdır`: geçitler yeşilken
+  elle oynayınca kusur çıkıyor
+- mağaza ekran görüntüleri şu an BAŞSIZ yakalamadan; `magaza_kare.py`
+  tarifi yazılıp gerçek cihazda yenilenmeli
+- gizlilik belgesinin barındırılacağı URL (bütün oyunlar için açık madde)
+
+
+---
+
+# §0z-ay — ZAMANA BAĞLI GÖRSEL REFERANS (2026-11-19)
+
+Bir hafta sonra `sudoku-mozaik__main` referansı kendiliğinden kırmızıya
+döndü. Gerileme yoktu: salon ekranı **"GÜNÜN MOZAİĞİ — <varyant>"** yazıyor
+ve varyant takvimle dönüyor. Referans 2026-11-12'de kaydedilmişti, 19'unda
+"SANDVİÇ" yazdığı için fark 0,0188 ölçüldü.
+
+⚠ Böyle bir referans **her hafta yalancı alarm üretir** ve bir süre sonra
+kimse bakmaz olur — referansın bütün değeri de orada biter. Kusur oyunda
+değil ÖLÇÜMÜN KURULUŞUNDAYDI.
+
+**Çözüm:** `SudokuUstalik.bugun()` artık `QA_GUN` ortam değişkenini okuyor
+ve `capture.py` her yakalamada onu veriyor (`QA_GUN=20770`). Oyun bu
+değişkeni normal koşuda hiç görmez. Pinlenince günlük bulmaca seçimi de
+sabitlendiği için 17 taban yeniden kaydedildi.
+
+Aynı sınıf kusur onuncu oyunda da vardı ve orada ÖNCE yakalanmıştı:
+"Sonsuz" kipi tohumu duvar saatinden alıyordu, `visual.py` eşiği 0,18'e
+kalibre ediyordu (bkz. §0z-ax). İkisinin ortak dersi:
+
+> **Referans yakalayan her ekranda zamana, saate, güne ya da rastgeleliğe
+> bağlı her şey SABİTLENMİŞ olmalı.** Değilse kapı ya yalancı alarm verir
+> ya da eşiği o kadar gevşetir ki gerçek gerilemeyi de kaçırır.
+
+Ayrıca: payanda tabanları 1080×**1654** ile kaydedilmişti, bu oturumda
+yakalama 1080×**1652** veriyor (ekran durumu değişmiş). Boy farkı tek
+başına bütün sahneleri kırmızıya çevirdi — tabanlar yeniden kaydedildi.
+
+## KÖK SEBEP: YAKALAMA ÇÖZÜNÜRLÜĞÜ EKRANA BAĞLIYDI
+
+Tabanlar yeniden kaydedildikten sonra ikinci koşu YİNE kırmızı verdi ve
+hep aynı beş sahnede. Bakınca görüldü: **tek bir koşuda kaydedilen dokuz
+tabanın ilk yedisi 1080×1654, son ikisi 1080×1652.**
+
+Sebep: proje penceresi 1080×1920 istiyor, ekran o kadar uzun değil, Godot
+pencereyi KULLANILABİLİR ALANA kırpıyor — ve o alan koşu sırasında
+değişebiliyor (menü çubuğu, Dock, pencere yöneticisi). İki piksellik boy
+farkı bütün sahneyi kaydırıyor ve referansı işlevsiz kılıyor.
+
+⚠ `QA_RES=1080x1920` vermek ÇÖZMEDİ: pencere yine kırpıldı. Çözüm,
+ekranın altında kalan bir boy seçmek.
+
+**`capture.py` artık çözünürlüğü PROJEDEN türetiyor, ekrandan değil:**
+uzun kenar 1440'ı aşıyorsa oran korunarak küçültülüyor. Sudoku ve payanda
+1080×1920 → **810×1440**; öteki sekiz oyun zaten sığan boylarda
+(720×1280 · 1280×720) ve onlara dokunulmadı, tabanları geçerli kaldı.
+
+Üç ardışık koşuda ölçüldü: 810×1440 · 810×1440 · 810×1440.
+
+⚠ **AYNI KUSUR PAYANDA'DA DA VARDI VE HENÜZ PATLAMAMIŞTI.** Günlük kip
+ekranda `GÜNLÜK · <tarih>` yazıyor ve tarih sistem saatinden okunuyordu;
+taban 12 Kasım'da kaydedilmişti, 13 Kasım'da kendiliğinden kırmızıya
+dönecekti. Sudoku'daki kusuru düzeltirken fark edildi ve aynı kapı oraya
+da kondu (`QA_GUN` → sabit tarih + sabit tohum). Bir kusuru düzeltince
+aynı deseni bütün depoda aramak bu yüzden kural
+(`umuty-desen-taramasi`).
+
+---
+
+## §0z-az — PAYANDA GÖKYÜZÜ: HİÇBİR KAPININ ÖLÇMEDİĞİ KUSUR (2026-11-19)
+
+Payanda'nın on bir kapısı yeşildi. Emülatörde elle oynanınca, hiçbirinin
+baktığı yerde olmayan bir kusur çıktı: **kule alçakken ekranın %60'ı tek
+renk gökyüzüydü.** Oyunun ilk yarım dakikası boş bir kareye bakmakla
+geçiyor. Kapılar okunurluk ölçüyor (kontrast, taşma, örtüşme, figür-zemin);
+**KOMPOZİSYON ölçmüyor** — ekranın ne kadarının boş olduğunu kimse saymıyor.
+
+### Neden yakınlaştırma çözüm değil
+
+İlk akla gelen "kamerayı yakınlaştır" idi ve ölçüm reddetti: vinç menzili
+±1,35 birim, blok yarı genişliği 0,5 birim; yatayda 3,7 birim ekrana
+sığmak zorunda. 1080 px genişlikte bu `BIRIM_PX ≤ 292` demek ve mevcut
+değer zaten 250. Yani boşluk bir kamera ayarı değil, **türün geometrisi**.
+
+### Yapılan: tek geçişte gökyüzü, çizim çağrısı artmadan
+
+`games/payanda/shaders/gece_sehir.gdshader` içine, düğüm eklemeden:
+
+- **Ay** — kenarda (uv.x 0,785), merkezde DEĞİL. Kulenin arkası karanlık
+  kalmalı; ortada parlak bir disk figür-zemin ayrımını bozardı.
+- **Bulut şeritleri** — yumuşatılmış değer gürültüsü (çift doğrusal),
+  yıldızları örter, ufukta söner.
+- **Üç asimetrik krater** — ilk yazımda iki simetrik krater vardı ve ay
+  karede **surat** gibi duruyordu (iki göz). Kareye bakılmasaydı
+  görülmezdi.
+
+### KALDIRILAN: anten kulesi — ve neden
+
+Uzakta dikey bir anten denendi (gövde + iki kuşak + sabit kırmızı lamba).
+Referans karesine bakılınca RET edildi: asılı bloğun yol bandına düşüyor,
+bloğun arkasından geçen ince çizgi oyun nesnesinin üstünde gürültü
+yaratıyordu. Künyesi gölgelendiricide duruyor ki bir daha eklenmesin.
+
+### ÖLÇÜLDÜ: dekor, oyuncunun İZLEMEK ZORUNDA olduğu nesneyi söndürüyordu
+
+Bulut bandı ilk hâliyle göğü bandın ortasında RGB 14'ten **31'e**
+çıkarıyordu ve vinç rayı tam o yükseklikte duruyor:
+
+| ölçüm | ilk bulut | onarılmış |
+|---|---|---|
+| gök parlaklığı (bant ortası) | 31,3 | 19,8 |
+| ray / gök kontrastı | **3,95:1** | 4,10:1 |
+| asılı blok / gök | 4,48:1 | 4,48:1 |
+
+Bandın yerini oynatmak yetmezdi: ray kat sayısına göre y=0,35H ile
+y=0,65H arasında geziyor. **Ama üst sınırı türetilebilir:** kamera hedefi
+`max(0, kule_yüksekliği − 0,34·H)` olduğu için kule uzadıkça tepesi
+y=0,46H'ye sabitleniyor, ray ondan 0,85 birim (=0,11H) yukarıda —
+yani ray **y=0,35H'nin üstüne hiç çıkmıyor**. Bulut 0,33'te bitirilince
+hiçbir kat sayısında rayla çakışmıyor. Alçak kulede ray çok daha aşağıda
+olduğu için bulut zaten boş olan üst bölgeyi dolduruyor: sorunun ta kendisi.
+
+### Açık kalan: `_draw()` oyunlarında figür-zemin ÖLÇÜLMÜYOR
+
+`tools/qa/figureground.py` payanda'da koşmuyor:
+
+    HATA: qa_figure_nodes() sağlayan düğüm yok veya boş döndü
+
+Payanda figürleri düğüm değil, tek bir `_draw()` çağrısı. Yani **bu
+oyunda figür-zemin hiç ölçülmedi** ve yukarıdaki kontrast sayıları elle
+hesaplandı. Kapının görüntü tabanlı bir yedek yolu olmalı; aksi hâlde
+aynı sınıf kusur (dekor figürü söndürüyor) bir daha sessizce geçer.
+
+⚠ `tools/qa/silhouette.py` bu iş için KULLANILAMAZ: o araç KARAKTER
+silueti ölçüyor (daire farkı, çentinti), ekran görüntüsü değil. Ekran
+karesine uygulanınca üç "başarısız gösterge" veriyor ve hiçbiri anlamlı
+değil — ölçüt çözümü göremez tuzağının bir örneği daha
+(`umuty-olcut-cozumu-goremez`).
+
+---
+
+## §0z-ba — MAĞAZA KARELERİ: DOKUNUŞ YERİNE BAYRAK (2026-11-19)
+
+Payanda'nın mağaza kareleri başsız yakalamadan geliyordu. Gerçek cihazdan
+çekmek için `tools/qa/magaza_kare.py`'ye tarif yazılırken üç ayrı araç
+kusuru çıktı — üçü de ölçülerek bulundu, üçü de kapatıldı.
+
+### 1. Dokunarak iyi bir kare alınamıyor — `bayrak` adımı eklendi
+
+Payanda'nın mağaza karesinin göstermesi gereken şey on üç katlı bir kule.
+Oraya varmanın tek yolu on üç kez DOĞRU ZAMANDA dokunmak; vinç 1,9 sn'de
+bir salınıyor ve her bırakıştan sonra faz BİLEREK sıçrıyor (ritim
+ezberlenmesin diye, GDD §3). Ölçüldü: adb gecikmesiyle kör ritim **KAT
+2'de devriliyor** ve kare "DEVRİLDİ" paneli oluyor.
+
+Yeni adım `{"bayrak": "--payanda-ekran=kule"}` QA bayrağını koşu ortasında
+değiştirip uygulamayı yeniden başlatıyor. Hile değil: kurulan durumların
+hepsi elle oynayarak ulaşılabilir durumlar. Oyun tarafında karşılığı
+`user://.qa_bayrak` okuyan bir `_bayraktan_ekran()` — **cihazda ortam
+değişkeni de komut satırı da ulaşmıyor** (`umuty-android-qa-kancasi`),
+tek çalışan yol bu dosya.
+
+### 2. Türetilmiş koordinat sessizce boşluğa dokunuyordu
+
+AYARLAR düğmesinin yeri görsel tabandan (810×1440) ×4/3 ile türetildi:
+(417, 1349). Cihazdaki gerçek yeri **(418, 1404)** — düzen 55 px kaymış.
+Dokunuş boşluğa gitti, panel açılmadı ve araç aynı kareyi iki kez kaydetti.
+
+**Aracın kopya denetimi bunu yakaladı:** `✗ KOPYA · 04-menu.png ile
+05-ayarlar.png pratikte AYNI KARE (fark 0.0001)`. Koordinat düzeltilmedi,
+o adım da bayrağa çevrildi — koordinattan bağımsız yol bu sınıf kusuru
+hiç üretmez.
+
+> **Yan kazanç:** payanda tarifi artık TAMAMEN koordinatsız, yani
+> **dilden bağımsız**. `TARIFLER_DIL` altında beş dil için ayrı tarif
+> yazmak gerekmiyor; düğme metni uzayınca kayan koordinat sorunu da hiç
+> doğmuyor.
+
+### 3. Dışa aktarma sırasında adb sunucusu ölüyordu
+
+Export dakikalar sürüyor ve bittiğinde `adb install` şunu veriyordu:
+`daemon not running; starting now` + `device offline`. Araç "kurulum
+başarısız" deyip çıkıyordu — oysa **emülatör ayaktaydı**, yalnız yeni
+başlayan adb sunucusu cihazı henüz çevrimiçi görmemişti. Kurulumdan önce
+`wait-for-device` + `sys.boot_completed` bekleniyor artık. Beklemeden
+verilen karar, ortada olmayan bir kusuru rapor ediyordu.
+
+### Sonuç
+
+Payanda tr: beş karenin beşi **1080×1920**, Play ölçütlerinin tamamını
+geçti. Aynı yol sudoku-mozaik'e de açıldı (`--sudoku-ekran=`); onun eski
+kareleri 1080×**1652** idi — geçerli ama başsız yakalamadan, yani ekran
+durumuna bağlı.
+
+---
+
+## §0z-bb — SUDOKU FİGÜR-ZEMİN: SAYI KIRMIZI, KARE DEĞİL (2026-11-19)
+
+`figureground.py` ilk kez sudoku-mozaik'te koşturuldu (oyun aracın
+varsayılan listesinde DEĞİL, yani bugüne kadar hiç ölçülmemişti):
+
+    kontrast: en düşük 1.02:1 · ortanca 1.11:1 · en yüksek 10.94:1
+    ✗ 12/15 figür 3:1 eşiğinin ALTINDA
+
+**Ölçüm karesi döküldü ve BAKILDI** (`--kare`, kural:
+`umuty-kendim-oynayabiliyorum`). Kare sorunu DOĞRULAMIYOR: ölçülen
+figürler alttaki tuş takımı (1–9) ve eylem düğmeleri; karede hepsi açık
+camgöbeği gövde + parlak rakam olarak **net okunuyor**.
+
+Sonda figürü GİZLEYİP arkasını ölçüyor. Dış çizgi/kenar ve metinle
+taşınan bir tasarımda bu yöntem dikdörtgenin ORTALAMA parlaklığını
+karşılaştırıyor ve anlamı taşıyan parçayı (kenar + rakam) görmüyor.
+Yani sayı bir kusuru değil, **yöntemin bu arayüz tipine uymadığını**
+gösteriyor olabilir.
+
+⚠ **Teşhis TAMAMLANMADI ve bu bilerek böyle yazıldı.** Sondanın tam
+olarak neyi örneklediği çözülmeden:
+
+- sudoku-mozaik `figureground.py`nin varsayılan listesine **EKLENMEDİ**
+  (eklenseydi `release_gate` kısmen yöntemsel bir sayı yüzünden kırmızıya
+  dönerdi — yeşili de kırmızıyı da anlamsızlaştırır),
+- "tuş takımı sönük" diye bir düzeltme **YAPILMADI**; ilk düzeltmenin
+  işleri kötüleştirdiği bir kez ölçüldü (`umuty-ekran-tabani-yoksa-kusur-gorunmez`).
+
+**Yapılacak:** sondaya dış-çizgiyle taşınan figürler için ikinci bir
+ölçüm yolu (kenar kontrastı + metin kontrastı ayrı), ya da bu arayüz
+tipinin ölçüm dışı sayıldığının AÇIKÇA raporlanması. İkisi de bir araç
+turu; o tur yapılmadan bu sayı hakkında yargı verilmez.
+
+> Aynı dersin payanda'daki biçimi §0z-az'da: orada da kapı koşamıyordu ve
+> doğru cevap "yeşile çevirmek" değil **ölçemediğini söylemesini
+> sağlamak** oldu.
+
+---
+
+## §0z-bc — ON BİRİNCİ OYUN: İLMEK BAŞLADI (2026-11-19)
+
+Block puzzle kapısı geçildi (E3 · 3/3), GDD yazıldı, ad taraması koştu,
+proje açıldı ve **çekirdek döngü cihazda oynandı**.
+
+| adım | durum |
+|---|---|
+| kapı (`denge_bp.py`) | **GEÇTİ** · E3 → 7×7 +%67,1 · 8×8 +%56,0 · 9×9 +%54,0 |
+| GDD | `docs/game-design/uc-iplik.md` |
+| ad taraması | `docs/LEGAL_IP_CHECK.md` §11 → `İlmek` · `com.umuty.ilmek` |
+| model (`kural.gd`) | kapı aracıyla **birebir aynı sayılar** (11/11 kanıt) |
+| çekirdek döngü | **cihazda oynandı**, üç parça kondu |
+| testler | 3/3 (model · açılış · sürükleme) |
+| görsel taban | 2 sahne (`#oyun` · `#tikali`) |
+
+### CİHAZDA YAKALANAN İKİ KUSUR — ikisi de kapıların GÖREMEDİĞİ sınıftan
+
+**1. Parmak global, tahta yerel.** `hucre_bul()` tahtanın KENDİ
+dikdörtgenine göre hesap yapıyor; oraya görünüm alanı koordinatı
+verilince hücre hep aralık dışına düşüyor ve `(-1,-1)` dönüyordu.
+Sürükleme HİÇBİR ŞEY yapmıyordu; ekran %0,0 değişti. Ne hata basıyordu
+ne kapı kırmızıya dönüyordu — sessiz kusur sınıfının tam örneği.
+
+**2. Başsız koşuda görünüm alanı 1080×1920 DEĞİL, 1920×1920.**
+(`stretch/aspect="expand"` + penceresiz kip.) Tahta kendi
+dikdörtgeninin kısa kenarını kullanınca 1524 piksellik bir ızgara çizdi
+ve ekrandan taştı: ilk karede sol sütun ve üst şeridin yazısı kesikti.
+Düzen artık `AspectRatioContainer` kullanıyor ve çerçeve payını hesaba
+katıyor — görünüm alanının tasarım boyunda olduğuna DAYANMIYOR.
+
+### Bunlardan doğan KALICI test
+
+`games/ilmek/tests/surukle_test.gd` zinciri uçtan uca sürüyor:
+`push_input` ile gerçek olay yolundan basma → taşıma → bırakma, sonra
+modelin değişip değişmediği. Elle cihazda denemek her seferinde yeni bir
+APK demek (≈5 dk); bu test saniyeler sürüyor ve aynı soruyu soruyor.
+İlk teşhis (koordinat uzayı) doğruydu ama **tek sebep sanılmıştı**; ikinci
+sebebi ancak zinciri uçtan uca süren bir test gösterdi.
+
+### Sırada (GDD §10)
+
+3. Tıkalı hat geri bildirimi — ses ve titreşim kanalları (görsel katman
+   HAZIR: eksik ipliğin renginde nabız).
+4. Salon · duraklat · bitiş ekranları, ayarlar, künye.
+5. Özgün ses ve müzik.
+6. Modlar: Sonsuz → Günlük → Bölüm.
+7. Kapılar: `tasma` · `ortusme` · `figureground` · `renk` · `perf` · `his`.
+8. Yerelleştirme bağlandı (beş dil), mağaza metinleri ve ikonlar YOK.
+
+---
+
+## §0z-bd — İLMEK TAMAMLANDI: SES · EKRANLAR · ÜÇ KİP · KAPILAR (2026-11-19)
+
+Önceki bölüm (§0z-bc) çekirdek döngüyü cihazda oynatmış, GDD §10'un
+3-8. adımlarını açık bırakmıştı. Hepsi kapandı.
+
+| adım (GDD §10) | durum |
+|---|---|
+| 3 · tıkalı hat geri bildirimi | **ses + titreşim + yazı + ışık** · `his.py` 5 kanal |
+| 4 · ekranlar | salon · seçim · duraklat · bitiş · ayarlar · künye |
+| 5 · özgün ses | 17 efekt + 3 parça müzik, **tamamı bu depoda sentezlendi** |
+| 6 · modlar | Sonsuz · Günlük · **Bölüm (8 kurulmuş tahta)** |
+| 7 · kapılar | `tasma` · `ortusme` · `figureground` · `renk` · `perf` · `his` · `i18n` · `aspect` → hepsi TEMİZ |
+| 8 · mağaza | ikonlar · öne çıkan görsel · beş dil metin · gerçek cihaz kareleri |
+| testler | **6 dosya** (model · açılış · sürükleme · ekranlar · bölüm · bölüm akışı) |
+| görsel taban | **11 sahne** |
+| çizim bütçesi | 453 → **24** (bütçe 200) · üçgen 22.594 → 574 |
+
+### 1. SES KURALI ÖĞRETİYOR — VE BU ÖLÇÜLÜYOR
+
+Her ipliğin **kendi notası ve kendi zaman yuvası** var (C4 · E4 · G4).
+Sıra gidince üçü birden çalar, akort tamamlanır. Sıra dolup da gitmiyorsa
+**eksik ipliğin yuvası SUSAR**; yerinde yalnız kuru bir tık duyulur.
+Oyuncu iki duymada "safran yuvası susuyorsa safran eksik" bağını kuruyor.
+
+`tools/assets/ilmek_ses.py` bunu Goertzel ile ölçüyor:
+
+| | ölçülen | eşik |
+|---|---:|---:|
+| pozitif kontrol (akort üç yuvada da nota taşıyor) | 0,0085 · 0,0121 · 0,0105 | denge < ×20 |
+| kırmızı eksik → kendi yuvası akorttan zayıf | **×119** | ×6 |
+| mavi eksik | **×3798** | ×6 |
+| sarı eksik | **×516** | ×6 |
+| negatif kontrol — "notayı kaldırmadım, KISTIM" kusuru | ×3,8 · ×3,1 · ×3,1 | **REDDEDİLDİ** |
+
+⚠ **İlk negatif kontrolüm totolojiydi.** Tam akortu ölçüye verip
+`ref[i]/ref[i]` hesaplıyordu; sonuç tanımı gereği ×1,00 ve hiçbir şey
+kanıtlamıyordu. Gerçek karşıt test başka bir sinyal ister: en olası kusur
+("notayı kaldırmak yerine sesini kıstım") üretilip reddettirildi. Eşik
+(×6) gerçek ses (×119) ile kusur (×3,8) arasında duruyor — keyfi değil.
+
+### 2. GÖRSEL: "GÖRSELLER BERBAT" ELEŞTİRİSİNE ÜÇ ÖLÇÜLMÜŞ YANIT
+
+**a) Hücre artık kare değil ÖRGÜ.** Üç desen gerçek dokuma yapıları:
+bezayağı (1×1) · dimi (çapraz rips) · panama (2×2). Üçü gri tonlamada da
+ayrışıyor — renk körlüğünde tek taşıyıcı bu. Desen dokuya pişirildi:
+**çizim 453 → 24**, üçgen 22.594 → 574. (Ara ölçüm 22 idi; bölüm ve
+seçim ekranları eklendikten sonraki son değer 24.)
+
+**b) Çözgü telleri hücrelerin ÜSTÜNDEN geçiyor.** Altta kalınca ızgara
+çizgisi gibi duruyordu ve dolu tahta "renkli kareler" oluyordu. Üstten
+geçince her hücre gerilmiş telin altından geçen bir atkı gibi okunuyor.
+Maliyeti dokuz çizgi.
+
+**c) Arayüz vurgusu İKİ KEZ değişti ve ikisi de ölçüldü.**
+İlk seçim verdigri (#4C8577, ton 165°) idi — gerekçesi doğruydu (hiçbir
+ipliğe ait değil) ama **Mozaik Sudoku'nun vurgusu #2EB4A7, ton 174°:
+yalnız dokuz derece uzakta.** GDD §8 "sudoku'nun soğuk cam dilinden AYRI
+olmalı" diyor ve iki oyun mağazada yan yana duruyor. İkinci seçim erguvan
+(292°) sayıca kusursuzdu — bütün ailelere 87°+ uzak — ama **ekranda LİLA
+okundu**: düğme gradyanı rengi üstten açıyor ve mor, açıldığında "şeker"e
+düşüyor. Üçüncü ve son seçim yaprak boyası (88°): hem ölçüyü hem bakışı
+geçti. *Sayı yeterli değil; referansa BAKMAK gerekiyor.*
+
+### 3. SALON DÜZENİ — KAPILARIN GÖREMEDİĞİ KUSUR
+
+İlk yazımda tezgâh tam ekran arkaya çiziliyor, başlık ve düğmeler onun
+ÜSTÜNE biniyordu: "İlmek" yazısı üç dolu hücrenin üstünde duruyor ve
+okunmuyordu, düğmeler dokumanın yarısını örtüyordu. **Taşma yok, örtüşme
+yok, kontrast ölçümü yazıyı kendi kutusunda ölçüyor** — hiçbir kapı
+görmedi. Gören tek şey referansa bakmaktı. Düzen üç banda bölündü:
+BAŞLIK · DOKUMA ÖRNEĞİ · MENÜ.
+
+### 4. FIGÜR-ZEMİN: ÖNCE ÖLÇÜM BOZUKTU, SONRA KUSUR GERÇEKTİ
+
+Kapı üç parçanın ikisini 3:1 altında ölçtü (1,57 · 1,76) ve renkleri
+açmama sebep oldu. Sonra anlaşıldı ki **o ölçüm bozuktu**: parçalar
+doğrudan bir `HBoxContainer` çocuğuydu ve kapı bir figürü gizleyince
+kardeşleri kayıyordu; ölçülen "zemin" 0,06 çıkıyordu, oysa arka plan
+0,005. Bu, aracın **kayıtlı** kör noktası (sudoku aynı sebeple o kapının
+listesinde değil). Her parça sabit bir yuvaya kondu → zemin 0,005,
+kontrast **4,64 · 5,46 · 7,10**.
+
+⚠ **Karşıt sınama yapıldı:** eski renkler de geçiyor (3,67 · 3,86 · 7,10).
+Yeniler yine de korundu, iki ölçülmüş sebeple: pay 3,67 yerine 4,64 (metin
+standardı 4,5:1'e yakın) ve eski çivit tezgâh ÇERÇEVESİNE karşı 2,95:1
+idi — zeminde geçip kenarda düşen bir renk.
+
+### 5. BÖLÜM KİPİ: "ÇÖZÜLEBİLİR" BİR İDDİA DEĞİL, BİR KANIT
+
+Sekiz tahta elle kuruldu (rastgele tahta problem değil gürültüdür).
+Çözülebilirlik **oyunun kendi modeliyle** aranıyor (`tools/bolum_ara.gd`),
+ayrı bir Python modeliyle değil — iki model bir gün sessizce ayrışırdı.
+
+⚠ **İlk aramada yalnız üst sınır vardı ve sekiz bölüm de "çözülebilir"
+çıktı — ama bölüm 4 beş hamlelik bütçede BİR hamlede bitiyordu.** Damga
+geçmişti, ortada bulmaca yoktu. Zorluk artık bir BANT; bütçe her bölümün
+kendi kanıtından türüyor (kanıt + 1 hamle). Eğri: 1 → 4 → 3 → 4 → 4 → 4 →
+6 → 6 hamle, hedef 1 → 3 hat.
+
+⚠ **İkinci kusur:** bölüm 4'ün 2. sütunu başlangıçta DOLU ve ÜÇ İPLİKLİ
+idi — oyuncunun ilk hamlesi nereye gelirse gelsin o sütun BEDAVA
+temizleniyordu ve hedefin biri hediyeydi. Tahta kurulurken `koy()`
+çağrılmadığı için hiçbir şey uyarmıyordu. Desenler yeniden kuruldu;
+`bolum_test.gd` artık her koşuda hem bedava hattı hem çözülebilirliği
+denetliyor ve **iki karşıt sınama** taşıyor (sıfır bütçe ve ulaşılamaz
+hedef REDDEDİLMELİ).
+
+Bölüm 1 **emülatörde gerçek parmak hareketiyle, tek hamlede çözüldü.**
+
+### 6. CİHAZDA YAKALANAN KUSUR: DÜĞME YAZISI TAŞIYOR
+
+Bölüm seçim düğmesi iki satırlıydı ("BÖLÜM 1\nHEDEF 1 · HAMLE 2").
+Başsız karelerde sorunsuzdu ve `tasma.py` "taşma yok" diyordu — o araç
+Control DİKDÖRTGENLERİNİ ölçer, yazının düğme zemininden taşmasını değil.
+Emülatörde ikinci satır düğmenin yuvarlak kenarından dışarı taştı.
+Düğme tek satıra indi, künye altına ayrı bir etikete taşındı.
+
+### 7. DEPO GENELİNDE BİR KUSUR: BEŞ OYUNUN TEMA İKONU BEYAZ KAREYDİ
+
+`make_icons.py` SVG'yi `qlmanage` (macOS QuickLook) ile basıyor ve
+**QuickLook saydamlığı korumaz, opak BEYAZ zemine basar.** Ölçüldü: beş
+oyunun (`ilmek` · `payanda` · `sudoku-mozaik` · `okey-classic` ·
+`night-hunt`) `icon_adaptive_mono.png` dosyası **%100 beyaz, %0 saydam**.
+Android 13+ tema ikonu tek renk siluet bekler; beyaz kare hiçbir şey
+göstermez. Aynı kusur `icon_adaptive_fg.png`i de vuruyordu — adaptive ön
+plan saydam olmazsa başlatıcı arka plan katmanını tamamen örten bir beyaz
+kare çizer. Hiçbir şey uyarmıyordu: dosya üretiliyor, çıkış kodu 0,
+ekranda "7 ikon üretildi".
+
+ImageMagick doğrudan çözüm değil: alfayı koruyor ama **`linearGradient`
+desteklemiyor** (iç kare düz siyah çıkıyor, yan yana ölçüldü). Çözüm iki
+zemin + analitik alfa: aynı SVG bir kez siyah bir kez beyaz zemine
+basılıyor, alfa karışım denkleminden birebir çıkarılıyor
+(`a = 1 − (P_beyaz − P_siyah)`, `C = P_siyah / a`). Kenar yumuşatması
+dâhil doğru. Beş oyun da onarıldı: saydamlık %90-93.
+
+⚠ **ÜSTÜNE YAZMA KAZASI VE KALICI KORUMA.** `make_icons.py`
+(`--only` vermeden) koşturulduğunda **altı oyunun** (aurora-2048 ·
+card-royale · dört bibo) zengin ikonlarının üstüne düz SVG amblemler
+yazdı. Hiçbir şey uyarmadı. `git` indeksiyle piksel karşılaştırması
+yapılınca görüldü (%100 fark) ve geri alındı. Araç artık kendi yazdığı
+klasöre bir damga bırakıyor; damgası olmayan klasöre YAZMIYOR ve
+atladığını ekrana basıyor (`--zorla` bilerek geçmek için).
+
+### 8. ARAÇLARA EKLENEN KALICI DÜZELTMELER
+
+| araç | ne değişti |
+|---|---|
+| `his.py` | `_ses.<herhangi>(` deseni — **altıncı kez** aynı sarmalayıcı körlüğü; artık tek tek desen eklemeye gerek yok |
+| `figureground.py` | `QA_EKRAN` geçirmeyi öğrendi — sahnesi KODLA kurulan oyunlar (`QA_SCENE` bir `.tscn` arar) |
+| `anahtar.py` | `İlmek`/`İLMEK` marka listesinde — karşılaştırma büyük/küçük harfe DUYARLI |
+| `make_icons.py` | iki zeminli alfa · mono'da her `fill="#..."` beyaza · üstüne yazma koruması |
+| `visual.py` | ilmek 11 sahne |
+| `magaza_kare.py` | ilmek tarifi — **tamamen bayrak yolu, hiç koordinat yok** |
+| `muzik.py` | `ilmek/salon` (hicaz) · `ilmek/oyun` (nihavend, vurmalısız) · `ilmek/bitis` (aeolian) |
+
+### 9. İKİ TUZAK KAYDA GEÇTİ
+
+**a) `_init()` değil `_initialize()`.** SceneTree betiği `_init()` ile
+yazıldığında otomatik yüklemeler (`Loc`, `SaveBus`) HENÜZ KAYITLI DEĞİL;
+onlara başvuran her betik "Identifier not found: Loc" ile DERLENEMEZ.
+Hata testte değil, testin YÜKLEDİĞİ dosyada patlıyor — mesaj yanıltıcı.
+İlmek'in üç testi `_init()` ile yazılmıştı ve geçiyordu; dil düğmesi
+eklenince üçü birden ilgisiz görünen bir derleme hatasıyla düştü.
+
+**b) SceneTree betiği otomatik yükleme KİMLİĞİNİ de yazamaz.**
+`_initialize()` kullanmak yetmiyor: betik YÜKLENİRKEN derleniyor ve
+derleme `_initialize()`den önce oluyor. `main.gd` aynı kimliği sorunsuz
+kullanıyor çünkü O, çalışma anında (otomatik yüklemeler kayıtlıyken)
+derleniyor. Çözüm: düğümü yoldan al (`/root/Loc`), kimliği hiç yazma.
+
+### SIRADA
+
+- `release_gate.py` tüm oyunlarla (çok sayıda düzeltmeden beri koşmadı).
+- Yayın AAB'si sahibin keystore'unu bekliyor (parola BU DEPOYA YAZILMAZ).
+- Gizlilik politikası barındırma adresi hâlâ açık.
+
+---
+
+## §0z-be — İLMEK ADVERSARYAL İNCELEME: ON SEKİZ BULGU, ÜÇÜ ÖLÜMCÜL (2026-11-20)
+
+§0z-bd "üretim tamamlandı" diyordu ve bütün kapılar yeşildi. Kodu DÖRT
+AYRI MERCEKLE (sessiz yol · ölçüm geçerliliği · oyuncu · model-kapı
+tutarlılığı) inceletip her bulguyu ÇÜRÜTMEYE çalışan ayrı bir tura
+soktum. On sekiz ham bulgu çıktı; üçü oyunu bozuyordu ve **hiçbirini
+hiçbir kapı görmüyordu.**
+
+### 1. ⚠ SÜRÜKLENEN PARÇA YANLIŞ YERE DÜŞÜYORDU
+
+`_birak()` ilk işi olarak `_suruklenen = -1` yapıyor, SONRA
+`_hedef_hucre()` çağırıyordu; o işlev de `_parcalar[_suruklenen]`
+okuyordu. **GDScript'te `dizi[-1]` hata vermez, SON ÖGEYİ döndürür**
+(ölçüldü). Yani bırakma anında parçanın sınır kutusu ÜÇÜNCÜ YUVADAN
+alınıyor, ortalama payı yanlış hesaplanıyordu.
+
+Sonuç: **ön izleme bir yeri gösteriyor, parça başka yere düşüyor.** Fark
+yalnız sürüklenen parça ile üçüncü yuvanın ölçüsü FARKLIYSA ortaya
+çıkıyor — bu yüzden cihaz denememde kaçtı (iki parçanın payı tesadüfen
+aynı çıkmıştı). Ne hata basıyordu ne kapı kırmızıya dönüyordu.
+
+Eski `surukle_test.gd` yalnız "tahta DEĞİŞTİ mi" diye soruyordu; doğru
+soru "NEREYE düştü". Yeni test hücreleri tek tek denetliyor ve karşıt
+sınamada kusur geri konunca **üç iddia birden** kırmızıya döndü.
+
+### 2. ⚠ ÖDÜL CÜMLESİ OYUNCUYA HİÇ GÖRÜNMÜYORDU
+
+`_temizlik_oldu` ipucu satırına "%d sıra dokundu" yazıyor, `_birak` dokuz
+satır sonra AYNI KAREDE `_ipucu_tazele()` çağırıp koşulsuz üzerine
+yazıyordu. Beş dile çevrilmiş bir dize hiç ekrana çıkmıyordu.
+
+⚠ **VE `his.py` BU OLAYI 5 KANAL SAYIYORDU** — "yazı" dâhil, "TEMİZ".
+Statik analiz gövdedeki atamayı görür, sonraki EZİCİYİ görmez. Yani kapı
+ölü bir kanalı canlı sayıyordu. Araca kalıcı künye kondu:
+*BAĞLANMIŞ KANAL ≠ ULAŞAN KANAL.* Kapının göremediği şeyi test görüyor:
+`ekranlar_test.gd` artık gerçek bir temizlik yaptırıp METNİ OKUYOR.
+
+### 3. ⚠ DİL SEÇİMİ HER AÇILIŞTA ATILIYORDU
+
+Otomatik yükleme sırası `SaveBus` → `Loc` → ana sahne. `Loc._ready()`
+kayıtlı dili okumaya çalıştığında `SaveBus.configure()` HENÜZ
+ÇAĞRILMAMIŞ oluyor (tek çağrı yeri `main.gd::_ready`) ve `_state` boş;
+okuma boş dize dönüp sistem diline düşüyordu. Oyuncunun seçtiği dil her
+açılışta siliniyordu.
+
+`olu_anahtar.py` bunu GÖREMEZ: anahtar hem yazılıyor hem okunuyor, yanlış
+olan **OKUMA ANI**. Aynı kusur night-hunt'ta ölçülüp çözülmüştü; ilmek o
+deseni almamıştı — desen taraması kod kopyalamaz, KARAR kopyalamalı.
+
+### 4. KAPILARIN KENDİ KÖR NOKTALARI — ÜÇÜ DÜZELTİLDİ
+
+| kapı | neydi | şimdi |
+|---|---|---|
+| `i18n.py` | hedef listesinde ilmek ve payanda YOKTU → oyunu hiç açmadan **"PASS"** basıyordu (bu oturumda birkaç kez "geçti" diye okundu, ölçülen HİÇBİR ŞEYDİ) | ikisi de listede; ilmek dört dilde 8 etiket, 0 sızıntı |
+| `i18n.py` | marka adı "İlmek" sızıntı sayılıyordu | `MARKA` muafiyeti (`anahtar.py`nin karşılığı), TAM eşleşme |
+| `his.py` | ezilen kanalı canlı sayıyor | sınır künyeye yazıldı, test devreye girdi |
+
+### 5. OYUNCU DENEYİMİ: ÜÇ DÜZELTME DAHA
+
+- **"EN İYİ" yalan söylüyordu.** Üst şerit `max(kayıtlı, anlık)`
+  gösteriyordu ama `en_iyi` yalnız tahta TIKANINCA yazılıyordu: oyuncu
+  rekorunu ekranda görüyor, duraklattan ÇIK deyince kaybediyordu. Rekor
+  artık GEÇİLDİĞİ ANDA yazılıyor; ekrandaki sayı her zaman kayıtlı olan.
+- **İkinci parmak sürüklemeyi bozuyordu.** `_input` dokunuş indisini
+  süzmüyordu; ekranın başka yerine değen bir parmağın BIRAKMASI parçayı
+  oraya düşürüyordu. Sürüklemeyi başlatan parmak artık izleniyor.
+- **Dil değişince arkadaki ekran eski dilde kalıyordu** (etiketlere zaten
+  çevrilmiş dize yazıldığı için Godot'nun otomatik yeniden çevirisi
+  devreye girmiyor). Artık ekran da tazeleniyor, perde üstüne açılıyor.
+- **Bölümde tıkanma "HAMLE BİTTİ" diyordu** — hamlesi kalan oyuncuya
+  yanlış sebep. Artık "TIKANDI" ve altında açıklaması.
+- **Altı tween `set_trans` çağırmıyordu** → sessizce doğrusal
+  (`umuty-dogrusal-hareket`, depoda 34 kez ödenmiş kusur). 6/6 düzeltildi.
+
+### 6. TESTLERİN KENDİSİNDE ÜÇ KUSUR
+
+- `bolum_akis_test.gd` **bütçe sayacını ve bitiş kararını kendi kodunda
+  tekrarlıyordu**; `main.gd::_birak`ın BOLUM dalı hiçbir testte
+  koşmuyordu. Artık gerçek bırakma yolu sürülüyor.
+- "Son hamlede kazanma kaybetmeye üstün gelir" **totolojiydi**: test kendi
+  atadığı değeri kendisine karşılaştırıyordu. Artık aynı yol hedef
+  dolmayınca "HAMLE BİTTİ", dolunca "TAMAMLANDI" veriyor — iki yönlü.
+- `bolum_test.gd` kanıt damgası **tek yönlüydü** (`n <= kanit`): yalnız
+  ZORLAŞMAYI yakalıyordu, oysa `bolumler.gd`nin anlattığı tarihsel kusur
+  TRIVIALLEŞMEydi. Artık `n == kanit` ve bütçe = kanıt + 1 denetleniyor.
+  Sıfır-bütçe karşıt sınaması da boş koşuyordu (döngü gövdesine hiç
+  girmiyordu); yerine "kanıttan bir kısa bütçe" kondu — arama gerçekten
+  koşup tükeniyor.
+- `model_kaniti.gd`de "dolu hücreye koymak −1 döndürüyor" iddiası araya
+  giren `_yenile()` yüzünden RASTGELE parçayı ölçüyordu. Teklif açıkça
+  yeniden kuruluyor; üstüne karşıt sinama eklendi (aynı parça BOŞ hücreye
+  konabiliyor olmalı, yoksa −1'in sebebi başka olurdu).
+
+### 7. PAKETE SIZAN ÜRETİM ARAÇLARI
+
+`tools/*` hiçbir oyunun `exclude_filter`ında yoktu. Ölçüldü: **üç oyunun
+APK'sı derlenmiş GDScript bytecode'u yayınlıyordu** —
+`assets/tools/bolum_ara.gdc` (ilmek), `icon_render.gdc` (night-hunt),
+`paket.gdc` (sudoku-mozaik). 11 oyunun 33 `exclude_filter` satırına
+`_qa_*,tools/*` eklendi.
+
+⚠ `_qa_*` ayrı bir sınıf: QA hattı ölçüm betiklerini geçici olarak proje
+KÖKÜNE kopyalıyor; bir QA koşusu yayın aktarımıyla çakışırsa o betik
+pakete giriyor (bir aktarımda `assets/_qa_shoot.gdc` gerçekten çıktı).
+
+**İKİ YÖNLÜ KANIT ÜRETİLDİ.** Aynı projede, aynı dosyayla, tek fark
+süzgeç:
+
+| koşu | `unzip -l … \| grep _qa_sahte` |
+|---|---|
+| Android Debug ön ayarından `_qa_*,` **çıkarılmış** | `assets/_qa_sahte.gd.remap` · `assets/_qa_sahte.gdc` → **VAR** |
+| ön ayar **geri konmuş** | 0 sonuç → **YOK** |
+
+Yani "0 sonuç" süzgeçten geliyor, dosyanın hiç dahil edilmemesinden
+değil. Sızıntının iki girdisi olduğu da ölçüldü (`.gd.remap` + `.gdc`);
+süzgeç ikisini de kesiyor.
+
+⚠ **SINIR — ÖLÇÜLMEDİ, KAYNAK OKUMASINA DAYALI ÇIKARIM.** Godot dışlama
+süzgecini `res://`'e göreli yola uyguluyor; `_qa_*` deseni proje
+KÖKÜNDEKİ dosyaları yakalar, `scripts/_qa_foo.gd` gibi bir alt dizin
+kalıntısını yakalamayabilir. Bugün gerçek sızıntı yolu kapalı çünkü QA
+hattı betikleri HER ZAMAN proje köküne kopyalıyor (üç canlı kalıntının
+üçü de kök düzeyinde). Deseni `*_qa_*`a genişletmek akla geliyor ama
+YAPILMADI: ölçülmemiş bir çıkarıma dayanarak süzgeç genişletmek, adında
+"_qa_" geçen gerçek bir içeriği sessizce dışlama riskini getirir. QA
+hattı bir gün betiği alt dizine kopyalamaya başlarsa bu not uyarıdır.
+
+### 8. İNCELEMENİN DOĞRULADIĞI ŞEY: MODEL ↔ KAPI AYRIŞMASI YOK
+
+`kural.gd` ile `denge_bp.py`nin "E3 / mekik_secim" kısıtı beş noktada
+satır satır karşılaştırıldı: parça listesi (19 parça, fark 0), temizlik
+koşulu, teklif yenileme (RNG çağrı SIRASI ve SAYISI dâhil), puanlama,
+sabitler. **Ayrışma yok.** `Array.shuffle()` hiç kullanılmıyor (Günlük
+kipi bozardı). Yani oyunun özgünlük iddiası hâlâ ölçüme dayanıyor.
+
+### 9. DÜZELTMENİN KENDİSİ BİR KUSUR DOĞURDU — VE O DA YAKALANDI
+
+Rekoru "geçildiği anda yaz" yapınca bitişteki kutlama koşulu
+(`puan >= en_iyi`) **beraberliği de rekor saymaya** başladı: oyuncu eski
+rekorunu tam tutturunca "YENİ REKOR" görecekti. Bir düzeltme, komşu bir
+satırın varsayımını sessizce geçersiz kılmıştı. `_rekor_kirildi` bayrağı
+kondu ve `ekranlar_test.gd` beraberliği ayrıca sınıyor.
+
+Aynı turda iki künye bayatladı ve ikisi de düzeltildi — kodun yanındaki
+yorum eski kararı anlatıyordu. Bu depoda **bayat künye yanlış sabitten
+beterdir**: sabit ölçülerek yakalanır, künye bir sonraki okuyanı yanlış
+yöne gönderir (`umuty-olculmus-karari-bozma`).
+
+### 10. YAN OTURUMLARDA KAPANAN İKİ İŞ
+
+- **payanda'nın oyun içi gizlilik metni** eklendi (KVKK md. 10 veri
+  sorumlusunun kimliği). `magaza.py` artık on bir oyunda **0 eksik ·
+  0 uyarı** veriyor; önceden payanda o kapının listesinde bile yoktu.
+- **README** on bir oyunu doğru listeliyor; "four original mobile games"
+  ve var olmayan `Parkour Fail Simulator` alt sistemleri gitti.
+
+### 11. SİSTEMİK BULGU: ELLE TUTULAN KAPSAM SÖZLÜĞÜ
+
+Bu oturumda **beş ayrı araçta** aynı körlük çıktı. Hepsinin kapsamı bir
+Python sözlüğünde elle tutuluyor ve listeye eklenmeyen oyun hakkında araç
+**hiçbir şey söylemiyor** — çıktıda da bunu belirten bir satır yok. Yani
+"ölçülmedi" ile "temiz" aynı sessizliği üretiyor.
+
+| araç | eksik olan | sonuç |
+|---|---|---|
+| `i18n.py` | ilmek · payanda | oyunu hiç açmadan **"PASS"**; bu oturumda birkaç kez "geçti" diye okundu |
+| `tasma.py` | ilmek · payanda | çıplak koşu ikisini de atlıyordu; üstelik `--only` bayrağı SESSİZCE yok sayılıyordu |
+| `magaza.py` | ilmek · payanda | payanda "yayına hazır" sayılıyordu, oyun içi gizlilik metni hiç denetlenmemişti |
+| `figureground.py` | ilmek | eklendikten sonra ayrıca `QA_EKRAN` desteği gerekti |
+| `release_gate.py` | ilmek | yayın kapısı oyunu hiç görmüyordu |
+
+Beşi de düzeltildi. **Kalıcı çare bu listeleri `games/` dizininden
+türetmek olurdu**, ama her araç farklı ön koşul istiyor (bibo'lar CSV
+çevirisi kullanıyor, card-royale 25 sahne listeliyor, sudoku
+figür-zemin kapısından KASITLA muaf). Otomatik türetme o kararları
+siler. Bu yüzden listeler elle kaldı ve her birine aynı künye kondu:
+**yeni oyun ekleyen BURAYA da eklemeli.**
+
+✅ **O ARAÇ YAZILDI: `tools/qa/kapsam.py`.** `games/` altındaki gerçek
+Godot projelerini (`project.godot` olanları) bulup her kapsam sözlüğüyle
+karşılaştırıyor; **düzeltmiyor, yalnız söylüyor.**
+
+İki şey ayırt ediyor ve bu ayrım kapının işe yaramasının koşulu:
+**KAPSAM** listesi (`OYUNLAR` · `TARGETS` · `GAMES` · `PAKET`) tam olmalı;
+**AYAR** tablosu (`SETTLE` · `EKRAN` · `KAYIT` · `KIMLIKLER`) tanımı gereği
+kısmi ve raporlanmıyor. İlk sürüm ikisini birden tarıyordu ve **129 bulgu**
+verdi — neredeyse hepsi yanlış alarm. Ayrım + önek eşleşmesi
+(`"ilmek/salon"` artık `ilmek`i kapsıyor) sonrası 48'e, 3B araçlarının
+gerekçeleri yazılınca **27'ye** indi: on araçta dört oyun gerçekten
+görünmüyor.
+
+Araç kendini de sınıyor (`--kendini-sina`): eksik listeyi YAKALADIĞINI,
+tam listeyi rahat bıraktığını ve ilgisiz bir sözlüğü raporlamadığını üç
+denetimle gösteriyor — iki yönlü kanıt olmadan "TEMİZ" bir şey söylemez.
+
+Gerekçesi olan eksik `GEREKCELI` tablosuna SEBEBİYLE yazılıyor ve bir daha
+uyarmıyor; sebep yazılamıyorsa eksik gerçektir.
+
+### 12. ÖLÇÜLMEYEN EKRAN: KÜNYE PERDESİ
+
+Doğrulama turunda çıktı: İlmek'in künye perdesini **dört kapıdan yalnız
+`visual.py` görüyor.** `tasma.py` · `ortusme.py` · `i18n.py` üçü de
+YALNIZ ana sahneyi açıyor; perdeler kodla kurulduğu için ancak bir QA
+kancasıyla var oluyorlar. Yani "✓ taşma yok (beş dil)" raporu o perdedeki
+16 satırlık beş dilli gizlilik metnini KAPSAMIYORDU.
+
+Bugün taşma yok — elle piksel ölçümüyle doğrulandı (panel 697×480, dört
+kenardan da uzak; en uzun satır İspanyolca 79 karakter, sarıyor). Ama
+punto ya da çeviri uzarsa hiçbir kapı uyarmazdı. `tasma.py`ye
+`figureground.py`nin `QA_EKRAN` deseni taşınıyor.
+
+### 13. CİHAZ DOĞRULAMASI — ÜÇ DÜZELTME DE GERÇEK PARMAKLA SINANDI
+
+⚠ **ÖNCE ENGEL:** emülatör süreci bir gündür `UE` durumunda kilitliydi
+(kesintisiz çekirdek beklemesi, RSS 13 MB, `adb devices` → `offline`,
+`SIGKILL` bile düşmüyor). Takılı ikili HARİCİ DİSKTEYDİ
+(`/Volumes/ZA/.umuty-qa/android-sdk/emulator`). Süreç ÖLDÜRÜLMEDİ —
+sahibinin makinesinde ve alt ajanın `kill -9` denemesi izin katmanınca
+reddedilmişti; onun yerine öldürmek izin aşımı olurdu.
+
+Çözüm takılı süreci hiç ellemeden: **ikinci bir AVD** (`Umuty_QA2`,
+önyükleme diskindeki SDK ile, port 5556). Takılı emülatör kilidi yalnız
+kendi AVD'sinde tutuyor. ⚠ Yeni AVD varsayılan profille **320×640**
+geliyor — oyunu sınamak için işe yaramaz; `adb shell wm size 1080x2400`
++ `wm density 440` ile gerçek telefon ölçüsüne çekildi.
+
+**ÖLÇÜLENLER (hepsi gerçek dokunuşla, emulator-5556):**
+
+| sınama | sonuç |
+|---|---|
+| parça ön izlemenin gösterdiği hücrelere mi düşüyor | **EVET** — kırmızı S parçası 3.–4. satır, 2.–4. sütun; bırakma karesi ön izleme karesiyle BİREBİR aynı hücreler |
+| bölüm bütçesi ürün kodundan mı eksiliyor | **EVET** — "MOVES 2" → "MOVES 1" |
+| dil değişince arkadaki ekran dönüyor mu | **EVET** — HUD "PUNKTE · BESTE · ZIEL · ZÜGE", ipucu satırı Almanca |
+| dil seçimi yeniden açılışta korunuyor mu | **EVET** — `force-stop` sonrası Almanca açıldı |
+| bölüm kazanma akışı | **"GESCHAFFT · LEVEL 1 · 1 / 1 Reihen"**, tek hamlede |
+| ikon başlatıcıda okunuyor mu | **EVET** — dokuma düğümü küçük boyutta ayrışıyor |
+
+⚠ Parça seçimi KASITLI: kırmızı S parçasının sınır kutusu (2×2) üçüncü
+yuvadaki mavi I3'ten (3×1) FARKLI. Eski kusur `_parcalar[-1]` okuduğu
+için tam o farkta ortaya çıkıyordu; aynı ölçüdeki bir parçayla sınasaydım
+kusur yine kaçardı (ilk cihaz denememde tam olarak bu oldu).
+
+Gözlenemeyen tek madde: "%d sıra dokundu" ödül metni — kazanma perdesi
+hemen açıldığı için kare yakalanamadı. O madde başsız testte iki yönlü
+kanıtlı (`ekranlar_test.gd`; kusur geri konunca satır kural cümlesine
+dönüyor).
+
+### 14. TEK TAKILI EMÜLATÖR BÜTÜN CİHAZ HATTINI KİLİTLİYOR
+
+Doğrulama sırasında çıktı ve **araç kusuru olarak kaldı**: `adb`, listede
+birden çok cihaz varsa hedef belirtilmeden çalışmayı reddediyor — biri
+`offline` OLSA BİLE.
+
+```
+$ adb devices
+emulator-5554   offline     ← bir gündür UE durumunda kilitli ÖLÜ süreç
+emulator-5556   device      ← çalışan emülatör
+$ adb shell getprop ro.product.model
+adb: more than one device/emulator
+```
+
+Yani tek bir takılı emülatör `oyna.py` ve `magaza_kare.py`yi tamamen
+kullanılamaz hâle getiriyordu; üstelik hata mesajı yanıltıcı ("birden çok
+cihaz" diyor, oysa KULLANILABİLİR olan tek).
+
+Çözüm: `tools/qa/cihaz.py` — `adb devices` çıktısından durumu `device`
+olanları süzüyor; tam bir tane varsa onu hedefliyor, hiç yoksa ya da
+birden çoksa GÜRÜLTÜLÜ hata veriyor. `ANDROID_SERIAL` verilmişse ona
+karışmıyor. İki araçtaki yedi çağrı yeri `-s <seri>` ile hedefli.
+
+⚠ **SESSİZCE İLK CİHAZI SEÇMİYOR.** İki cihaz da çevrimiçiyse hangisinde
+ölçüm yapılacağı bir KARAR'dır ve araç onu kullanıcıya bırakır — yanlış
+cihazda alınan bir mağaza karesi, alınmamış kareden beterdir.
+
+Kanıt iki yönlü: `adb shell` hedefsiz hâlâ "more than one device" diyor,
+`oyna.py` aynı anda kare alıyor.
+
+### DERS
+
+Sekiz kapı yeşil, 231 test geçiyor, oyun cihazda oynanıyordu — ve üç
+ölümcül kusur duruyordu. Kapılar **kendi sordukları soruya** doğru cevap
+veriyordu; sorulmayan soru "bu kanal oyuncuya ULAŞIYOR mu", "parça
+ÖNİZLEMENİN gösterdiği yere mi düşüyor", "bu ayar AÇILIŞTA korunuyor mu"
+idi. Adversaryal inceleme bu soruları sordurdu.
+
+---
+
+## §0z-bf — PAYANDA HUD'U ÖLÇÜLEBİLİR HÂLE GETİRİLDİ (2026-11-20)
+
+`tools/qa/kapsam.py` (bu oturumda yazılan kapsam ölçeri) son gerekçesiz
+eksiği gösterdi: **payanda figür-zemin kapısının listesinde yoktu.**
+
+Sebep ölçülerek bulundu: `payanda::qa_figure_nodes()` üç HUD etiketi
+döndürüyordu (KAT · ALAN · DENGE) ve üçü de doğrudan bir
+`HBoxContainer`ın çocuğuydu. Kapı bir figürü `visible = false` yapıp
+sahneyi yeniden çizerek ölçüyor; kapsayıcı çocuğu gizlenince
+**kardeşleri yeniden yerleşiyor** ve ölçülen fark artık o figürün maskesi
+değil, bütün satırın kaymasının izi oluyor.
+
+⚠ **BU SINIF KUSURU BU OTURUMDA İLMEK'TE ÖLÇMÜŞTÜM.** Tepsi parçaları
+doğrudan kapsayıcı çocuğuyken kapı "zemin parlaklığı 0,06" diyordu —
+gerçek arka plan 0,005 — ve üç figürün ikisini 3:1 eşiğinin ALTINDA
+gösteriyordu. Sabit yuvalardan sonra zemin 0,005'e, kontrastlar
+4,64 · 5,46 · 7,10'a çıktı. **Sorun figürlerde değil DÜZENDEYDİ.**
+
+Payanda'ya aynı desen uygulandı:
+
+- Her HUD etiketi bir `Control` yuvasının içine alındı (`_etiket_yuvasi`).
+- ⚠ Yuva genişliği SABİT SAYI DEĞİL, metinden türüyor: "KAT 7" ile
+  "DENGE 100%" aynı kutuya sığmaz ve beş dilin çevirileri Türkçeden uzun.
+  `_tazele()` her metin değişiminde yuvayı tazeliyor.
+- ⚠ Yuva YALNIZ BÜYÜYOR. Küçültmek, sayı kısalınca ("KAT 10" → "KAT 9")
+  satırın yeniden yerleşmesi demek; HUD oyun sırasında zıplamaz ve ölçüm
+  de kaymaz.
+- `figureground.py` listesine `payanda` eklendi, `EKRAN` sözlüğüne
+  `"payanda": "kule"` kondu (ölçüm boş tahtada değil, KURULMUŞ kulede
+  yapılmalı).
+- `kapsam.py` gerekçesi kaldırıldı — artık geçerli değil.
+
+`kapsam.py` → **TEMİZ**: on bir oyunun hepsi her kapsam sözlüğünde ya var
+ya da sebebi yazılı.
+
+### Ölçüm açılınca ÇIKAN GERÇEK KUSUR
+
+Kapı payanda'yı ölçebilir hâle gelir gelmez bir kusur buldu: üç HUD fişi
+**2,48 · 2,52 · 2,63 : 1** — üçü de 3:1 eşiğinin ALTINDA.
+
+⚠ Ölçülen şey YAZI DEĞİL FİŞ. Yazı rengi #E6EEFF (L=0,86) yani parlak;
+kapının gördüğü, etiketin arkasındaki koyu `StyleBoxFlat` ve o fiş gece
+şehrinden ayrışmıyordu. Metin okunuyordu, HUD'un kendisi zemine
+gömülüyordu. Kodun kendi künyesi zaten "%8 → %22" diye bir düzeltmeyi
+anlatıyordu — ama o değer **hiç ölçülmemişti**, çünkü payanda kapının
+listesinde yoktu.
+
+Fiş arkalığı %22 → **%34**. Sonuç:
+
+| ölçüt | önce | sonra | eşik |
+|---|---:|---:|---:|
+| fiş ↔ gece zemini (grafik öge) | 2,48:1 | **3,43:1** | 3:1 |
+| yazı ↔ fiş (metin) | — | **5,42:1** | 4,5:1 |
+
+İki ölçüt AYRI ve her biri kendi seviyesinde karşılanıyor. Fişi daha çok
+açmak iki şeyi birden bozardı: yazı↔fiş kontrastını DÜŞÜRÜR ve gece
+amberi kimliğinden çalar. 0,34 iki eşiği de geçen EN KÜÇÜK değer.
+
+⚠ **TAHMİNİM FAZLA İYİMSERDİ, KAYDA GEÇSİN.** Fiş parlaklığından
+türettiğim model 0,34 için 4,4:1 öngörüyordu; ölçülen 3,43. Model, parlak
+yazının kutudaki payının fiş parlaklığıyla ölçeklendiğini varsayıyordu —
+ölçeklenmiyor. *Hesap yön verir, kararı ÖLÇÜM verir.*
+
+Doğrulama: `run_tests --only payanda` 2/2 · `figureground payanda` TEMİZ ·
+görsel taban iki sahnede değişti (`hedef` · `gunluk`), fark karesine
+BAKILDI — değişen yalnız dört HUD fişi, başka hiçbir piksel değil;
+yenilendi.
+
+---
+
+## §0z-bg — PERDE EKRANLARI ARTIK BEŞ DİLDE ÖLÇÜLÜYOR (2026-11-20)
+
+`tasma.py` (beş dilde metin taşması kapısı) yalnız ANA SAHNEYİ açıyordu.
+Oyunların ayarlar · künye · duraklat · bitiş perdeleri `.tscn` değil,
+KODLA kuruluyor: menüde o düğümler ağaçta hiç yok. Somut boşluk —
+İlmek'in künye perdesinde beş dilli **16 satırlık** gizlilik metni var ve
+"✓ taşma yok (beş dil)" raporu onu **kapsamıyordu**. Punto ya da çeviri
+uzasa hiçbir kapı uyarmazdı.
+
+Desen uydurulmadı: `figureground.py`nin bir gün önce kurduğu `QA_EKRAN`
+yolu kullanıldı (`shoot.gd` ve `capture.py` de aynı değişkeni okuyor).
+
+⚠ **AMA LİSTE ELLE TUTULMADI — VE BU ÖNEMLİ.** İlk tasarım
+`EKRANLAR = {"ilmek": [...]}` biçiminde bir sözlüktü; o hâliyle kusur
+yalnız BİR oyunda kapanacak, kalan on oyunun perdeleri yine ölçülmeyecekti
+(payanda künyesine bu oturumda yedi satırlık gizlilik metni eklendi ve
+araç yine "taşma yok" diyecekti). Bu depoda kapsam sözlükleri defalarca
+aynı şekilde eskidi — `tools/qa/kapsam.py` künyesinde beş örneği var.
+
+Artık ekran listesi oyunun **KENDİ `qa_ekran()` kancasından** türüyor
+(`tools/qa/ekranlar.py`): yeni ekran eklendiğinde kapı kendiliğinden
+büyür, kimsenin bir sözlüğe satır eklemesi gerekmez.
+
+| oyun | türetilen ekran |
+|---|---:|
+| ilmek | 11 |
+| payanda | 10 |
+| sudoku-mozaik | 4 |
+| aurora-2048 · card-royale · okey-classic · night-hunt | 2-3 |
+
+### İKİ YÖNLÜ KANIT
+
+**TEMİZ tarafı:** İlmek'te **12 ekran koşusu × beş dil**, 0 bulgu.
+Künye perdesi dâhil.
+
+**RET tarafı:** Almanca `"KAPAT"` karşılığı geçici olarak 52 karaktere
+uzatıldı. Kapı, tam olarak o düğmenin göründüğü **iki ekranda** taşmayı
+yakaladı ve ölçüyü yazdı:
+
+```
+✗ ayarlar: de[ayarlar] · @PanelContainer@22 EKRANDAN TAŞIYOR: 1376x892 > 1080x1920
+✗ kunye:   de[kunye]   · @PanelContainer@24 EKRANDAN TAŞIYOR: 1376x908 > 1080x1920
+```
+
+Dize geri alındı (doğrulandı: `"KAPAT": "SCHLIESSEN"`).
+
+### YAN BULGU — GÖRSEL TABANDA İKİ EKRAN EKSİKTİ
+
+`ekranlar.py` oyunun kancasını `visual.py` hedef listesiyle karşılaştırdı:
+**payanda'nın `kule_tam` ve `oyun` ekranlarının görsel tabanı yoktu.** O
+iki çizim yolunda bir gerileme olsa hiçbir kapı görmezdi. Listeye eklendi.
+(İlmek 11/11, sudoku · aurora · okey · night-hunt tam.)
+
+---
+
+## §0z-bh — TANIMSIZ ROL: DİZGEYLE ÇAĞRILAN, SESSİZCE YEDEĞE DÜŞEN ARAMA (2026-11-21)
+
+Payanda'nın tipografi künyesini düzeltmek için açılan dosya, bir kusur
+SINIFINI ortaya çıkardı. Sınıfın tek cümlesi:
+
+> **Bir aramayı DİZGEYLE yaparsanız, yanlış dizge hata vermez — yedeğe düşer.**
+
+Derleyici görmez, test görmez, `push_warning` yalnız düzenleyici günlüğüne
+yazar ve başsız QA koşusunda kimse bakmaz.
+
+### BULUNAN ÜÇ ÖRNEK
+
+| yer | çağrı | olması gereken | OLAN |
+|---|---|---|---|
+| `payanda/main.gd:462` | `UiKit.punto("heading")` | `panel_title` 46 | **gövde 30** |
+| `payanda/main.gd:708` | `UiKit.punto("heading")` | `value` 42 | **gövde 30** |
+| `card-royale/hub.gd:1047` | `UiKit.renk("perde", …)` | koyu, yarı saydam perde | **TAM EKRAN MOR** |
+
+`heading` diye bir tipografi rolü, `perde` diye bir palet rolü YOK.
+`Tipografi.al()` tanımsız rolde gövdeye düşüyor; `Palet.al()` ise
+`Color.MAGENTA` döndürüyor — üstelik tam donuk (alfa 1,0), oysa istenen 0,9'du.
+
+⚠ `UiKit.renk(rol, yedek)` çağrısındaki **yedek argümanı bu yolda hiç
+kullanılmıyor**: o yalnız palet HİÇ yüklenmemişken devreye giriyor ve
+`hub.gd:250` paleti yüklüyor. Yani "yedeğim var" diye yazılan satır,
+yedeğine hiç ulaşmıyordu.
+
+### GÖZLE DOĞRULAMA — SAYI YETMEZ
+
+`payanda__main__bitis.png` tabanına bakıldı: "DEVRİLDİ" başlığı altındaki
+cümlelerden ayırt edilemiyordu. Düzeltmeden sonraki karede başlık BAŞLIK
+gibi okunuyor.
+
+Kumar uyarısı perdesinin tabanı ise **hiç yoktu** — bu yüzden mor duvar
+aylarca görülmedi. İlk kare bu oturumda çekildi ve ekranda iki kusur daha
+çıktı (aşağıda).
+
+### KAPI: `tools/qa/rol.py` (yeni)
+
+İki rol ailesini birden denetler — punto merdiveni ve palet rolleri.
+Rol kümesi **elle tutulmuyor**: her oyunun kendi `Tipografi.ROLLER`
+dizisinden ve `assets/palet.tres` → `roller` sözlüğünden okunuyor.
+Kaynağı bulunamayan oyun "temiz" değil **ÖLÇÜLEMEDİ** der.
+
+Sonuç: on bir oyun · 0 tanımsız rol çağrısı (düzeltmeden önce 3).
+
+**Öz sınav altı denetim, iki yönlü** (`--kendini-sina`) — ve sınav kendi
+aracımda GERÇEK bir kusur yakaladı: rol kümesi boş olan bir oyunda `tara()`
+her çağrıyı "tanımsız" sayıyordu, yani kapı ölçemediği yerde sahte kırmızı
+üretiyordu (`umuty-dejenere-model-kapisi`). Düzeltildi: aile ölçülemiyorsa
+ATLANIR, eksiklik ÖLÇÜLEMEDİ diye bildirilir.
+
+İki bilinçli sınır raporda görünür:
+* `Palet.al("zemin")` gibi **niteliksiz** `al()` çağrıları sayılmaz — bu ad
+  palette de yaşıyor ve niteliksiz desen 11 sahte bulgu üretiyordu.
+* Rol bir **değişkenle** geçiyorsa statik denetlenemez; atlanır ve kaç tane
+  atlandığı satır sonunda yazar.
+
+### KUMAR UYARISI — ÜÇ KUSUR BİRDEN
+
+Kanca eklenip ilk kare çekilince (`card-royale__Main__kumar`):
+
+1. **Mor perde** (yukarıda) → ortak `UiKit.perde_renk(0.9)` yardımcısına
+   geçildi; `ilmek` ve `payanda` zaten onu çağırıyor.
+2. **Beyaz panel.** `renk("panel")` card-royale paletinde `notr.k100` =
+   BEYAZ'a çözülüyordu. Palet nötr eşlemesi oyunun kimliğiyle ters:
+   `zemin` k200 (neredeyse beyaz) iken oyunun gerçek karesi 0,08 parlaklıkta.
+   Düzeltildi: `panel` → `h100.k900` (koyu yeşil, kart masası ailesi,
+   beyaz yazıyla kontrast **8,3:1**), `metin` → `notr.k100`,
+   `zemin`/`zemin_alt` → k900/k800. Bu dört rolün okuma sayısı 2 olduğu için
+   60 sahnelik görsel koşuda **0 değişiklik** çıktı — yani yama DAR.
+3. **Düğme metnin üstüne biniyordu.** Panel 380 px sabit, gövde kutusu
+   y=96'da 180 px, düğme y=296'da 88 px — yani düğmenin alt kenarı
+   296+88 = **384 > 380**, panelin DIŞINDA. Türkçe metin dört satıra sarıp
+   düğmenin altına giriyordu. Mutlak koordinatlar kaldırıldı:
+   `CenterContainer` + `PanelContainer` + `VBoxContainer`.
+
+   ⚠ **Asıl kazanç ölçülebilirlik.** Sabit yükseklikli panel uzun çeviride
+   taşmıyor, KIRPIYORDU — kapı hiçbir şey göremezdi. Karşıt sınavda Almanca
+   uyarı metni 1484 karaktere uzatıldı ve kapı tam yerinde düştü:
+
+   ```
+   ✗ kumar: de[kumar] · @PanelContainer@19 EKRANDAN TAŞIYOR: 620x2271 > 720x1280
+   ```
+
+   Dize geri alındı (dosya yedekle **birebir aynı**, `WARNUNG` kalıntısı 0,
+   dört dil yerinde) ve kapı yeniden TEMİZ.
+
+### `ekranlar.py` BÜYÜRKEN KÜÇÜLÜYORDU
+
+card-royale'in kancası `royale_shell.gd` içindeydi (ayarlar · künye).
+Hub'a ikinci bir kanca eklenince `ekranlar.py` sıralamada ÖNE geçen dosyada
+durup kabuk ekranlarını listeden **düşürecekti** — kapsamı büyütmek
+kapsamı küçültecekti. Araç artık oyunun TÜM kancalarını birleştiriyor.
+Ölçüldü: card-royale 2 → **3 ekran** (kumar, kunye, ayarlar).
+
+### PAYANDA — GÖZLE BAKINCA ÇIKAN İKİ KUSUR DAHA
+
+Bekleyen iş iki tabansız ekranı (`#oyun`, `#kule_tam`) kaydetmekti. Kareler
+alınıp **bakılınca** ikisi de kusur gösterdi:
+
+* **`DENGE 74%` — HİÇ KAT YOKKEN.** HUD yüzdeyi `carpan / 1.35` diye
+  hesaplıyordu. `islev_carpani()` KAT 0'da nötr **1,0** döndürüyor →
+  1,0/1,35 = %74. Üstelik çarpanın tabanı 0,40 olduğu için en kötü denge
+  bile %30 görünüyor, yani **göstergenin alt üçte biri erişilemez**:
+  gösterge kendi aralığı hakkında yanlış bilgi veriyordu.
+  Düzeltildi: aralık `[CARPAN_TABAN, CARPAN_TEPE]` → `[%0, %100]`, KAT 0'da
+  sayı yerine **tire** ("DENGE —"): olmayan bir durumu sayıyla bildirmektense
+  bildirmemek. Sabitler adlandırıldı; sayılar DEĞİŞMEDİ
+  (`tools/qa/denge_kule.py:188` ile birebir — `AYRILAMAZ` kuralı).
+* **Nişan işareti çizim artığı sanıldı.** Kule merkezini gösteren çizgi
+  2 px, 24 px boy, alfa 0,55'ti. `kule_tam` karesinde onu artık sandım —
+  oyunu bilerek bakarken. İşin tanımı kendi künyesinde yazıyor: "nişan
+  alınacak nokta GÖRÜNÜR olmalı". Boy 46, alfa 0,92, kalınlık 3 ve tepesine
+  üçgen eklendi (renk tek başına anlam taşımaz). Konum ve anlam aynı.
+
+### YAN BULGU — GÖRSEL KAPI HUD METNİNİ GÖREMİYOR
+
+`DENGE 74%` → `DENGE —` değişimi ölçüldü: RMSE **0,0075**, sahne eşiği
+0,0100. Yani kapı bu değişikliği GÜRÜLTÜ saydı. Eşiği düşürmek 73 tabanı
+oynak yapar; doğru çözüm HUD içeriğini ayrı ölçmek. **AÇIK İŞ.**
+
+### PALET NÖTRLERİ YEDİ OYUNDA OYUNUN KENDİSİYLE TERS — AÇIK İŞ
+
+Paletin `zemin` rolü ile oyunun GERÇEK kare parlaklığı karşılaştırıldı:
+
+| oyun | palet `zemin` | gerçek kare | yargı |
+|---|---:|---:|---|
+| aurora-2048 · bibo-bash · bibo-dash | 0,77-0,78 | 0,01-0,03 | **TERS** |
+| bibo-market · bibo-tumble · okey-classic | 0,77-0,78 | 0,02-0,08 | **TERS** |
+| card-royale | 0,77 → **düzeltildi** | 0,08 | ✓ |
+| ilmek · night-hunt · payanda | 0,003-0,009 | koyu | uyumlu |
+| sudoku-mozaik | 0,007 | 0,054 | uyumlu |
+
+Kalan altı oyunda bu **gizli**: `zemin`/`panel`/`metin` rolleri hiç
+okunmuyor (dört bibo yalnız `vurgu`, aurora ve okey hiç). Ama card-royale
+tuzağın ateşlendiğinde ne olduğunu gösterdi. Düzeltme oyun başına GÖZLE
+yapılmalı.
+
+⚠ **KENDİ ANALİZİMDE BİR YANLIŞ:** önce "yedi oyunda `panel`↔`metin_perde`
+kontrastı 1,00" diye alarm verdim. YANLIŞTI — sudoku-mozaik'e bakınca
+`panel` rolünün "açık oyun yüzeyi" demek olduğu, `metin`in o açık yüzeydeki
+KOYU yazı olduğu görüldü. Gerçek çiftler `panel`↔`metin` ve
+`zemin`↔`metin_perde`; ikisi de sağlam. Yanlış çift üzerinden kontrast
+ölçmek sahte kusur üretir.
+
+### AYRICA
+
+* `kule_view.gd` `_font` alanı atanıyor, hiç okunmuyordu (görünüm tek bir
+  `draw_string` çağırmıyor). Ölü alan kaldırıldı; argüman `_font` olarak
+  kaldı (çağıran değişmesin, alt çizgi okunmadığını söyler).
+* `games/payanda/assets/tipografi.tres` künyesi Mozaik Sudoku'nunkiydi —
+  başlığı, gerekçeleri, hepsi. Payanda'nın kendi ölçümüyle yeniden yazıldı;
+  `value` 46 → **42** (sapmanın payanda'da gerekçesi yok; 42 ölçülen
+  gerekçeyle duruyor: perde başlığının bir kademe altı).
+
+## 0z-au · GİZLİLİK NÖBETÇİSİ VARDI AMA BOŞA DÜŞÜYORDU (2026-11-21)
+
+`release_gate.denetim_gizlilik_kapsami` 2026-11-20'de yazılmıştı ve yeşildi.
+**Sınanmamış yeşil bilgi taşımaz** — karşıt test onu düşürdü.
+
+Denetim, oyunun mağaza adını gizlilik belgesinin **TAMAMINDA** arıyordu. Oysa
+belgenin HTML künyeleri, kapsamdan daha önce düşmüş oyunların adını zaten
+taşıyor ("Mozaik Sudoku ... kapsam satırında YOKTU", "`İlmek` ... bugün
+eklendi"). Yani bir oyun kapsam satırından çıkarılsa bile adı künyede geçtiği
+için kapı yeşil kalırdı. **Olayı anlatan not, olayın tekrarını görünmez
+kılıyordu.**
+
+Karşıt test — aynı belge, üç senaryo (`A` doğru davranışı, `B` ile `C`nin
+ayrışması kusuru kanıtlar):
+
+| senaryo | ne yapıldı | önce | sonra |
+|---|---|---|---|
+| A | belge olduğu gibi | 0 hata ✓ | 0 hata ✓ |
+| B | "İlmek" YALNIZ kapsam satırından silindi | **0 hata ✗** | 1 hata ✓ |
+| C | "İlmek" belgenin her yerinden silindi | 1 hata ✓ | 1 hata ✓ |
+
+Düzeltme: arama yalnız `**Kapsam:**` bloğunda. İki yeni kendini-geçersiz-ilan
+yolu eklendi — blok ayrıştırılamazsa ve `package/name` boşsa kapı "ölçemedim"
+diye HATA verir (boş dize her metnin içindedir, yani eski kod o oyun için
+**her zaman** geçerdi).
+
+### AYNI DESEN KOMŞU NÖBETÇİDE — DAHA PAHALISI
+
+Desen taraması `_beyan_edilmeyen_izinler`i de aynı kusurlu buldu: izin adını
+belgenin tamamında ham alt dize olarak arıyordu. İki boşa düşme yolu:
+
+* `ACCESS_NETWORK_STATE` bu belgede **yalnız bir künyede** geçiyor;
+* ve asıl ağır olanı: **inkâr cümleleri beyan sayılıyordu.** Canlı metin
+  "internet bağlantısı istemezler" ve "No camera, location, contacts, storage,
+  microphone ... is requested" diyor. Bir oyun internet ya da kamera iznini
+  açsa kapı "beyan edildi" der, gerekçe olarak o izni **REDDEDEN** cümleyi
+  gösterirdi. Mağaza incelemesi ve KVKK açısından bu, beyanın bulunmaması ile
+  aynı şey.
+
+Kural daraltıldı: izin ancak **künyesiz** metinde **kesme işaretleri arasında**
+geçerse beyan sayılır. Ölçüm: belgede kesme işaretli tek izin `VIBRATE`;
+depoda 11 AAB'nin manifesti okundu, hepsi yalnız `android.permission.VIBRATE`.
+Yani kural bugünü doğru sayıyor ve yarın açılacak her izinde ısırıyor.
+
+### DURUM
+
+`--kendini-sina` 33 → **44 durum**, hepsi ✓, 0 ✗ (gizlilik kapsamı 8 durum
+yeni, izin beyanı 7 → 10 — ikisi de hem GEÇTİ hem RET verebildiğini
+kanıtlıyor). Dört denetim gerçek
+depoda ayrı ayrı koşuldu: `denetim_gizlilik_kapsami` · `denetim_gizlilik` ·
+`denetim_izin_beyani` · `denetim_paket_izinleri` → 0 hata, kapsam 11/11.
+
+⚠ **AÇIK:** `release_gate.py` kilidi (`.qa-work/.qa.lock`) **almıyor**, ama
+`denetim_derleme` üzerinden Godot doğuruyor. `run_tests.py`/`visual.py` ile
+aynı anda koşarsa 2026-08-10'daki sahte düşmeler geri gelebilir. Kapı bu
+oturumda elle sıraya alındı; kalıcı çözüm `tek_kosu("release_gate")`.
+
+---
+
+## §0z-bi — ALTI MERCEKLİ TARAMA: ON BİR OYUNDA SESSİZ YOL AVI (2026-11-22)
+
+§0z-bh'de kurulan `rol.py` bir kusur SINIFI tanımladı. Bu bölüm o sınıfın
+depo genelinde aranmasının sonucu. Tarama altı bağımsız mercekle yapıldı
+(sözlük yedeği · çeviri anahtarı · `call`/`has_method` · kayıt anahtarı ·
+ulaşılmaz ekran · biçim dizgisiyle yol) ve **56 ham bulgu** döndü.
+
+⚠ **BULGULAR OLDUĞU GİBİ KABUL EDİLMEDİ.** Çürütme turu kullanım limitine
+takıldığı için çoğu doğrulanmamış geldi; aşağıdakilerin hepsini KENDİM
+ölçtüm ve ikisinin **büyüklüğü yanlıştı**, biri **tamamen yanlıştı**:
+
+| iddia | ölçülen |
+|---|---|
+| "1600 görevin 1400'ü çevirisiz" | 1600 görev ama **95 benzersiz ad**; çevirisiz **15 ad + 42 brief** |
+| "12 gücün 11'i çevirisiz" | doğru — 11/12 |
+| "okey istatistikte 'En iyi puan: 0'" | sonuç DOĞRU ama satır YANLIŞ: `stats_view.gd` zaten `9999` yedeğini koruyor; kök sebep `stats.gd::get_all()`'un her anahtarı `0` ile doldurması |
+
+### DÜZELTİLEN — OYNANIŞI GÖRÜNÜR BİÇİMDE ETKİLEYENLER
+
+**1. Zıplama animasyonu YOKTU — dört oyunda birden.**
+`human_rig.gd::DURUM` `"jump": "Jump"` diyordu; **`Humans_Master.glb`
+içinde `Jump` diye bir klip YOK** (modelde 24 klip, glTF'ten okundu).
+`_klip()` bulamayınca kendi yedeğine düşüyor: *"klip yoksa Idle"*. Yani
+bibo-dash'te ve bibo-tumble'da — **tek fiili zıplamak olan iki oyunda** —
+karakter engelin üstünden dimdik, ayakta süzülüyordu.
+
+Çözüm üç denemede bulundu ve üçü de KAREYE BAKILARAK yargılandı:
+
+| deneme | sonuç |
+|---|---|
+| modeldeki `Roll` klibini kullan | **RET** — t=0,45'te karakter baş aşağı; havada takla atan koşucu ayakta durandan kötü |
+| mutlak dönüşle poz üret | **RET** — bacaklar gövdenin üstüne uzayan çubuklara döndü |
+| `LowerLeg` negatif (ters diz) | **RET** — baldır düz öne fırladı, diz hiperekstansiyonu |
+| **fark dönüşü + pozitif diz** | **KABUL** — okunur sıçrama silüeti |
+
+Poz artık `shared/godot/umuty_engine/scripts/zipla_pozu.gd`
+(`SkeletonModifier3D`) ile üretiliyor. `_process` içinde kemik yazmak
+kare sırasına göre bazen tutar bazen tutmaz; `SkeletonModifier3D` tam
+olarak animasyondan SONRA koşmak için var.
+
+**2. Kutlama dansı hiç oynamadı.** `force_state("cheer_dance")` DURUM
+tablosunda yoktu → `DURUM.get(s, "Idle")` → Idle. "ŞAMPİYON!" yazısı
+ekrandayken karakter ayakta duruyordu. `cheer_dance → Wave` eşlendi
+(modelde dans yok; el sallama VAR ve kareye bakıldı, kutlama olarak
+okunuyor).
+
+**3. 104 kostümün 104'ünde gövde rengi işlenmiyordu — İKİ ayrı sebeple.**
+* `find_child("BiboRig")` HER ZAMAN null: o adı yalnız `BiboRig.attach()`
+  veriyor, oyuncu ise `USE_HUMAN := true` yüzünden `HumanRig` ile
+  kuruluyor ve `HumanRig.attach()` düğüme ad YAZMIYOR.
+* Ad düzeltilse bile işlemezdi: `set_body_tint` `as StandardMaterial3D`
+  yapıyor, oysa `stylize.gd` oyuncu ağacını **ShaderMaterial'e çeviriyor**
+  (ölçüldü: 13 yüzey). Yani her yüzeyde `continue`.
+  Artık `stylize.renk_oku`/`renk_yaz` kullanılıyor — tip ayrımı tek yerde.
+  **Ölçüldü: stilize sonrası değişen yüzey 0/4 → 4/4.**
+
+**4. Maç sonu duruşu kurulmuyordu.** Aynı `find_child` kusuru, üstelik
+`as BiboRig` dönüşümü de yanlış (oyuncunun rig'i `HumanRig`; ikisinin
+ortak taban sınıfı yok).
+
+**5. 32 dünyanın 28'i gece müziği çalıyordu.** `clampi(w, 0, 3)` oyun
+dört dünyalıyken doğruydu; 32'ye çıkınca **%87,5 yanlış parça**:
+"ÇÖL — GÜNDÜZ" parkurunda gece müziği + cırcır böceği. Seçim artık
+veriden (`vakit` alanı + biyom) türüyor.
+
+| | eski | yeni |
+|---|---|---|
+| tumble_night | **29/32** | 8/32 |
+| tumble_theme | 1 | 9 |
+| tumble_site | 1 | 9 |
+| tumble_sky | 1 | 6 |
+
+Yeni kapı `tests/dunya_ses_check.gd` dağılımı ölçüyor (hiçbir parça
+dünyaların yarısından fazlasını kaplayamaz; dört parçanın dördü de
+kullanılmalı; gece ↔ gece müziği iki yönlü). Karşıt sınav: eski satır geri
+konunca kapı 29/32'yi yakalayıp her yanlış dünyayı adıyla yazdı.
+
+⚠ **İKİ ESKİ TEST KUSURU DOĞRULUYORDU.** `music_check.gd` ve
+`audio_check.gd` "d1 → amb_crowd, D3 → tumble_sky" gibi SABİT dosya adları
+arıyordu — yani kapı, kusurun üstünde duruyor ama onu göremiyordu, çünkü
+yalnız ilk dört dünyaya bakıyordu. İkisi de İLİŞKİ ölçer hâle getirildi
+(çalan dosya oyunun kendi kararıyla aynı mı; farklı biyom farklı dosya
+veriyor mu). Ayrıca `music_check` **hiç geçemezdi**: menüyü kapatmadığı
+için oyun müziği hiç çalmıyordu ve "aynı dünyada kesintisiz" iddiası
+boştu.
+
+**6. Bildirilen beş ikon çizilmiyordu.** `UiKit.IKONLAR` on dört ad
+sayıyor, `match` dokuzunu çiziyordu; `ayar` · `ses` · `sessiz` ·
+`yeniden` · `kilit` düz bir HALKA oluyordu. card-royale hub'ında kilitli
+temanın "kilit" nişanı daireydi — oysa o nişan tam olarak "kilitli tema
+açık olandan ayırt edilemiyor" kusurunu kapatmak için eklenmişti. Beşi de
+çizildi (on oyunun ui_kit'inde).
+
+**7. Sekiz kart yüzünün yedisi erişilemezdi.** `ThemeStore.yuz_sec()` ve
+`yuzler()` hiçbir yerden çağrılmıyordu; `kart_yuzu` okunuyor, hiç
+yazılmıyordu. Bu kozmetik değil: sekizin **üçü açıkça erişilebilirlik
+kararı** (`iri` az gören için, `dort_kose` her yelpaze yönü için,
+`dort_renk` renk körlüğü için). Ayarlar paneline kart yüzü satırı eklendi,
+sekiz adın sekizi beş dile çevrildi.
+
+**8. Altı oyunun ustalık satırı hiç çizilmiyordu.** Hub anahtarı
+TÜRKÇE görünen addan türetiyor (`"Hafıza Eşi"` → `hafizaesi`), oyun
+görünümleri ise İngilizce kimlikle yazıyor (`memory_wins`). `ozet()` hep
+"" dönüyordu. Altı istisna `ANAHTAR_ISTISNA`ya eklendi — görünümleri
+değiştirmek oyuncuların DİSKTEKİ zaferlerini sıfırlardı.
+
+**9. `En iyi puan: 0`.** 101 Okey'de düşük puan iyidir; "henüz yok" değeri
+9999. `get_all()` BÜTÜN anahtarları `get_value(k, 0)` ile okuyunca anahtar
+0 ile doluyordu ve `stats_view`'un `9999` yedeği hiç devreye girmiyordu —
+hiç el bitirmemiş oyuncu oyunun verebileceği EN İYİ skoru görüyordu.
+Yedek artık anahtar başına.
+
+**10. Patron adları hiç görünmüyordu.** `bosses.json` 48 patronu adıyla
+tanımlıyor, `boss.boss_name` yazılıyor ve `boss_actor.gd` `@export` ile
+tutuyordu — depoda tek bir OKUMA yoktu. Patron doğduğunda afiş eklendi
+(`BSH_BOSS` beş dilde).
+
+### ÇEVİRİ AÇIKLARI — ÖLÇÜLDÜ VE KAPATILDI
+
+| yer | eksik | durum |
+|---|---|---|
+| bibo-dash güç bildirimleri | 11/12 mesaj | 44 çeviri eklendi, `--import` koşuldu, oyunda doğrulandı |
+| bibo-bash görev adları | 15 ad | 60 çeviri |
+| bibo-bash görev brief'leri | 42 brief | 168 çeviri (7 konum × 6 kalıp, konum ifadeleri dil başına elle yazıldı — Almanca durum ekleri şablondan türetilemez) |
+| card-royale poker el adları | 7 ad | 28 çeviri |
+| card-royale kart yüzü adları | 8 ad | 32 çeviri |
+
+### `rol.py` ARTIK DÖRT AİLE ÖLÇÜYOR
+
+punto rolü · palet rolü · **iskelet durumu** · **ikon adı**.
+Öz sınav 12 denetim, hepsi iki yönlü. İskelet ailesi İKİ yönden bakıyor:
+(a) çağrılan durum tabloda var mı, (b) tablonun gösterdiği klip MODELDE
+var mı — ikincisi olmadan `jump` kusuru görünmezdi, çünkü `jump` tabloda
+VARDI.
+
+### AÇIK KALANLAR (ölçüldü, düzeltilmedi)
+
+* **23 ekranın `qa_ekran()` kancası yok** — kodla kurulan bitiş/mağaza/
+  rehber/çetele perdeleri. Görsel tabanı ve beş dilli taşma ölçümü
+  kapsamıyor. card-royale kumar uyarısı bu sınıftandı ve kanca eklenince
+  ÜÇ kusur birden çıktı.
+* **payanda `kat_ad()` hiç çağrılmıyor** — 8 kat tipinin adı (32 çeviri)
+  ekrana hiç gelmiyor.
+* **bibo-market zincir tepesi ödülünün TABANI çizilmiyor.**
+* **okey-classic çetele satırları "DEVAM ET" sonrası kayboluyor.**
+* **48 patron adı çevrilmedi** — özel ad; çevrilmeli mi, SAHİBİNİN kararı.
+* **Altı oyunun palet nötrleri hâlâ ters** (§0z-bh tablosu); o rolleri
+  hiçbir yer okumadığı için gizli.
+
+### KANCASIZ EKRANLARIN İLK ALTISI BAĞLANDI (2026-11-22)
+
+23 ekranın `qa_ekran()` kancası yoktu. En çok görülen altısı bağlandı,
+tabanı alındı ve **karelere bakıldı**:
+
+| oyun | ekran | ne |
+|---|---|---|
+| aurora-2048 | `bitis` · `kip` · `tema` | her oyunun bittiği kaplama · kip seçici · tema+dil paneli |
+| bibo-dash | `bitis` | her koşunun bittiği sonuç paneli |
+| bibo-bash | `bitis` | madalya/sonuç paneli |
+| night-hunt | `bitis` | her ölümde görülen av-bitti perdesi |
+
+⚠ İki oyunda kanca İKİNCİ bir dosyaya yazıldı (`menus_dash.gd`,
+`bibo-bash/main.gd`): kabuk kancası sonuç paneline erişemiyor. Bu ancak
+`ekranlar.py` tüm kancaları birleştirdiği için mümkün — araç önce yalnız
+ilk dosyayı okuyordu ve ikinci kanca eklemek kabuk ekranlarını listeden
+DÜŞÜRÜRDÜ.
+
+**İLK ÖLÇÜM HEMEN BİR KUSUR ÇIKARDI.** aurora'nın oyun-bitti başlığı 72
+puntoda İspanyolca ve Fransızcada kutudan taşıyordu:
+
+```
+✗ bitis: es · 'FIN DE LA PARTIDA' taşıyor (çocuk 615x93, kutu 560x430)
+✗ bitis: fr · 'PARTIE TERMINÉE'  taşıyor (çocuk 585x93, kutu 560x430)
+```
+
+Türkçe "OYUN BİTTİ" ve İngilizce "GAME OVER" sığdığı için **Türkçe cihazda
+hiç görünmezdi.**
+
+⚠ **İLK DÜZELTMEM KAPIYI YEŞİLE DÖNDÜRDÜ AMA EKRANI BOZDU.** `autowrap`
+açınca taşma raporu temizlendi; kareye bakınca ikinci satır
+("PARTIDA" / "TERMINÉE") alt yazının ve düğmenin ARKASINA düşüyordu —
+panelin içi mutlak konumlu, başlık kutusu 90 px sabit. Kapı "kutudan
+taşmadı" diyordu, ekran daha kötüydü (`umuty-olcut-cozumu-goremez`).
+Doğru çözüm puntoyu SIĞDIRMAK: `_sigan_punto()` tek satırı korur,
+Türkçe/İngilizce 72'de kalır (taban değişmez), yalnız sığmayan dil küçülür.
+Üç dilin üçü de kareye bakılarak doğrulandı.
+
+### BEŞ KEZ YANAN SAHTE REGRESYON KAPATILDI (2026-11-22)
+
+Bu oturumda görsel kapı **beş kez** kırmızı yandı ve beşinde de fark
+TAMAMEN karakterin adım fazındaydı: yol, ışık, arayüz birebir aynı.
+Her seferinde tek başına yeniden ölçünce temiz çıkıyordu.
+
+Teşhis `visual.py` künyesinde 2026-11-08'den beri yazılıydı ama kalıcı
+çözüm "73 sahnenin tamamını yeniden kaydetmeyi gerektirir" diye
+ertelenmişti. Ölçüm bugün başka bir şey söyledi:
+
+```
+üç ardışık yakalama:  1↔2 = 0.0000 · 1↔3 = 0.0000 · 2↔3 = 0.0000
+aynı sahne, dakikalar sonra:                    0.0395  (kırmızı)
+```
+
+Yani gürültü koşu İÇİNDE değil, koşular ARASINDA: `Engine.time_scale = 0`
+zamanı durduruyor ama durduğu ANI seçmiyor — `AnimationPlayer` o ana kadar
+kaç saniye ilerlediyse orada kalıyor ve bu varlık yükleme süresine bağlı.
+
+`shoot.gd::_freeze()` artık dondurmadan önce her `AnimationPlayer`ı
+`seek(0.0, true)` ile sabit zamana çekiyor. Etkilenen **altı taban**
+yeniden kaydedildi — her biri ESKİ/YENİ yan yana konup **bakıldı**: fark
+yalnız bacak/kol pozunda, başka hiçbir şey değişmedi.
+
+Doğrulama: beş animasyonlu oyun, **iki ardışık tam tur, 0 bulgu.**

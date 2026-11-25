@@ -1,0 +1,185 @@
+{
+ "gucler": [
+  {
+   "id": "miknatis",
+   "ad": "Mıknatıs",
+   "etki": "miknatis",
+   "sure": 8.0,
+   "renk": "#57E3FF",
+   "nadirlik": 1.0,
+   "mesaj": "MIKNATIS! Çörekler sana koşuyor",
+   "fiil": "çörekler sana gelir"
+  },
+  {
+   "id": "kalkan",
+   "ad": "Kalkan",
+   "etki": "kalkan",
+   "sure": 0.0,
+   "renk": "#7CF5A0",
+   "nadirlik": 1.0,
+   "mesaj": "KALKAN! Bir vuruş bedava",
+   "fiil": "bir vuruşu yutar"
+  },
+  {
+   "id": "roket",
+   "ad": "Roket",
+   "etki": "ucus",
+   "sure": 5.0,
+   "renk": "#FF9E4A",
+   "nadirlik": 0.55,
+   "mesaj": "ROKET! Sokağın üstündesin",
+   "fiil": "üstünden uçarsın"
+  },
+  {
+   "id": "cift_puan",
+   "ad": "Çift Puan",
+   "etki": "cift_puan",
+   "sure": 10.0,
+   "renk": "#FFD166",
+   "nadirlik": 1.0,
+   "mesaj": "ÇİFT PUAN! Her metre iki sayıyor",
+   "fiil": "puanı ikiye katlar"
+  },
+  {
+   "id": "yavaslat",
+   "ad": "Ağır Çekim",
+   "etki": "yavaslat",
+   "sure": 4.0,
+   "renk": "#B58CFF",
+   "nadirlik": 0.75,
+   "olcek": 0.62,
+   "mesaj": "AĞIR ÇEKİM! Her şey yavaşladı",
+   "fiil": "zamanı yavaşlatır"
+  },
+  {
+   "id": "atilim",
+   "ad": "Atılım",
+   "etki": "atilim",
+   "sure": 3.0,
+   "renk": "#FF6B9E",
+   "nadirlik": 0.55,
+   "mesaj": "ATILIM! İçinden geçiyorsun",
+   "fiil": "engelleri parçalarsın"
+  },
+  {
+   "id": "corek_yagmuru",
+   "ad": "Çörek Yağmuru",
+   "etki": "corek_yagmuru",
+   "sure": 6.0,
+   "renk": "#FFC857",
+   "nadirlik": 0.85,
+   "mesaj": "ÇÖREK YAĞMURU!",
+   "fiil": "çörek yağar"
+  },
+  {
+   "id": "hayalet",
+   "ad": "Hayalet",
+   "etki": "hayalet",
+   "sure": 4.5,
+   "renk": "#9EC5FF",
+   "nadirlik": 0.7,
+   "mesaj": "HAYALET! Engel sana dokunmuyor",
+   "fiil": "engel sana dokunmaz"
+  },
+  {
+   "id": "yay",
+   "ad": "Yay",
+   "etki": "yay",
+   "sure": 9.0,
+   "olcek": 1.35,
+   "renk": "#8CF5D8",
+   "nadirlik": 0.9,
+   "mesaj": "YAY! Daha yükseğe zıplıyorsun",
+   "fiil": "daha yükseğe zıplarsın"
+  },
+  {
+   "id": "serit_kilidi",
+   "ad": "Şerit Kilidi",
+   "etki": "serit_kilidi",
+   "sure": 7.0,
+   "renk": "#FF8CE0",
+   "nadirlik": 0.65,
+   "mesaj": "ŞERİT KİLİDİ! Şeridin boşaldı",
+   "fiil": "şeridin boşalır"
+  },
+  {
+   "id": "can",
+   "ad": "Can",
+   "etki": "can",
+   "sure": 0.0,
+   "deger": 1.0,
+   "renk": "#FF7A6B",
+   "nadirlik": 0.6,
+   "mesaj": "CAN! Bir kalp geri geldi",
+   "fiil": "can verir"
+  },
+  {
+   "id": "cosku",
+   "ad": "Coşku",
+   "etki": "cosku",
+   "sure": 0.0,
+   "renk": "#FFE14D",
+   "nadirlik": 0.45,
+   "mesaj": "COŞKU! Ateş başlıyor",
+   "fiil": "coşkuyu doldurur"
+  }
+ ],
+ "bolge_palet": [
+  [
+   "miknatis",
+   "kalkan",
+   "cift_puan",
+   "yay"
+  ],
+  [
+   "miknatis",
+   "kalkan",
+   "cift_puan",
+   "corek_yagmuru",
+   "can"
+  ],
+  [
+   "miknatis",
+   "kalkan",
+   "roket",
+   "corek_yagmuru",
+   "yay"
+  ],
+  [
+   "miknatis",
+   "kalkan",
+   "atilim",
+   "yavaslat",
+   "can"
+  ],
+  [
+   "miknatis",
+   "kalkan",
+   "corek_yagmuru",
+   "cosku",
+   "yay"
+  ],
+  [
+   "miknatis",
+   "kalkan",
+   "roket",
+   "hayalet",
+   "serit_kilidi"
+  ],
+  [
+   "miknatis",
+   "kalkan",
+   "yavaslat",
+   "hayalet",
+   "can"
+  ],
+  [
+   "miknatis",
+   "kalkan",
+   "atilim",
+   "serit_kilidi",
+   "cosku",
+   "roket"
+  ]
+ ]
+}

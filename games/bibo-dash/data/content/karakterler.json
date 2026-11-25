@@ -1,0 +1,258 @@
+{
+ "karakterler": [
+  {
+   "id": "kr_00",
+   "ad": "Bibo",
+   "pasif_tur": "hiz",
+   "pasif_deger": 1.0,
+   "pasif_ad": "DENGELİ",
+   "kademe": 1,
+   "price": 0,
+   "model": "character-a"
+  },
+  {
+   "id": "kr_01",
+   "ad": "Bibo Usta",
+   "pasif_tur": "hiz",
+   "pasif_deger": 1.14,
+   "pasif_ad": "DAHA HIZLI KOŞAR",
+   "kademe": 2,
+   "price": 400,
+   "model": "character-b"
+  },
+  {
+   "id": "kr_02",
+   "ad": "Zıpzıp",
+   "pasif_tur": "zipla",
+   "pasif_deger": 1.12,
+   "pasif_ad": "DAHA YÜKSEK ZIPLAR",
+   "kademe": 1,
+   "price": 120,
+   "model": "character-c"
+  },
+  {
+   "id": "kr_03",
+   "ad": "Zıpzıp Pro",
+   "pasif_tur": "zipla",
+   "pasif_deger": 1.28,
+   "pasif_ad": "ÇOK YÜKSEK ZIPLAR",
+   "kademe": 2,
+   "price": 808,
+   "model": "character-d"
+  },
+  {
+   "id": "kr_04",
+   "ad": "Kayık",
+   "pasif_tur": "kay_sure",
+   "pasif_deger": 1.2,
+   "pasif_ad": "DAHA UZUN KAYAR",
+   "kademe": 1,
+   "price": 200,
+   "model": "character-e"
+  },
+  {
+   "id": "kr_05",
+   "ad": "Kayık Kral",
+   "pasif_tur": "kay_sure",
+   "pasif_deger": 1.45,
+   "pasif_ad": "ÇOK UZUN KAYAR",
+   "kademe": 2,
+   "price": 1080,
+   "model": "character-f"
+  },
+  {
+   "id": "kr_06",
+   "ad": "Yürek",
+   "pasif_tur": "can",
+   "pasif_deger": 1.0,
+   "pasif_ad": "+1 KALP",
+   "kademe": 1,
+   "price": 300,
+   "model": "character-a"
+  },
+  {
+   "id": "kr_07",
+   "ad": "Çift Yürek",
+   "pasif_tur": "can",
+   "pasif_deger": 2.0,
+   "pasif_ad": "+2 KALP",
+   "kademe": 2,
+   "price": 1420,
+   "model": "character-b"
+  },
+  {
+   "id": "kr_08",
+   "ad": "Pixel",
+   "pasif_tur": "guc_suresi",
+   "pasif_deger": 1.35,
+   "pasif_ad": "GÜÇLER %35 UZUN",
+   "kademe": 1,
+   "price": 420,
+   "model": "character-c"
+  },
+  {
+   "id": "kr_09",
+   "ad": "Pixel Plus",
+   "pasif_tur": "guc_suresi",
+   "pasif_deger": 1.7,
+   "pasif_ad": "GÜÇLER %70 UZUN",
+   "kademe": 2,
+   "price": 1828,
+   "model": "character-d"
+  },
+  {
+   "id": "kr_10",
+   "ad": "Şans",
+   "pasif_tur": "guc_sikligi",
+   "pasif_deger": 1.3,
+   "pasif_ad": "GÜÇLER SIK DÜŞER",
+   "kademe": 1,
+   "price": 560,
+   "model": "character-e"
+  },
+  {
+   "id": "kr_11",
+   "ad": "Bol Şans",
+   "pasif_tur": "guc_sikligi",
+   "pasif_deger": 1.6,
+   "pasif_ad": "GÜÇLER ÇOK SIK DÜŞER",
+   "kademe": 2,
+   "price": 2304,
+   "model": "character-f"
+  },
+  {
+   "id": "kr_12",
+   "ad": "Koko",
+   "pasif_tur": "corek_ikramiye",
+   "pasif_deger": 10.0,
+   "pasif_ad": "HER 10. ÇÖREK +1",
+   "kademe": 1,
+   "price": 720,
+   "model": "character-a"
+  },
+  {
+   "id": "kr_13",
+   "ad": "Koko Lüks",
+   "pasif_tur": "corek_ikramiye",
+   "pasif_deger": 5.0,
+   "pasif_ad": "HER 5. ÇÖREK +1",
+   "kademe": 2,
+   "price": 2848,
+   "model": "character-b"
+  },
+  {
+   "id": "kr_14",
+   "ad": "Sayı",
+   "pasif_tur": "puan_carpani",
+   "pasif_deger": 1.1,
+   "pasif_ad": "PUAN %10 FAZLA",
+   "kademe": 1,
+   "price": 900,
+   "model": "character-c"
+  },
+  {
+   "id": "kr_15",
+   "ad": "Sayı Ustası",
+   "pasif_tur": "puan_carpani",
+   "pasif_deger": 1.22,
+   "pasif_ad": "PUAN %22 FAZLA",
+   "kademe": 2,
+   "price": 3460,
+   "model": "character-d"
+  },
+  {
+   "id": "kr_16",
+   "ad": "Dizzy",
+   "pasif_tur": "fever_hiz",
+   "pasif_deger": 1.15,
+   "pasif_ad": "COŞKU %15 HIZLI",
+   "kademe": 1,
+   "price": 1100,
+   "model": "character-e"
+  },
+  {
+   "id": "kr_17",
+   "ad": "Dizzy Fever",
+   "pasif_tur": "fever_hiz",
+   "pasif_deger": 1.35,
+   "pasif_ad": "COŞKU %35 HIZLI",
+   "kademe": 2,
+   "price": 4140,
+   "model": "character-f"
+  },
+  {
+   "id": "kr_18",
+   "ad": "Sıyrık",
+   "pasif_tur": "siyirma_odul",
+   "pasif_deger": 1.5,
+   "pasif_ad": "SIYIRMA YARIM KAT",
+   "kademe": 1,
+   "price": 1320,
+   "model": "character-a"
+  },
+  {
+   "id": "kr_19",
+   "ad": "Sıyrık Kral",
+   "pasif_tur": "siyirma_odul",
+   "pasif_deger": 2.2,
+   "pasif_ad": "SIYIRMA İKİ KAT",
+   "kademe": 2,
+   "price": 4888,
+   "model": "character-b"
+  },
+  {
+   "id": "kr_20",
+   "ad": "Mango",
+   "pasif_tur": "baslangic_kalkan",
+   "pasif_deger": 1.0,
+   "pasif_ad": "KALKANLA BAŞLAR",
+   "kademe": 1,
+   "price": 1560,
+   "model": "character-c"
+  },
+  {
+   "id": "kr_21",
+   "ad": "Mango Zırh",
+   "pasif_tur": "baslangic_kalkan",
+   "pasif_deger": 2.0,
+   "pasif_ad": "İKİ KALKANLA BAŞLAR",
+   "kademe": 2,
+   "price": 5704,
+   "model": "character-d"
+  },
+  {
+   "id": "kr_22",
+   "ad": "Turbo",
+   "pasif_tur": "baslangic_hiz",
+   "pasif_deger": 1.1,
+   "pasif_ad": "HIZLI BAŞLAR",
+   "kademe": 1,
+   "price": 1820,
+   "model": "character-e"
+  },
+  {
+   "id": "kr_23",
+   "ad": "Turbo Jet",
+   "pasif_tur": "baslangic_hiz",
+   "pasif_deger": 1.25,
+   "pasif_ad": "ÇOK HIZLI BAŞLAR",
+   "kademe": 2,
+   "price": 6588,
+   "model": "character-f"
+  }
+ ],
+ "pasif_turleri": [
+  "hiz",
+  "zipla",
+  "kay_sure",
+  "can",
+  "guc_suresi",
+  "guc_sikligi",
+  "corek_ikramiye",
+  "puan_carpani",
+  "fever_hiz",
+  "siyirma_odul",
+  "baslangic_kalkan",
+  "baslangic_hiz"
+ ]
+}

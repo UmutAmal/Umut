@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <title>Parkour Fail Simulator Premium V2 Source</title>
+  <desc>Internal original vector source sheet for parkour hero, platform, checkpoint, and fail puff.</desc>
+  <rect width="1024" height="512" fill="#171c2d"/>
+  <g id="hero_side" transform="translate(92 82)">
+    <ellipse cx="112" cy="330" rx="80" ry="16" fill="#000000" opacity="0.28"/>
+    <rect x="74" y="120" width="76" height="146" fill="#57e3ff" stroke="#10141f" stroke-width="9"/>
+    <rect x="88" y="154" width="48" height="16" fill="#f5f7fc"/>
+    <rect x="48" y="144" width="22" height="92" rx="11" fill="#f5f7fc" stroke="#10141f" stroke-width="6"/>
+    <rect x="154" y="132" width="22" height="104" rx="11" fill="#d0d7e6" stroke="#10141f" stroke-width="6"/>
+    <circle cx="112" cy="78" r="36" fill="#ff5fd2" stroke="#10141f" stroke-width="9"/>
+    <rect x="88" y="74" width="48" height="12" fill="#10141f" opacity="0.7"/>
+    <rect x="54" y="268" width="52" height="16" fill="#f5f7fc" stroke="#10141f" stroke-width="5"/>
+    <rect x="118" y="268" width="52" height="16" fill="#f5f7fc" stroke="#10141f" stroke-width="5"/>
+  </g>
+  <g id="premium_platforms" transform="translate(350 112)">
+    <rect x="0" y="140" width="240" height="38" fill="#ffc857" stroke="#10141f" stroke-width="8"/>
+    <rect x="16" y="150" width="208" height="8" fill="#ffffff" opacity="0.3"/>
+    <rect x="24" y="42" width="170" height="34" fill="#b8ff65" stroke="#10141f" stroke-width="8"/>
+    <path d="M54 28 L82 0 L110 28" fill="#ffc857" stroke="#10141f" stroke-width="7"/>
+    <path d="M172 20 L222 20 L222 52 L172 52 Z" fill="#ff5fd2" stroke="#10141f" stroke-width="7"/>
+  </g>
+  <g id="fail_puff" transform="translate(720 150)">
+    <circle cx="90" cy="90" r="54" fill="#f5f7fc" opacity="0.2"/>
+    <circle cx="52" cy="96" r="34" fill="#57e3ff" opacity="0.3"/>
+    <circle cx="128" cy="100" r="30" fill="#ff5fd2" opacity="0.26"/>
+    <path d="M26 146 C86 118 118 176 174 136" fill="none" stroke="#f5f7fc" stroke-width="10" stroke-linecap="round" opacity="0.42"/>
+  </g>
+</svg>

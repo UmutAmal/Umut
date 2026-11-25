@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "asset_id": "chaos_style_rank_variants",
+  "generator": "scripts/generate_sfx_variants.py",
+  "sample_rate": 24000,
+  "license_status": "internal_original",
+  "base_frequency": 860.0,
+  "duration_seconds": 0.24,
+  "bend": 320.0,
+  "synthesis_profile": "tone",
+  "variants": [
+    {
+      "variant_id": "chaos_style_rank_v01",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_style_rank/chaos_style_rank_v01.wav"
+    },
+    {
+      "variant_id": "chaos_style_rank_v02",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_style_rank/chaos_style_rank_v02.wav"
+    },
+    {
+      "variant_id": "chaos_style_rank_v03",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_style_rank/chaos_style_rank_v03.wav"
+    }
+  ]
+}

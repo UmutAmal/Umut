@@ -1,0 +1,5 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Meme Dash obstacle crate">
+  <rect width="512" height="512" rx="88" fill="#10141F"/>
+  <rect x="96" y="96" width="320" height="320" rx="52" fill="#FF6B57"/>
+  <path d="M144 144 L368 368 M368 144 L144 368" stroke="#10141F" stroke-width="34" stroke-linecap="round"/>
+</svg>

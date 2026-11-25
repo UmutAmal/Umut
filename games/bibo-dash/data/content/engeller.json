@@ -1,0 +1,3485 @@
+{
+ "engeller": [
+  {
+   "id": "z_sabit_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "z_sabit_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_sabit_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_sabit_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_sabit_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_sabit_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_sabit_1_d_2_k",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_sabit_2_g_1_k",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 0,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_sabit_2_g_1_u",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 0,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "z_sabit_2_g_2_k",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_sabit_2_g_2_u",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_sabit_2_d_1_k",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_sabit_2_d_1_u",
+   "kacis": "jump",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_drift_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 0,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_drift_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 0,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "z_drift_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_drift_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "z_drift_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_drift_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "z_lane_slide_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_lane_slide_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_lane_slide_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "slider",
+   "zorluk": 2,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_lane_slide_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "slider",
+   "zorluk": 2,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_lane_slide_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_lane_slide_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_weave_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "bike",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_weave_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "bike",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_weave_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "bike",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_weave_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "bike",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_weave_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "bike",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_weave_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "bike",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_drift_fast_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_drift_fast_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_drift_fast_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "slider",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_drift_fast_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "slider",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_drift_fast_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_drift_fast_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "slider",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "z_bob_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_bob_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bob_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "z_bob_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_bob_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bob_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "z_bob_1_d_2_k",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 2,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_bob_2_g_1_k",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bob_2_g_1_u",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "z_bob_2_g_2_k",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "barrier",
+   "zorluk": 2,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_bob_2_g_2_u",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "barrier",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bob_2_d_1_k",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "z_bob_2_d_1_u",
+   "kacis": "jump",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_swing_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_swing_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_swing_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_swing_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_swing_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_swing_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_swing_1_d_2_k",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_swing_2_g_1_k",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_swing_2_g_1_u",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_swing_2_g_2_k",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "barrier",
+   "zorluk": 2,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_swing_2_g_2_u",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "barrier",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_swing_2_d_1_k",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_swing_2_d_1_u",
+   "kacis": "jump",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_stopgo_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "sweeper",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_stopgo_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "sweeper",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_stopgo_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "sweeper",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_stopgo_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "sweeper",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_stopgo_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "sweeper",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_stopgo_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "sweeper",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_stopgo_1_d_2_k",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "sweeper",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_stopgo_2_g_1_k",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "sweeper",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_stopgo_2_g_1_u",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "sweeper",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_stopgo_2_g_2_k",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "sweeper",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_stopgo_2_g_2_u",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "sweeper",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_stopgo_2_d_1_k",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "sweeper",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "z_stopgo_2_d_1_u",
+   "kacis": "jump",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "sweeper",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_bounce_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "ball",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "ball",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "ball",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "ball",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "ball",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "ball",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_1_d_2_k",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "ball",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_2_g_1_k",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "ball",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_2_g_1_u",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "ball",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_2_g_2_k",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "ball",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_2_g_2_u",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "ball",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_2_d_1_k",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "ball",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_bounce_2_d_1_u",
+   "kacis": "jump",
+   "hareket": "bounce",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "ball",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "z_flap_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_flap_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 0,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_flap_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_flap_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_flap_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_flap_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "crate",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_flap_1_d_2_k",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "crate",
+   "zorluk": 2,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_flap_2_g_1_k",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_flap_2_g_1_u",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_flap_2_g_2_k",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "barrier",
+   "zorluk": 2,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_flap_2_g_2_u",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "barrier",
+   "zorluk": 2,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_flap_2_d_1_k",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "z_flap_2_d_1_u",
+   "kacis": "jump",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "barrier",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "z_nabiz_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "manhole",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_nabiz_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "manhole",
+   "zorluk": 1,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_nabiz_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "manhole",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_nabiz_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "manhole",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_nabiz_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "manhole",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_nabiz_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "manhole",
+   "zorluk": 1,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_nabiz_1_d_2_k",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "manhole",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_nabiz_2_g_1_k",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "manhole",
+   "zorluk": 1,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_nabiz_2_g_1_u",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "manhole",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_nabiz_2_g_2_k",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "manhole",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_nabiz_2_g_2_u",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "manhole",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_nabiz_2_d_1_k",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "manhole",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_nabiz_2_d_1_u",
+   "kacis": "jump",
+   "hareket": "nabiz",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "manhole",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "z_daralan_1_g_1_k",
+   "kacis": "jump",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "stand",
+   "zorluk": 1,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_daralan_1_g_1_u",
+   "kacis": "jump",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "stand",
+   "zorluk": 1,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_daralan_1_g_2_k",
+   "kacis": "jump",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "stand",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_daralan_1_g_2_u",
+   "kacis": "jump",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "slide",
+   "aile": "stand",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_daralan_1_d_1_k",
+   "kacis": "jump",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "stand",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_daralan_1_d_1_u",
+   "kacis": "jump",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "stand",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "z_daralan_1_d_2_k",
+   "kacis": "jump",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "slide",
+   "aile": "stand",
+   "zorluk": 3,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "k_sabit_1_g_1_k",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 0,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_sabit_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 0,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_sabit_1_g_2_k",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "k_sabit_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_sabit_1_d_1_k",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 0,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "k_sabit_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 0,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_sabit_1_d_2_k",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "k_sabit_1_d_2_u",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_sabit_2_g_1_k",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 0,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_sabit_2_g_1_u",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 0,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_sabit_2_g_2_k",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "k_sabit_2_g_2_u",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_sabit_2_d_1_k",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "k_sabit_2_d_1_u",
+   "kacis": "slide",
+   "hareket": "",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_drift_1_g_1_k",
+   "kacis": "slide",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 0,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "k_drift_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 0,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_drift_1_g_2_k",
+   "kacis": "slide",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "k_drift_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_drift_1_d_1_k",
+   "kacis": "slide",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "k_drift_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "drift",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_lane_slide_1_g_1_k",
+   "kacis": "slide",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_lane_slide_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_lane_slide_1_g_2_k",
+   "kacis": "slide",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 2,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_lane_slide_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 2,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_lane_slide_1_d_1_k",
+   "kacis": "slide",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_lane_slide_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "lane_slide",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_weave_1_g_1_k",
+   "kacis": "slide",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "bike",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_weave_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "bike",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_weave_1_g_2_k",
+   "kacis": "slide",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "bike",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_weave_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "bike",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_weave_1_d_1_k",
+   "kacis": "slide",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "bike",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_weave_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "weave",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "bike",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_drift_fast_1_g_1_k",
+   "kacis": "slide",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_drift_fast_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_drift_fast_1_g_2_k",
+   "kacis": "slide",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_drift_fast_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 2,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_drift_fast_1_d_1_k",
+   "kacis": "slide",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_drift_fast_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "drift_fast",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    7
+   ]
+  },
+  {
+   "id": "k_bob_1_g_1_k",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 0,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_bob_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 0,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "k_bob_1_g_2_k",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "k_bob_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_bob_1_d_1_k",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "k_bob_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "k_bob_1_d_2_k",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 2,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_bob_1_d_2_u",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "k_bob_2_g_1_k",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "k_bob_2_g_1_u",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_bob_2_g_2_k",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 2,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "k_bob_2_g_2_u",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "birds",
+   "zorluk": 2,
+   "bolgeler": [
+    0
+   ]
+  },
+  {
+   "id": "k_bob_2_d_1_k",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_bob_2_d_1_u",
+   "kacis": "slide",
+   "hareket": "bob",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "birds",
+   "zorluk": 1,
+   "bolgeler": [
+    4
+   ]
+  },
+  {
+   "id": "k_swing_1_g_1_k",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "sign",
+   "zorluk": 0,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_swing_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "sign",
+   "zorluk": 0,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_swing_1_g_2_k",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "sign",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_swing_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "sign",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_swing_1_d_1_k",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "sign",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_swing_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "sign",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_swing_1_d_2_k",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "sign",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_swing_1_d_2_u",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "sign",
+   "zorluk": 2,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_swing_2_g_1_k",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "sign",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_swing_2_g_1_u",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "sign",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_swing_2_g_2_k",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "sign",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_swing_2_g_2_u",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "sign",
+   "zorluk": 2,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_swing_2_d_1_k",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "sign",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_swing_2_d_1_u",
+   "kacis": "slide",
+   "hareket": "swing",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "sign",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_stopgo_1_g_1_k",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_stopgo_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_stopgo_1_g_2_k",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_stopgo_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_stopgo_1_d_1_k",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_stopgo_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_stopgo_1_d_2_k",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_stopgo_1_d_2_u",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_stopgo_2_g_1_k",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_stopgo_2_g_1_u",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_stopgo_2_g_2_k",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_stopgo_2_g_2_u",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_stopgo_2_d_1_k",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    1
+   ]
+  },
+  {
+   "id": "k_stopgo_2_d_1_u",
+   "kacis": "slide",
+   "hareket": "stopgo",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_flap_1_g_1_k",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 0,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_flap_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 0,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_flap_1_g_2_k",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_flap_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_flap_1_d_1_k",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_flap_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_flap_1_d_2_k",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_flap_1_d_2_u",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_flap_2_g_1_k",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_flap_2_g_1_u",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_flap_2_g_2_k",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "kisa",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_flap_2_g_2_u",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_flap_2_d_1_k",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "kisa",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    2
+   ]
+  },
+  {
+   "id": "k_flap_2_d_1_u",
+   "kacis": "slide",
+   "hareket": "flap",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    5
+   ]
+  },
+  {
+   "id": "k_nabiz_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_nabiz_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "k_nabiz_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_nabiz_1_d_2_u",
+   "kacis": "slide",
+   "hareket": "nabiz",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "k_nabiz_2_g_1_u",
+   "kacis": "slide",
+   "hareket": "nabiz",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 1,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_nabiz_2_g_2_u",
+   "kacis": "slide",
+   "hareket": "nabiz",
+   "kaplama": 2,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "k_nabiz_2_d_1_u",
+   "kacis": "slide",
+   "hareket": "nabiz",
+   "kaplama": 2,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "laundry",
+   "zorluk": 2,
+   "bolgeler": [
+    3
+   ]
+  },
+  {
+   "id": "k_daralan_1_g_1_u",
+   "kacis": "slide",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 1,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "k_daralan_1_g_2_u",
+   "kacis": "slide",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "genis",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "k_daralan_1_d_1_u",
+   "kacis": "slide",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "tek",
+   "boy": "uzun",
+   "ikinci_kacis": "",
+   "aile": "pipe",
+   "zorluk": 2,
+   "bolgeler": [
+    6
+   ]
+  },
+  {
+   "id": "k_daralan_1_d_2_u",
+   "kacis": "slide",
+   "hareket": "daralan",
+   "kaplama": 1,
+   "pencere": "dar",
+   "zincir": "cift",
+   "boy": "uzun",
+   "ikinci_kacis": "jump",
+   "aile": "pipe",
+   "zorluk": 3,
+   "bolgeler": [
+    6
+   ]
+  }
+ ],
+ "bolgeler": [
+  {
+   "id": "sokak",
+   "ad": "Sokak",
+   "palet": [
+    "",
+    "drift",
+    "bob"
+   ]
+  },
+  {
+   "id": "carsi",
+   "ad": "Çarşı",
+   "palet": [
+    "",
+    "swing",
+    "stopgo"
+   ]
+  },
+  {
+   "id": "liman",
+   "ad": "Liman",
+   "palet": [
+    "",
+    "swing",
+    "flap",
+    "bob"
+   ]
+  },
+  {
+   "id": "fabrika",
+   "ad": "Fabrika",
+   "palet": [
+    "",
+    "stopgo",
+    "nabiz"
+   ]
+  },
+  {
+   "id": "park",
+   "ad": "Park",
+   "palet": [
+    "",
+    "bounce",
+    "bob"
+   ]
+  },
+  {
+   "id": "catilar",
+   "ad": "Çatılar",
+   "palet": [
+    "",
+    "lane_slide",
+    "flap"
+   ]
+  },
+  {
+   "id": "tunel",
+   "ad": "Tünel",
+   "palet": [
+    "",
+    "nabiz",
+    "daralan"
+   ]
+  },
+  {
+   "id": "otoyol",
+   "ad": "Otoyol",
+   "palet": [
+    "",
+    "weave",
+    "drift_fast",
+    "drift"
+   ]
+  }
+ ]
+}

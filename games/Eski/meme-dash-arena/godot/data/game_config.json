@@ -1,0 +1,23 @@
+{
+  "game_id": "meme_dash_arena",
+  "public_name": "Meme Dash Arena",
+  "world_count": 18,
+  "stages_per_world": 20,
+  "primary_stage_count": 360,
+  "default_unlock_stage": 1,
+  "target_orientation": "portrait",
+  "progression": {
+    "stars_per_stage": 3,
+    "bonus_mode_unlock_stage": 360,
+    "endless_mode_unlock_stage": 360,
+    "currencies": [
+      "coins"
+    ],
+    "unlock_tracks": [
+      "skins",
+      "emotes",
+      "trails",
+      "finish_cards"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+; Card Royale — one premium home for every card game (Umuty, Opus-built).
+; Every game built separately to a 3A bar on ONE shared, procedural card engine.
+; Zero-asset cards: faces are drawn in-code so they're crisp + fully themeable.
+config_version=5
+
+[application]
+
+config/name="Card Royale"
+config/version="1.0.0"
+config/description="Every card game, one premium app. Procedurally-drawn cards, buttery deals, one 3A engine."
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.6")
+config/icon="res://icon.png"
+boot_splash/bg_color=Color(0.090196, 0.305882, 0.184314, 1)
+boot_splash/image="res://assets/branding/acilis.png"
+boot_splash/fullsize=false
+boot_splash/use_filter=true
+
+[autoload]
+
+Save="*res://addons/card_core/autoload/save.gd"
+ThemeStore="*res://scripts/systems/theme_store.gd"
+AudioBus="*res://scripts/systems/audio_bus.gd"
+Loc="*res://scripts/systems/loc.gd"
+
+[audio]
+
+; KARMA HİYERARŞİSİ (2026-10-22). Öncesinde hiçbir oyunda
+; default_bus_layout.tres YOKTU; her oyun çalışma anında yalnız iki bus
+; kuruyordu (Master, SFX/Music) — ducking yok, limiter yok.
+; Ölçüldü: card-royale casino sesleri hedefin 8 LU altında ama 25 dosyanın
+; 24'ü −1 dBTP tavanına 0,3 dB'den yakın; transient ağırlıklı oldukları için
+; DOSYA düzeyinde yükseltilemezler (limitleme tıkı ezer). Bus kazancı
+; transienti ezmeden kategoriyi yükseltir; tavanı Master limiter korur.
+; Düzen tools/qa/bus.py ile ÖLÇÜMDEN üretilir — elle düzenlenmez.
+buses/default_bus_layout="res://default_bus_layout.tres"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+
+; ── TEK UI STİL KAYNAĞI (2026-10-31) ──────────────────────────────────────
+; NEDEN VAR: `python3 tools/qa/tema.py --kapi` ölçümünde card-royale deponun
+; EN KALABALIK oyunuydu — 200 `add_theme_*_override` + 35 elle kurulmuş
+; StyleBoxFlat ve `tema.tres` YOK. Diğer beş oyunda kaynak zaten kayıtlıydı;
+; tema.tres'i olmayan üç oyun (aurora + card-royale + okey) toplam
+; override'ın %59'unu taşıyordu, yani göç en gerekeni atlamıştı.
+;
+; tema.tres ELLE YAZILMAZ: `palet.tres` + `tipografi.tres`'ten üretilir
+; (`python3 tools/qa/tema.py card-royale --yaz`). Palet değişince yeniden
+; üretilir; elle düzenlenirse üçüncü bir doğruluk kaynağı doğar.
+;
+; ⚠ TUZAK — BU OYUNDA ÜRETİLEN TEMA "AÇIK", OYUN İSE KOYU.
+; `palet.tres`in `roller` eşlemesi açık yüzey geleneğini izliyor:
+;   metin → notr.k900 (0.134 ≈ siyah) · panel → notr.k100 (bembeyaz)
+; Card Royale ise koyu yeşil çuha üstünde AÇIK yazı kullanıyor (#F7EFD8,
+; #EAF2E6, #FFE07A …). Yani üretilen temanın değerleri oyunun kullandığı
+; değerlerin TERSİ. Sonucu iki tanedir ve ikisi de ölçüldü:
+;   1) Kayıt GÜVENLİ: oyunun metin/panel çizen her Control'ü hâlihazırda
+;      override taşıyor (54 kurulum noktası tek tek denetlendi), override
+;      Theme'i ezdiği için hiçbir ekran bu adımda değişmez.
+;   2) Override KALDIRILAMAZ: bir `font_color` override'ı kaldırmak, yazıyı
+;      koyu çuha üstünde 0.134 griye düşürüp OKUNMAZ yapar. Göçün önündeki
+;      asıl engel override'lar değil, paletin rol eşlemesidir — düzeltilecek
+;      yer `tools/qa/palet.py` (üretici), `palet.tres` değil.
+theme/custom="res://assets/tema.tres"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+gl_compatibility/driver.android="opengl3"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_2d=1
+environment/defaults/default_clear_color=Color(0.05, 0.09, 0.06, 1)

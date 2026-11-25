@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "superseded": true,
+  "superseded_at": "2026-11-25",
+  "superseded_by": "tools/qa/magaza.py",
+  "reason": "Bu dosya 2026-06-18'de üretildi ve yalnız EMEKLİ dört oyunu (meme-dash-arena, merge-shitpost-market, parkur-fail-simulator, chaos-street-arena) içeriyordu. Bugünkü on bir oyunun hiçbiri burada yok; overall_status 'not_store_ready' bu yüzden yanıltıcıydı. Depoda bu dosyayı okuyan hiçbir araç yoktu (yalnız arşiv QA belgesinde anılıyordu).",
+  "live_gate": {
+    "command": "python3 tools/qa/magaza.py",
+    "scope": "on bir oyun",
+    "note": "Sayfa hazır mı sorusuna cevap verir; 'yüklenebilir mi' DEMEZ. İmza anahtarı, gizlilik adresi, Apple Ekip Kimliği ve IARC derecelendirmesi sahibinin işidir (bkz. docs/RELEASE_RUNBOOK.md)."
+  },
+  "games": []
+}

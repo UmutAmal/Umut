@@ -8,9 +8,100 @@
 # Godot
 .godot/
 .import/
+**/.godot/
+**/.import/
+*.tmp
+*.bak
 
-# Build artifacts
+# Build artifacts and generated mobile exports
 build/
 dist/
 tmp/
+**/build/
+**/dist/
+**/tmp/
+**/godot/build/
+**/godot/android/build/
+**/exported/
+*.apk
+*.aab
+*.ipa
+*.xcarchive
+*.xcframework/
+*.dSYM/
 
+# Local verification and packaged release output
+release-artifacts/
+release-manifests/
+*.sha256
+.tmp-frames/
+
+# QA geçici yakalama alanı
+.qa-work/
+docs/qa/diffs/
+
+# ── ÇALIŞMA ALANINDAKİ GEÇİCİ KLASÖRLER (2026-11-25) ────────────────────────
+# Denetimde bulundu: bu klasörlerin hiçbiri `git check-ignore` ile
+# yakalanmıyordu, yani `git add -A` onları depoya sokacaktı.
+#   .asset-cache  166 MB  (tools/assets/sweep_kenney.py üretir)
+#   .tmp-av        24 MB  (yakalama artıkları)
+#   .tmp-nh-audio  1,9 MB (scripts/generate_night_hunt_audio.py)
+#   .tmp-step      32 KB
+#   .play                 (tools/content/*.py çalışma alanı)
+.asset-cache/
+.tmp-av/
+.tmp-nh-audio/
+.tmp-step/
+.play/
+
+# Claude Code çalışma ağaçları — geçici dallar, depoda tutulmaz.
+.claude/worktrees/
+
+# ── YEDEK KLASÖRÜ (2026-11-25) ──────────────────────────────────────────────
+# `yedek/` 6,3 GB'lık bir anlık görüntü: 2026-08-01 tarihli oyun ağacının
+# insan-karakter değişikliği ÖNCESİ hâli. Depoda tutulmaz — git zaten her
+# sürümü saklar, ikinci bir kopya yalnız klonu şişirir. Silinmiyor, diskte
+# duruyor; yalnız izlenmiyor.
+yedek/
+
+# Dizin düzenlemesinde ayrılan arşiv (2026-11-25)
+_arsiv/
+
+# Godot Android Gradle şablonu — `--install-android-build-template`
+# ile ÜRETİLİR, depoda tutulmaz (proje başına ~50 MB).
+games/*/android/build/
+games/*/android/.build_version
+games/*/build/
+
+# ── KİMLİK BİLGİSİ VE İMZALAMA ANAHTARLARI (2026-08-12 denetimi) ─────────────
+# Denetimde bulundu: burada hiçbir anahtar/parola kalıbı YOKTU, üstelik
+# docs/RELEASE_RUNBOOK.md parolayı git'te İZLENEN export_presets.cfg içine
+# yazmayı söylüyordu. Kılavuz düzeltildi; bu kalıplar ikinci savunma hattıdır.
+# Not: export_presets.cfg bilerek izlenmeye devam ediyor (parola dışı içeriği
+# sürümlenmeli) — parola oraya değil ORTAM DEĞİŞKENİNE yazılır.
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.cer
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+*-credentials.json
+.env
+.env.*
+secrets.*
+
+# Proje kökündeki tek seferlik QA sondaları — APK'ye sızıyorlar (bkz. AUDIT)
+games/*/_*.gd
+games/*/_*.gd.uid
+
+# Varlık sahne kütüphanesi — 2,2 GB ham paket. ASLA commit edilmez.
+# Quaternius QAL v1.0 §3(a) varlığın varlık olarak yeniden dağıtımını yasaklıyor;
+# ayrıca depo boyutu. Bunlar küratörlük kaynağıdır, sevk edilen varlık değil.
+assets/kenney/
+assets/quaternius/
+assets/quaternius_glb/

@@ -1,0 +1,36 @@
+[gd_scene load_steps=3 format=3 uid="uid://bibobashnpc01"]
+
+[ext_resource type="Script" path="res://scripts/entities/npc_actor.gd" id="1_npc"]
+
+[sub_resource type="CapsuleShape3D" id="shape_npc"]
+; ÇARPIŞMA KAPSÜLÜ MODELE UYMUYORDU — ÖLÇÜLDÜ:
+;   NPC görsel: genişlik 1.76 m · derinlik 0.88 m · yükseklik 2.97 m
+;   eski kapsül: genişlik 0.70 m · yükseklik 1.20 m   → oran 2.51×
+; Sonuç: iki NPC 0.7 m aralıkla durabiliyordu (kapsüller değerken) ve gövdeleri bir
+; metreden fazla İÇ İÇE GEÇİYORDU. Oyun videosunda kalabalık, uzuvları kaynaşmış tek bir
+; yığın gibi görünüyordu. Doğuşta çakışma yoktu; sorun yürürken birbirinin içinden
+; geçmeleriydi ve sebebi çarpışma katmanı değil, kapsülün gövdeye göre çok küçük olmasıydı.
+; Yeni değerler gövde derinliğine (0.88) göre: yarıçap 0.44 → 0.88 m genişlik.
+; Kollar hâlâ hafif örtüşebilir (doğal), gövdeler artık kaynaşmaz.
+; İKİNCİ AYAR: yönlendirmeli ayrışma iç içe çifti 7 → 3'e düşürdü ama sıfırlamadı;
+; kalanlar yere serilmiş ya da geometriye sıkışmış, davranışı çalışmayan NPC'ler.
+; Onlar için tek çare SERT taban: kapsül yarıçapı 0.44 → 0.58 (çap 1.16 m).
+; Görsel genişliğin (1.76 m, kollar dahil) tamamına çıkarmıyoruz — o kadar şişman
+; kapsül kalabalıkta hareketi kilitler; 1.16 m gövdeleri ayırmaya yetiyor.
+;
+; ÜÇÜNCÜ AYAR — KALABALIK İNSAN MODELİNE GEÇTİ (bkz. npc_actor.gd):
+; Yukarıdaki 0.58/2.2 değerleri KUTU FİGÜRÜN ölçülerine göre seçilmişti
+; (1.76 × 0.88 × 2.97 m). İnsan figürü çok daha ince ve kısa: ~0.50 m genişlik,
+; 1.89 m boy (rig ölçeği 1.05). Eski kapsülü bırakmak iki hata üretirdi:
+;   • yayalar birbirinden 1.16 m uzakta durur — kalabalık seyrek ve yapay görünür,
+;   • 2.2 m kapsül 1.89 m gövdenin üstünde görünmez bir başlık bırakır.
+; Yeni değerler gövdeye ölçülerek verildi: yarıçap 0.30 (0.60 m genişlik),
+; yükseklik 1.80. Gövdeler hâlâ kaynaşmaz, ama kalabalık insan mesafesinde durur.
+radius = 0.3
+height = 1.8
+
+[node name="Npc" type="CharacterBody3D"]
+script = ExtResource("1_npc")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+shape = SubResource("shape_npc")

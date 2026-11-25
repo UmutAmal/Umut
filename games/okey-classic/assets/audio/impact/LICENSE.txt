@@ -1,0 +1,7 @@
+Kenney — CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Bu klasördeki sesler kenney.nl tarafından CC0 ile yayımlanmıştır: kişisel ve
+ticari projelerde serbestçe kullanılır, ATIF GEREKMEZ.
+Ayrıntı ve kaynak sayfalar: ../LICENSES/README.md
+2026-08-12 denetiminde eklendi (öncesinde bu klasörlerde lisans dosyası yoktu).

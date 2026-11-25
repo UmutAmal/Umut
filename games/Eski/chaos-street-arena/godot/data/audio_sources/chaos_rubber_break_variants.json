@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "asset_id": "chaos_rubber_break_variants",
+  "generator": "scripts/generate_sfx_variants.py",
+  "sample_rate": 24000,
+  "license_status": "internal_original",
+  "base_frequency": 130.0,
+  "duration_seconds": 0.22,
+  "bend": -70.0,
+  "synthesis_profile": "rubber",
+  "variants": [
+    {
+      "variant_id": "chaos_rubber_break_v01",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_rubber_break/chaos_rubber_break_v01.wav"
+    },
+    {
+      "variant_id": "chaos_rubber_break_v02",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_rubber_break/chaos_rubber_break_v02.wav"
+    },
+    {
+      "variant_id": "chaos_rubber_break_v03",
+      "export_target": "games/chaos-street-arena/godot/audio/internal/variants/chaos_rubber_break/chaos_rubber_break_v03.wav"
+    }
+  ]
+}

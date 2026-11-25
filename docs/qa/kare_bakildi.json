@@ -1,0 +1,50 @@
+{
+  "bibo-market/en:01-tezgah.png|02-gun.png": {
+    "fark": 0.0049,
+    "tarih": "2026-11-08"
+  },
+  "bibo-market/tr:01-tezgah.png|02-gun.png": {
+    "fark": 0.0059,
+    "tarih": "2026-11-08"
+  },
+  "card-royale/en:02-klondike.png|03-oynanis.png": {
+    "fark": 0.008,
+    "tarih": "2026-11-08"
+  },
+  "card-royale/tr:02-klondike.png|03-oynanis.png": {
+    "fark": 0.0185,
+    "tarih": "2026-11-08"
+  },
+  "night-hunt/en:01-av.png|02-dalga.png": {
+    "fark": 0.0141,
+    "tarih": "2026-11-08"
+  },
+  "night-hunt/tr:01-av.png|02-dalga.png": {
+    "fark": 0.008,
+    "tarih": "2026-11-08"
+  },
+  "okey-classic/en:01-masa.png|02-el.png": {
+    "fark": 0.0101,
+    "tarih": "2026-11-08"
+  },
+  "okey-classic/en:01-masa.png|03-tur.png": {
+    "fark": 0.0073,
+    "tarih": "2026-11-08"
+  },
+  "okey-classic/en:02-el.png|03-tur.png": {
+    "fark": 0.0059,
+    "tarih": "2026-11-08"
+  },
+  "okey-classic/tr:01-masa.png|02-el.png": {
+    "fark": 0.0143,
+    "tarih": "2026-11-08"
+  },
+  "okey-classic/tr:01-masa.png|03-tur.png": {
+    "fark": 0.0113,
+    "tarih": "2026-11-08"
+  },
+  "okey-classic/tr:02-el.png|03-tur.png": {
+    "fark": 0.0055,
+    "tarih": "2026-11-08"
+  }
+}

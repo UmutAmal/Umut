@@ -1,0 +1,80 @@
+{
+  "schema_version": 2,
+  "game_id": "parkour_fail_simulator",
+  "current_v1_stage_count": 360,
+  "expansion_targets": [
+    {
+      "milestone": "post_360_quality_pass",
+      "primary_stage_count": 540,
+      "structure": "27 groups x 20 stages",
+      "purpose": "Only expand after every current 360 stage has a visual, audio, reward, and difficulty pass."
+    },
+    {
+      "milestone": "live_ops_archive",
+      "primary_stage_count": 720,
+      "structure": "36 groups x 20 stages",
+      "purpose": "Long-tail seasonal content after mobile performance and retention are proven."
+    },
+    {
+      "milestone": "ultimate_collection",
+      "primary_stage_count": 1080,
+      "structure": "54 groups x 20 stages",
+      "purpose": "Archive-scale target, not allowed until tooling can produce and validate content safely."
+    }
+  ],
+  "production_slices": [
+    {
+      "slice_id": "vertical_slice_quality_anchor",
+      "deliverables": [
+        "one screenshot-ready scene",
+        "one runtime-used atlas family",
+        "one animation or state-feedback family",
+        "at least three SFX variants for the core action"
+      ]
+    },
+    {
+      "slice_id": "asset_manifest_pipeline",
+      "deliverables": [
+        "per-game source/runtime asset roots",
+        "per-game manifest",
+        "license provenance for every external asset",
+        "runtime-only optimized exports"
+      ]
+    },
+    {
+      "slice_id": "360_content_quality_pass",
+      "deliverables": [
+        "all 360 stages validated",
+        "difficulty curve reviewed",
+        "reward loop reviewed",
+        "English and Turkish text complete"
+      ]
+    }
+  ],
+  "mechanic_backlog": [
+    "obstacle_variants",
+    "costumes",
+    "fail_gallery_cards",
+    "audio_variants"
+  ],
+  "visual_backlog": [
+    "sprite atlases",
+    "animated actors",
+    "prop/item silhouettes",
+    "store screenshot scenes",
+    "per-group background kits"
+  ],
+  "audio_backlog": [
+    "core action variants",
+    "reward variants",
+    "fail variants",
+    "ambient loops",
+    "mix pass for mobile speakers"
+  ],
+  "legal_safety_rules": [
+    "Only internal_original, cc0_1_0, public_domain, or ofl_1_1 assets are allowed.",
+    "Every external asset needs an exact source page and license proof.",
+    "No brand logos, real meme faces, copyrighted characters, fan art, celebrity likenesses, song clips, or social media screenshots.",
+    "Mixed-license sites require per-asset review; no bulk imports from search results."
+  ]
+}

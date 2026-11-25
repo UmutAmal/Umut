@@ -1,0 +1,97 @@
+ÜÇÜNCÜ TARAF LİSANSLARI / THIRD-PARTY LICENSES
+================================================================================
+
+OYUN MOTORU / GAME ENGINE — Godot Engine
+--------------------------------------------------------------------------------
+Copyright (c) 2014-present Godot Engine contributors.
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Godot ayrıca kendi üçüncü taraf bileşenlerini içerir (FreeType, Mbed TLS,
+Thorvg vb.); tam liste motorun COPYRIGHT.txt dosyasındadır:
+
+================================================================================
+YAZI TİPİ / TYPEFACE — Space Grotesk
+--------------------------------------------------------------------------------
+Copyright (c) 2019 Florian Karsten
+SIL Open Font License, Version 1.1
+
+Lisans metninin tamamı pakete dâhildir:
+    assets/fonts/spacegrotesk/OFL.txt
+
+================================================================================
+MÜZİK VE SES EFEKTLERİ / MUSIC AND SOUND EFFECTS
+--------------------------------------------------------------------------------
+Bu oyundaki DÖRT müzik parçası ve ON YEDİ ses efektinin tamamı bu depoda
+üretildi; üçüncü taraf ses dosyası sevk edilmiyor.
+
+  müzik   tools/assets/muzik.py         (sentez: subtraktif · Karplus-Strong · FM)
+  efekt   tools/assets/payanda_ses.py   (aynı sentez ilkelleri)
+
+Üretim tekrarlanabilir: her parça adından türetilen sabit bir tohumla
+sentezlenir, yani aynı komut aynı dosyayı yeniden üretir.
+
+All four music tracks and all seventeen sound effects in this game were
+synthesised in this repository. No third-party audio is shipped.
+
+================================================================================
+GÖRSELLER / VISUALS
+--------------------------------------------------------------------------------
+Hiçbir görsel varlık indirilmedi. Gece şehri, yıldızlar, şehir silueti ve
+zemin yansıması bir gölgelendiricide hesaplanıyor
+(`shaders/gece_sehir.gdshader`); kule, katlar, pencereler, vinç ve bütün
+arayüz kodla çiziliyor. Uygulama ikonu da bu depoda üretildi
+(`tools/assets/make_icons.py`).
+
+No visual asset was downloaded. The night city, stars, skyline and ground
+reflection are computed in a shader; the tower, floors, windows, crane and
+the entire interface are drawn in code. The application icon was produced in
+this repository as well.
+
+================================================================================
+OYUN MEKANİĞİ / GAME MECHANICS
+--------------------------------------------------------------------------------
+Kat yığma (vinç + sarkaç) mekaniği bir TÜRDÜR ve türler telif korumasına
+girmez; korunan şey belirli bir eserin ifadesidir (kod, grafik, ses, metin).
+Bu oyunun kodu, grafiği, sesi ve metinlerinin tamamı bu depoda üretildi.
+Hiçbir oyunun varlıkları, kodu ya da mağaza metni kullanılmadı.
+
+Oyunun ayırt edici kuralı — puanın yükseklik değil YAŞANABİLİR ALAN olması
+ve üç kat işlevinin (konut · asansör · su) dengesinin puanı ölçeklemesi —
+bu depoda tasarlandı ve yayından önce ölçüldü (`tools/qa/denge_kule.py`).
+
+Stacking mechanics are a GENRE, and genres are not subject to copyright;
+what is protected is the expression of a particular work. All code, art,
+audio and text in this game were produced in this repository.
+
+================================================================================
+MARKA NOTU / TRADEMARK NOTE
+--------------------------------------------------------------------------------
+"Payanda" Türkçe bir sözcüktür ve bir yapıyı ayakta tutan desteği anlatır.
+Uygulamanın ayırt edici markası budur. Tür adları ("tower", "stack",
+"bloxx" vb.) uygulamanın adında, ikonunda ya da marka varlıklarında
+KULLANILMAMAKTADIR; mağaza metinlerinde yalnız tanımlayıcı kullanımla
+geçebilirler. Uygulama hiçbir başka yayıncıyla bağlantılı değildir.
+
+"Payanda" is a Turkish word for the buttress that holds a structure up, and
+it is the distinctive mark of this application. Genre words ("tower",
+"stack", "bloxx" and the like) are NOT used in the application name, icon or
+brand assets; they may appear in store text only descriptively. This
+application is not affiliated with any other publisher.

@@ -1,0 +1,2688 @@
+{
+ "arenas": [
+  {
+   "id": "corner_market",
+   "name": "Bibo's Corner Market",
+   "accent_hex": "#FF6B57",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "corner_market",
+   "prop_mix": [
+    {
+     "family": "fruit_signs",
+     "count": 10
+    },
+    {
+     "family": "barrier_rows",
+     "count": 4
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 2
+    }
+   ],
+   "music_mood": "bouncy_bodega",
+   "bolge": 0
+  },
+  {
+   "id": "food_court",
+   "name": "Fizz & Fry Food Court",
+   "accent_hex": "#FFC857",
+   "size": [
+    30,
+    22
+   ],
+   "theme": "food_court",
+   "prop_mix": [
+    {
+     "family": "tray_lights",
+     "count": 12
+    },
+    {
+     "family": "fruit_signs",
+     "count": 4
+    },
+    {
+     "family": "spill_zone_crates",
+     "count": 3
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 6
+    },
+    {
+     "archetype": "runner",
+     "count": 3
+    },
+    {
+     "archetype": "guard",
+     "count": 2
+    }
+   ],
+   "music_mood": "greasy_synth_shuffle",
+   "bolge": 0
+  },
+  {
+   "id": "apartment_lobby",
+   "name": "Sleepy Pigeon Lobby",
+   "accent_hex": "#57E3FF",
+   "size": [
+    20,
+    28
+   ],
+   "theme": "apartment_lobby",
+   "prop_mix": [
+    {
+     "family": "mailbox_grid",
+     "count": 12
+    },
+    {
+     "family": "barrier_rows",
+     "count": 3
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "panicker",
+     "count": 3
+    }
+   ],
+   "music_mood": "muzak_tension_creep",
+   "bolge": 0
+  },
+  {
+   "id": "rooftop_party",
+   "name": "Skydeck Bounce Party",
+   "accent_hex": "#B8FF65",
+   "size": [
+    26,
+    26
+   ],
+   "theme": "rooftop_party",
+   "prop_mix": [
+    {
+     "family": "party_rig",
+     "count": 14
+    },
+    {
+     "family": "foam_mats",
+     "count": 4
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 6
+    },
+    {
+     "archetype": "runner",
+     "count": 3
+    },
+    {
+     "archetype": "guard",
+     "count": 2
+    }
+   ],
+   "music_mood": "festival_drop_loop",
+   "bolge": 0
+  },
+  {
+   "id": "tiny_gym",
+   "name": "Squeaky Rubber Gym",
+   "accent_hex": "#B8FF65",
+   "size": [
+    22,
+    18
+   ],
+   "theme": "tiny_gym",
+   "prop_mix": [
+    {
+     "family": "foam_mats",
+     "count": 12
+    },
+    {
+     "family": "barrier_rows",
+     "count": 5
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    },
+    {
+     "archetype": "panicker",
+     "count": 2
+    }
+   ],
+   "music_mood": "pumped_workout_beat",
+   "bolge": 0
+  },
+  {
+   "id": "parking_lot",
+   "name": "Level 2 Parking Lot",
+   "accent_hex": "#FF6B57",
+   "size": [
+    32,
+    24
+   ],
+   "theme": "parking_lot",
+   "prop_mix": [
+    {
+     "family": "barrier_rows",
+     "count": 10
+    },
+    {
+     "family": "dumpster_lane",
+     "count": 5
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 5
+    },
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "panicker",
+     "count": 2
+    }
+   ],
+   "music_mood": "engine_hum_chase",
+   "bolge": 0
+  },
+  {
+   "id": "arcade_hall",
+   "name": "Blinky Token Arcade",
+   "accent_hex": "#57E3FF",
+   "size": [
+    24,
+    22
+   ],
+   "theme": "arcade_hall",
+   "prop_mix": [
+    {
+     "family": "cabinet_wall",
+     "count": 14
+    },
+    {
+     "family": "tray_lights",
+     "count": 4
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 5
+    },
+    {
+     "archetype": "panicker",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 2
+    }
+   ],
+   "music_mood": "chiptune_frenzy",
+   "bolge": 0
+  },
+  {
+   "id": "back_alley_block",
+   "name": "Grumble Alley",
+   "accent_hex": "#10141F",
+   "size": [
+    16,
+    30
+   ],
+   "theme": "back_alley_block",
+   "prop_mix": [
+    {
+     "family": "dumpster_lane",
+     "count": 12
+    },
+    {
+     "family": "cabinet_wall",
+     "count": 3
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 3
+    },
+    {
+     "archetype": "panicker",
+     "count": 2
+    }
+   ],
+   "music_mood": "grimy_bass_prowl",
+   "bolge": 0
+  },
+  {
+   "id": "office_floor",
+   "name": "Cubicle Storm Floor 9",
+   "accent_hex": "#F5F7FC",
+   "size": [
+    28,
+    28
+   ],
+   "theme": "office_floor",
+   "prop_mix": [
+    {
+     "family": "cubicle_maze",
+     "count": 16
+    },
+    {
+     "family": "cabinet_wall",
+     "count": 4
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 5
+    },
+    {
+     "archetype": "panicker",
+     "count": 5
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "corporate_panic_jingle",
+   "bolge": 0
+  },
+  {
+   "id": "final_neon_block",
+   "name": "Neon Showdown Block",
+   "accent_hex": "#FF6B57",
+   "size": [
+    30,
+    30
+   ],
+   "theme": "final_neon_block",
+   "prop_mix": [
+    {
+     "family": "club_fronts",
+     "count": 12
+    },
+    {
+     "family": "party_rig",
+     "count": 6
+    },
+    {
+     "family": "barrier_rows",
+     "count": 4
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "boss",
+     "count": 1
+    },
+    {
+     "archetype": "guard",
+     "count": 6
+    },
+    {
+     "archetype": "hype",
+     "count": 4
+    },
+    {
+     "archetype": "runner",
+     "count": 3
+    }
+   ],
+   "music_mood": "neon_boss_anthem",
+   "bolge": 0
+  },
+  {
+   "id": "liman_0",
+   "bolge": 1,
+   "name": "Balıkçı Rıhtımı",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "book_nook",
+   "prop_mix": [
+    {
+     "family": "barrier_rows",
+     "count": 8
+    },
+    {
+     "family": "party_rig",
+     "count": 4
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 3
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "bouncy_bodega"
+  },
+  {
+   "id": "liman_1",
+   "bolge": 1,
+   "name": "Konteyner Sırası",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "plant_bazaar",
+   "prop_mix": [
+    {
+     "family": "tray_lights",
+     "count": 9
+    },
+    {
+     "family": "foam_mats",
+     "count": 5
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "greasy_synth_shuffle"
+  },
+  {
+   "id": "liman_2",
+   "bolge": 1,
+   "name": "Ağ Deposu",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "box_depot",
+   "prop_mix": [
+    {
+     "family": "spill_zone_crates",
+     "count": 10
+    },
+    {
+     "family": "dumpster_lane",
+     "count": 6
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 5
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "muzak_tension_creep"
+  },
+  {
+   "id": "liman_3",
+   "bolge": 1,
+   "name": "Vinç Altı",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "juice_annex",
+   "prop_mix": [
+    {
+     "family": "mailbox_grid",
+     "count": 11
+    },
+    {
+     "family": "cabinet_wall",
+     "count": 4
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 6
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "pumped_workout_beat"
+  },
+  {
+   "id": "liman_4",
+   "bolge": 1,
+   "name": "Feribot İskelesi",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "game_alley",
+   "prop_mix": [
+    {
+     "family": "party_rig",
+     "count": 12
+    },
+    {
+     "family": "cubicle_maze",
+     "count": 5
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "shopkeep",
+     "count": 3
+    },
+    {
+     "archetype": "panicker",
+     "count": 3
+    }
+   ],
+   "music_mood": "engine_hum_chase"
+  },
+  {
+   "id": "liman_5",
+   "bolge": 1,
+   "name": "Buz Fabrikası",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "office_floor",
+   "prop_mix": [
+    {
+     "family": "foam_mats",
+     "count": 8
+    },
+    {
+     "family": "club_fronts",
+     "count": 6
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "hurler",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 4
+    }
+   ],
+   "music_mood": "chiptune_frenzy"
+  },
+  {
+   "id": "liman_6",
+   "bolge": 1,
+   "name": "Halat Atölyesi",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "food_court",
+   "prop_mix": [
+    {
+     "family": "dumpster_lane",
+     "count": 9
+    },
+    {
+     "family": "fruit_signs",
+     "count": 4
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 5
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "grimy_bass_prowl"
+  },
+  {
+   "id": "liman_7",
+   "bolge": 1,
+   "name": "Deniz Feneri Yolu",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "arcade_hall",
+   "prop_mix": [
+    {
+     "family": "cabinet_wall",
+     "count": 10
+    },
+    {
+     "family": "barrier_rows",
+     "count": 5
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 6
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "festival_drop_loop"
+  },
+  {
+   "id": "liman_8",
+   "bolge": 1,
+   "name": "Kayık Tamiri",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "final_neon_block",
+   "prop_mix": [
+    {
+     "family": "cubicle_maze",
+     "count": 11
+    },
+    {
+     "family": "tray_lights",
+     "count": 6
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 3
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "corporate_panic_jingle"
+  },
+  {
+   "id": "liman_9",
+   "bolge": 1,
+   "name": "Liman Kantini",
+   "accent_hex": "#3E8FB0",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "tiny_gym",
+   "prop_mix": [
+    {
+     "family": "club_fronts",
+     "count": 12
+    },
+    {
+     "family": "spill_zone_crates",
+     "count": 4
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 4
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "neon_boss_anthem"
+  },
+  {
+   "id": "sanayi_0",
+   "bolge": 2,
+   "name": "Boya Hangarı",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "juice_annex",
+   "prop_mix": [
+    {
+     "family": "tray_lights",
+     "count": 8
+    },
+    {
+     "family": "foam_mats",
+     "count": 4
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 3
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "bouncy_bodega"
+  },
+  {
+   "id": "sanayi_1",
+   "bolge": 2,
+   "name": "Pres Salonu",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "game_alley",
+   "prop_mix": [
+    {
+     "family": "spill_zone_crates",
+     "count": 9
+    },
+    {
+     "family": "dumpster_lane",
+     "count": 5
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "greasy_synth_shuffle"
+  },
+  {
+   "id": "sanayi_2",
+   "bolge": 2,
+   "name": "Vardiya Kantini",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "office_floor",
+   "prop_mix": [
+    {
+     "family": "mailbox_grid",
+     "count": 10
+    },
+    {
+     "family": "cabinet_wall",
+     "count": 6
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 5
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "muzak_tension_creep"
+  },
+  {
+   "id": "sanayi_3",
+   "bolge": 2,
+   "name": "Hurda Avlusu",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "food_court",
+   "prop_mix": [
+    {
+     "family": "party_rig",
+     "count": 11
+    },
+    {
+     "family": "cubicle_maze",
+     "count": 4
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 6
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "pumped_workout_beat"
+  },
+  {
+   "id": "sanayi_4",
+   "bolge": 2,
+   "name": "Kazan Dairesi",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "arcade_hall",
+   "prop_mix": [
+    {
+     "family": "foam_mats",
+     "count": 12
+    },
+    {
+     "family": "club_fronts",
+     "count": 5
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "shopkeep",
+     "count": 3
+    },
+    {
+     "archetype": "panicker",
+     "count": 3
+    }
+   ],
+   "music_mood": "engine_hum_chase"
+  },
+  {
+   "id": "sanayi_5",
+   "bolge": 2,
+   "name": "Ambar Rampası",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "final_neon_block",
+   "prop_mix": [
+    {
+     "family": "dumpster_lane",
+     "count": 8
+    },
+    {
+     "family": "fruit_signs",
+     "count": 6
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "hurler",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 4
+    }
+   ],
+   "music_mood": "chiptune_frenzy"
+  },
+  {
+   "id": "sanayi_6",
+   "bolge": 2,
+   "name": "Elektrik Odası",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "tiny_gym",
+   "prop_mix": [
+    {
+     "family": "cabinet_wall",
+     "count": 9
+    },
+    {
+     "family": "barrier_rows",
+     "count": 4
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 5
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "grimy_bass_prowl"
+  },
+  {
+   "id": "sanayi_7",
+   "bolge": 2,
+   "name": "Boru Koridoru",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "back_alley_block",
+   "prop_mix": [
+    {
+     "family": "cubicle_maze",
+     "count": 10
+    },
+    {
+     "family": "tray_lights",
+     "count": 5
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 6
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "festival_drop_loop"
+  },
+  {
+   "id": "sanayi_8",
+   "bolge": 2,
+   "name": "Yükleme Rampası",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "parking_lot",
+   "prop_mix": [
+    {
+     "family": "club_fronts",
+     "count": 11
+    },
+    {
+     "family": "spill_zone_crates",
+     "count": 6
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 3
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "corporate_panic_jingle"
+  },
+  {
+   "id": "sanayi_9",
+   "bolge": 2,
+   "name": "Bekçi Kulübesi",
+   "accent_hex": "#B07A3E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "rooftop_party",
+   "prop_mix": [
+    {
+     "family": "fruit_signs",
+     "count": 12
+    },
+    {
+     "family": "mailbox_grid",
+     "count": 4
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 4
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "neon_boss_anthem"
+  },
+  {
+   "id": "kampus_0",
+   "bolge": 3,
+   "name": "Kütüphane Girişi",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "food_court",
+   "prop_mix": [
+    {
+     "family": "spill_zone_crates",
+     "count": 8
+    },
+    {
+     "family": "dumpster_lane",
+     "count": 4
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 3
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "bouncy_bodega"
+  },
+  {
+   "id": "kampus_1",
+   "bolge": 3,
+   "name": "Amfi Merdiveni",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "arcade_hall",
+   "prop_mix": [
+    {
+     "family": "mailbox_grid",
+     "count": 9
+    },
+    {
+     "family": "cabinet_wall",
+     "count": 5
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "greasy_synth_shuffle"
+  },
+  {
+   "id": "kampus_2",
+   "bolge": 3,
+   "name": "Yemekhane",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "final_neon_block",
+   "prop_mix": [
+    {
+     "family": "party_rig",
+     "count": 10
+    },
+    {
+     "family": "cubicle_maze",
+     "count": 6
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 5
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "muzak_tension_creep"
+  },
+  {
+   "id": "kampus_3",
+   "bolge": 3,
+   "name": "Spor Salonu",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "tiny_gym",
+   "prop_mix": [
+    {
+     "family": "foam_mats",
+     "count": 11
+    },
+    {
+     "family": "club_fronts",
+     "count": 4
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 6
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "pumped_workout_beat"
+  },
+  {
+   "id": "kampus_4",
+   "bolge": 3,
+   "name": "Laboratuvar Koridoru",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "back_alley_block",
+   "prop_mix": [
+    {
+     "family": "dumpster_lane",
+     "count": 12
+    },
+    {
+     "family": "fruit_signs",
+     "count": 5
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "shopkeep",
+     "count": 3
+    },
+    {
+     "archetype": "panicker",
+     "count": 3
+    }
+   ],
+   "music_mood": "engine_hum_chase"
+  },
+  {
+   "id": "kampus_5",
+   "bolge": 3,
+   "name": "Öğrenci Kulübü",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "parking_lot",
+   "prop_mix": [
+    {
+     "family": "cabinet_wall",
+     "count": 8
+    },
+    {
+     "family": "barrier_rows",
+     "count": 6
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "hurler",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 4
+    }
+   ],
+   "music_mood": "chiptune_frenzy"
+  },
+  {
+   "id": "kampus_6",
+   "bolge": 3,
+   "name": "Bisiklet Parkı",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "rooftop_party",
+   "prop_mix": [
+    {
+     "family": "cubicle_maze",
+     "count": 9
+    },
+    {
+     "family": "tray_lights",
+     "count": 4
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 5
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "grimy_bass_prowl"
+  },
+  {
+   "id": "kampus_7",
+   "bolge": 3,
+   "name": "Kampüs Bahçesi",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "apartment_lobby",
+   "prop_mix": [
+    {
+     "family": "club_fronts",
+     "count": 10
+    },
+    {
+     "family": "spill_zone_crates",
+     "count": 5
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 6
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "festival_drop_loop"
+  },
+  {
+   "id": "kampus_8",
+   "bolge": 3,
+   "name": "Yurt Lobisi",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "corner_market",
+   "prop_mix": [
+    {
+     "family": "fruit_signs",
+     "count": 11
+    },
+    {
+     "family": "mailbox_grid",
+     "count": 6
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 3
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "corporate_panic_jingle"
+  },
+  {
+   "id": "kampus_9",
+   "bolge": 3,
+   "name": "Kafeterya Terası",
+   "accent_hex": "#6BA84E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "green_grove",
+   "prop_mix": [
+    {
+     "family": "barrier_rows",
+     "count": 12
+    },
+    {
+     "family": "party_rig",
+     "count": 4
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 4
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "neon_boss_anthem"
+  },
+  {
+   "id": "sahil_0",
+   "bolge": 4,
+   "name": "Şezlong Sırası",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "tiny_gym",
+   "prop_mix": [
+    {
+     "family": "mailbox_grid",
+     "count": 8
+    },
+    {
+     "family": "cabinet_wall",
+     "count": 4
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 3
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "bouncy_bodega"
+  },
+  {
+   "id": "sahil_1",
+   "bolge": 4,
+   "name": "Dondurma Standı",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "back_alley_block",
+   "prop_mix": [
+    {
+     "family": "party_rig",
+     "count": 9
+    },
+    {
+     "family": "cubicle_maze",
+     "count": 5
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "greasy_synth_shuffle"
+  },
+  {
+   "id": "sahil_2",
+   "bolge": 4,
+   "name": "İskele Ucu",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "parking_lot",
+   "prop_mix": [
+    {
+     "family": "foam_mats",
+     "count": 10
+    },
+    {
+     "family": "club_fronts",
+     "count": 6
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 5
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "muzak_tension_creep"
+  },
+  {
+   "id": "sahil_3",
+   "bolge": 4,
+   "name": "Sörf Kulübesi",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "rooftop_party",
+   "prop_mix": [
+    {
+     "family": "dumpster_lane",
+     "count": 11
+    },
+    {
+     "family": "fruit_signs",
+     "count": 4
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 6
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "pumped_workout_beat"
+  },
+  {
+   "id": "sahil_4",
+   "bolge": 4,
+   "name": "Kum Voleybolu",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "apartment_lobby",
+   "prop_mix": [
+    {
+     "family": "cabinet_wall",
+     "count": 12
+    },
+    {
+     "family": "barrier_rows",
+     "count": 5
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "shopkeep",
+     "count": 3
+    },
+    {
+     "archetype": "panicker",
+     "count": 3
+    }
+   ],
+   "music_mood": "engine_hum_chase"
+  },
+  {
+   "id": "sahil_5",
+   "bolge": 4,
+   "name": "Sahil Kafesi",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "corner_market",
+   "prop_mix": [
+    {
+     "family": "cubicle_maze",
+     "count": 8
+    },
+    {
+     "family": "tray_lights",
+     "count": 6
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "hurler",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 4
+    }
+   ],
+   "music_mood": "chiptune_frenzy"
+  },
+  {
+   "id": "sahil_6",
+   "bolge": 4,
+   "name": "Duş Sırası",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "green_grove",
+   "prop_mix": [
+    {
+     "family": "club_fronts",
+     "count": 9
+    },
+    {
+     "family": "spill_zone_crates",
+     "count": 4
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 5
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "grimy_bass_prowl"
+  },
+  {
+   "id": "sahil_7",
+   "bolge": 4,
+   "name": "Cankurtaran Kulesi",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "bus_stop",
+   "prop_mix": [
+    {
+     "family": "fruit_signs",
+     "count": 10
+    },
+    {
+     "family": "mailbox_grid",
+     "count": 5
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 6
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "festival_drop_loop"
+  },
+  {
+   "id": "sahil_8",
+   "bolge": 4,
+   "name": "Palmiye Yolu",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "sweet_stand",
+   "prop_mix": [
+    {
+     "family": "barrier_rows",
+     "count": 11
+    },
+    {
+     "family": "party_rig",
+     "count": 6
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 3
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "corporate_panic_jingle"
+  },
+  {
+   "id": "sahil_9",
+   "bolge": 4,
+   "name": "Gece Ateşi",
+   "accent_hex": "#E8C25A",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "construction_yard",
+   "prop_mix": [
+    {
+     "family": "tray_lights",
+     "count": 12
+    },
+    {
+     "family": "foam_mats",
+     "count": 4
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 4
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "neon_boss_anthem"
+  },
+  {
+   "id": "eski_sehir_0",
+   "bolge": 5,
+   "name": "Kemeraltı",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "rooftop_party",
+   "prop_mix": [
+    {
+     "family": "party_rig",
+     "count": 8
+    },
+    {
+     "family": "cubicle_maze",
+     "count": 4
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 3
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "bouncy_bodega"
+  },
+  {
+   "id": "eski_sehir_1",
+   "bolge": 5,
+   "name": "Bakırcılar",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "apartment_lobby",
+   "prop_mix": [
+    {
+     "family": "foam_mats",
+     "count": 9
+    },
+    {
+     "family": "club_fronts",
+     "count": 5
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "greasy_synth_shuffle"
+  },
+  {
+   "id": "eski_sehir_2",
+   "bolge": 5,
+   "name": "Han Avlusu",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "corner_market",
+   "prop_mix": [
+    {
+     "family": "dumpster_lane",
+     "count": 10
+    },
+    {
+     "family": "fruit_signs",
+     "count": 6
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 5
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "muzak_tension_creep"
+  },
+  {
+   "id": "eski_sehir_3",
+   "bolge": 5,
+   "name": "Tarihi Çeşme",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "green_grove",
+   "prop_mix": [
+    {
+     "family": "cabinet_wall",
+     "count": 11
+    },
+    {
+     "family": "barrier_rows",
+     "count": 4
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 6
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "pumped_workout_beat"
+  },
+  {
+   "id": "eski_sehir_4",
+   "bolge": 5,
+   "name": "Dar Sokak",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "bus_stop",
+   "prop_mix": [
+    {
+     "family": "cubicle_maze",
+     "count": 12
+    },
+    {
+     "family": "tray_lights",
+     "count": 5
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "shopkeep",
+     "count": 3
+    },
+    {
+     "archetype": "panicker",
+     "count": 3
+    }
+   ],
+   "music_mood": "engine_hum_chase"
+  },
+  {
+   "id": "eski_sehir_5",
+   "bolge": 5,
+   "name": "Sahaf Sırası",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "sweet_stand",
+   "prop_mix": [
+    {
+     "family": "club_fronts",
+     "count": 8
+    },
+    {
+     "family": "spill_zone_crates",
+     "count": 6
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "hurler",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 4
+    }
+   ],
+   "music_mood": "chiptune_frenzy"
+  },
+  {
+   "id": "eski_sehir_6",
+   "bolge": 5,
+   "name": "Kahvehane",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "construction_yard",
+   "prop_mix": [
+    {
+     "family": "fruit_signs",
+     "count": 9
+    },
+    {
+     "family": "mailbox_grid",
+     "count": 4
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 5
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "grimy_bass_prowl"
+  },
+  {
+   "id": "eski_sehir_7",
+   "bolge": 5,
+   "name": "Taş Merdiven",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "pizza_stop",
+   "prop_mix": [
+    {
+     "family": "barrier_rows",
+     "count": 10
+    },
+    {
+     "family": "party_rig",
+     "count": 5
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 6
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "festival_drop_loop"
+  },
+  {
+   "id": "eski_sehir_8",
+   "bolge": 5,
+   "name": "Eski Sur",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "book_nook",
+   "prop_mix": [
+    {
+     "family": "tray_lights",
+     "count": 11
+    },
+    {
+     "family": "foam_mats",
+     "count": 6
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 3
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "corporate_panic_jingle"
+  },
+  {
+   "id": "eski_sehir_9",
+   "bolge": 5,
+   "name": "Saat Kulesi",
+   "accent_hex": "#A0603E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "plant_bazaar",
+   "prop_mix": [
+    {
+     "family": "spill_zone_crates",
+     "count": 12
+    },
+    {
+     "family": "dumpster_lane",
+     "count": 4
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 4
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "neon_boss_anthem"
+  },
+  {
+   "id": "havalimani_0",
+   "bolge": 6,
+   "name": "Bagaj Bandı",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "green_grove",
+   "prop_mix": [
+    {
+     "family": "foam_mats",
+     "count": 8
+    },
+    {
+     "family": "club_fronts",
+     "count": 4
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 3
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "bouncy_bodega"
+  },
+  {
+   "id": "havalimani_1",
+   "bolge": 6,
+   "name": "Check-in Sırası",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "bus_stop",
+   "prop_mix": [
+    {
+     "family": "dumpster_lane",
+     "count": 9
+    },
+    {
+     "family": "fruit_signs",
+     "count": 5
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "greasy_synth_shuffle"
+  },
+  {
+   "id": "havalimani_2",
+   "bolge": 6,
+   "name": "Duty Free",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "sweet_stand",
+   "prop_mix": [
+    {
+     "family": "cabinet_wall",
+     "count": 10
+    },
+    {
+     "family": "barrier_rows",
+     "count": 6
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 5
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "muzak_tension_creep"
+  },
+  {
+   "id": "havalimani_3",
+   "bolge": 6,
+   "name": "Bekleme Salonu",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "construction_yard",
+   "prop_mix": [
+    {
+     "family": "cubicle_maze",
+     "count": 11
+    },
+    {
+     "family": "tray_lights",
+     "count": 4
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 6
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "pumped_workout_beat"
+  },
+  {
+   "id": "havalimani_4",
+   "bolge": 6,
+   "name": "Körük Koridoru",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "pizza_stop",
+   "prop_mix": [
+    {
+     "family": "club_fronts",
+     "count": 12
+    },
+    {
+     "family": "spill_zone_crates",
+     "count": 5
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "shopkeep",
+     "count": 3
+    },
+    {
+     "archetype": "panicker",
+     "count": 3
+    }
+   ],
+   "music_mood": "engine_hum_chase"
+  },
+  {
+   "id": "havalimani_5",
+   "bolge": 6,
+   "name": "Pist Kenarı",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "book_nook",
+   "prop_mix": [
+    {
+     "family": "fruit_signs",
+     "count": 8
+    },
+    {
+     "family": "mailbox_grid",
+     "count": 6
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "hurler",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 4
+    }
+   ],
+   "music_mood": "chiptune_frenzy"
+  },
+  {
+   "id": "havalimani_6",
+   "bolge": 6,
+   "name": "Kule Altı",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "plant_bazaar",
+   "prop_mix": [
+    {
+     "family": "barrier_rows",
+     "count": 9
+    },
+    {
+     "family": "party_rig",
+     "count": 4
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 5
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "grimy_bass_prowl"
+  },
+  {
+   "id": "havalimani_7",
+   "bolge": 6,
+   "name": "Kargo Ambarı",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "box_depot",
+   "prop_mix": [
+    {
+     "family": "tray_lights",
+     "count": 10
+    },
+    {
+     "family": "foam_mats",
+     "count": 5
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 6
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "festival_drop_loop"
+  },
+  {
+   "id": "havalimani_8",
+   "bolge": 6,
+   "name": "Otopark Katı",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "juice_annex",
+   "prop_mix": [
+    {
+     "family": "spill_zone_crates",
+     "count": 11
+    },
+    {
+     "family": "dumpster_lane",
+     "count": 6
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 3
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "corporate_panic_jingle"
+  },
+  {
+   "id": "havalimani_9",
+   "bolge": 6,
+   "name": "Transit Otel",
+   "accent_hex": "#7C8494",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "game_alley",
+   "prop_mix": [
+    {
+     "family": "mailbox_grid",
+     "count": 12
+    },
+    {
+     "family": "cabinet_wall",
+     "count": 4
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 4
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "neon_boss_anthem"
+  },
+  {
+   "id": "neon_merkez_0",
+   "bolge": 7,
+   "name": "Neon Geçit",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "construction_yard",
+   "prop_mix": [
+    {
+     "family": "dumpster_lane",
+     "count": 8
+    },
+    {
+     "family": "fruit_signs",
+     "count": 4
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 3
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "bouncy_bodega"
+  },
+  {
+   "id": "neon_merkez_1",
+   "bolge": 7,
+   "name": "Kulüp Girişi",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "pizza_stop",
+   "prop_mix": [
+    {
+     "family": "cabinet_wall",
+     "count": 9
+    },
+    {
+     "family": "barrier_rows",
+     "count": 5
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 4
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "greasy_synth_shuffle"
+  },
+  {
+   "id": "neon_merkez_2",
+   "bolge": 7,
+   "name": "Çatı Barı",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "book_nook",
+   "prop_mix": [
+    {
+     "family": "cubicle_maze",
+     "count": 10
+    },
+    {
+     "family": "tray_lights",
+     "count": 6
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 5
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "muzak_tension_creep"
+  },
+  {
+   "id": "neon_merkez_3",
+   "bolge": 7,
+   "name": "Işıklı Vitrin",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "plant_bazaar",
+   "prop_mix": [
+    {
+     "family": "club_fronts",
+     "count": 11
+    },
+    {
+     "family": "spill_zone_crates",
+     "count": 4
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 6
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "pumped_workout_beat"
+  },
+  {
+   "id": "neon_merkez_4",
+   "bolge": 7,
+   "name": "Reklam Panosu",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "box_depot",
+   "prop_mix": [
+    {
+     "family": "fruit_signs",
+     "count": 12
+    },
+    {
+     "family": "mailbox_grid",
+     "count": 5
+    }
+   ],
+   "hazard": "hype_speaker",
+   "npc_mix": [
+    {
+     "archetype": "shopkeep",
+     "count": 3
+    },
+    {
+     "archetype": "panicker",
+     "count": 3
+    }
+   ],
+   "music_mood": "engine_hum_chase"
+  },
+  {
+   "id": "neon_merkez_5",
+   "bolge": 7,
+   "name": "Metro Çıkışı",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "juice_annex",
+   "prop_mix": [
+    {
+     "family": "barrier_rows",
+     "count": 8
+    },
+    {
+     "family": "party_rig",
+     "count": 6
+    }
+   ],
+   "hazard": "blast_barrel",
+   "npc_mix": [
+    {
+     "archetype": "hurler",
+     "count": 4
+    },
+    {
+     "archetype": "guard",
+     "count": 4
+    }
+   ],
+   "music_mood": "chiptune_frenzy"
+  },
+  {
+   "id": "neon_merkez_6",
+   "bolge": 7,
+   "name": "Arcade Sokağı",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "game_alley",
+   "prop_mix": [
+    {
+     "family": "tray_lights",
+     "count": 9
+    },
+    {
+     "family": "foam_mats",
+     "count": 4
+    }
+   ],
+   "hazard": "spill_zone",
+   "npc_mix": [
+    {
+     "archetype": "panicker",
+     "count": 5
+    },
+    {
+     "archetype": "runner",
+     "count": 2
+    }
+   ],
+   "music_mood": "grimy_bass_prowl"
+  },
+  {
+   "id": "neon_merkez_7",
+   "bolge": 7,
+   "name": "Gece Pazarı",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "office_floor",
+   "prop_mix": [
+    {
+     "family": "spill_zone_crates",
+     "count": 10
+    },
+    {
+     "family": "dumpster_lane",
+     "count": 5
+    }
+   ],
+   "hazard": "security_beam",
+   "npc_mix": [
+    {
+     "archetype": "guard",
+     "count": 6
+    },
+    {
+     "archetype": "hype",
+     "count": 3
+    }
+   ],
+   "music_mood": "festival_drop_loop"
+  },
+  {
+   "id": "neon_merkez_8",
+   "bolge": 7,
+   "name": "Köprü Altı",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "food_court",
+   "prop_mix": [
+    {
+     "family": "mailbox_grid",
+     "count": 11
+    },
+    {
+     "family": "cabinet_wall",
+     "count": 6
+    }
+   ],
+   "hazard": "shockwave_pad",
+   "npc_mix": [
+    {
+     "archetype": "runner",
+     "count": 3
+    },
+    {
+     "archetype": "shopkeep",
+     "count": 4
+    }
+   ],
+   "music_mood": "corporate_panic_jingle"
+  },
+  {
+   "id": "neon_merkez_9",
+   "bolge": 7,
+   "name": "Final Sahnesi",
+   "accent_hex": "#8E3A9E",
+   "size": [
+    24,
+    24
+   ],
+   "theme": "arcade_hall",
+   "prop_mix": [
+    {
+     "family": "party_rig",
+     "count": 12
+    },
+    {
+     "family": "cubicle_maze",
+     "count": 4
+    }
+   ],
+   "hazard": "alarm_pulse",
+   "npc_mix": [
+    {
+     "archetype": "hype",
+     "count": 4
+    },
+    {
+     "archetype": "hurler",
+     "count": 2
+    }
+   ],
+   "music_mood": "neon_boss_anthem"
+  }
+ ]
+}

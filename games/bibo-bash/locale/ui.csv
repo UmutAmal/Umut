@@ -1,0 +1,425 @@
+keys,tr,en,de,es,fr
+SHELL_PLAY,OYNA ▶,PLAY ▶,SPIELEN ▶,JUGAR ▶,JOUER ▶
+SHELL_SETTINGS,AYARLAR,SETTINGS,EINSTELLUNGEN,AJUSTES,RÉGLAGES
+SHELL_CREDITS,KÜNYE,CREDITS,MITWIRKENDE,CRÉDITOS,CRÉDITS
+SHELL_PAUSE,DURAKLATILDI,PAUSED,PAUSE,PAUSA,PAUSE
+SHELL_RESUME,DEVAM ▶,RESUME ▶,WEITER ▶,CONTINUAR ▶,REPRENDRE ▶
+SHELL_RESTART,YENİDEN BAŞLAT,RESTART,NEU STARTEN,REINICIAR,RECOMMENCER
+SHELL_MENU,ANA MENÜ,MAIN MENU,HAUPTMENÜ,MENÚ PRINCIPAL,MENU PRINCIPAL
+SHELL_BACK,◀ GERİ,◀ BACK,◀ ZURÜCK,◀ ATRÁS,◀ RETOUR
+SHELL_MUSIC,MÜZİK,MUSIC,MUSIK,MÚSICA,MUSIQUE
+SHELL_SFX,SES EFEKTLERİ,SFX,SOUNDEFFEKTE,EFECTOS,EFFETS
+SHELL_HAPTIC,TİTREŞİM,VIBRATION,VIBRATION,VIBRACIÓN,VIBRATION
+SHELL_ON,AÇIK,ON,AN,SÍ,OUI
+SHELL_OFF,KAPALI,OFF,AUS,NO,NON
+SHELL_LANG,DİL / LANGUAGE,LANGUAGE,SPRACHE,IDIOMA,LANGUE
+SHELL_RESET,VERİLERİ SIFIRLA,RESET DATA,DATEN LÖSCHEN,BORRAR DATOS,RÉINITIALISER
+SHELL_RESET_ARM,EMİN MİSİN? (tekrar dokun),ARE YOU SURE? (tap again),SICHER? (erneut tippen),¿SEGURO? (toca otra vez),SÛR ? (retouchez)
+BSH_SUB,"Blip City'de tatlı kaos — 1600 görev, 8 bölge","sweet chaos in Blip City — 1600 missions, 8 districts","süsses Chaos in Blip City — 1600 Missionen, 8 Bezirke","dulce caos en Blip City — 1600 misiones, 8 distritos","doux chaos à Blip City — 1600 missions, 8 quartiers"
+BSH_MISSION,GÖREV %d — %s,MISSION %d — %s,MISSION %d — %s,MISIÓN %d — %s,MISSION %d — %s
+BSH_NEXT,SIRADAKİ ▶,NEXT ▶,WEITER ▶,SIGUIENTE ▶,SUIVANT ▶
+İSKELE,İSKELE,SCAFFOLD,GERÜST,ANDAMIO,ÉCHAFAUDAGE
+ALTIN,ALTIN,GOLD,GOLD,ORO,OR
+GÜMÜŞ,GÜMÜŞ,SILVER,SILBER,PLATA,ARGENT
+BRONZ,BRONZ,BRONZE,BRONZE,BRONCE,BRONZE
+KALKAN! Bir darbe bedava,KALKAN! Bir darbe bedava,SHIELD! One free hit,SCHILD! Ein Treffer frei,¡ESCUDO! Un golpe gratis,BOUCLIER ! Un coup gratuit
+ROKET! Sokağın üstünden uç,ROKET! Sokağın üstünden uç,ROCKET! Fly over the street,RAKETE! Flieg über die Strasse,¡COHETE! Vuela sobre la calle,FUSÉE ! Vole au-dessus de la rue
+×2 SKOR! Her metre çift yazar,×2 SKOR! Her metre çift yazar,×2 SCORE! Every meter counts double,×2 PUNKTE! Jeder Meter zählt doppelt,¡×2 PUNTOS! Cada metro cuenta doble,SCORE ×2 ! Chaque mètre compte double
+SEÇ,SEÇ,EQUIP,WÄHLEN,EQUIPAR,CHOISIR
+DENGELİ,DENGELİ,BALANCED,AUSGEWOGEN,EQUILIBRADO,ÉQUILIBRÉ
+ZANAAT,ZANAAT,CRAFTS,HANDWERK,ARTESANÍA,ARTISANAT
+Havuç,Havuç,Carrot,Karotte,Zanahoria,Carotte
+Elma,Elma,Apple,Apfel,Manzana,Pomme
+Karpuz,Karpuz,Watermelon,Wassermelone,Sandía,Pastèque
+Burger,Burger,Burger,Burger,Hamburguesa,Burger
+Pizza,Pizza,Pizza,Pizza,Pizza,Pizza
+Tohum,Tohum,Seed,Samen,Semilla,Graine
+Lale,Lale,Tulip,Tulpe,Tulipán,Tulipe
+Gül,Gül,Rose,Rose,Rosa,Rose
+Çanta,Çanta,Bag,Tasche,Bolso,Sac
+Halı,Halı,Rug,Teppich,Alfombra,Tapis
+Vazo,Vazo,Vase,Vase,Jarrón,Vase
+Fener,Fener,Lantern,Laterne,Farol,Lanterne
+SANDIK BOŞ — YARIN DOLAR,SANDIK BOŞ — YARIN DOLAR,CRATE EMPTY — REFILLS TOMORROW,KISTE LEER — MORGEN WIEDER VOLL,CAJA VACÍA — SE LLENA MAÑANA,CAISSE VIDE — PLEINE DEMAIN
+TEZGAH DOLU — bir ürünü SAT!,TEZGAH DOLU — bir ürünü SAT!,BOARD FULL — SELL something!,BRETT VOLL — VERKAUF etwas!,TABLERO LLENO — ¡VENDE algo!,PLATEAU PLEIN — VENDS un article !
+FİDE HAZIR! 🌱,FİDE HAZIR! 🌱,SPROUT READY! 🌱,SPROSS BEREIT! 🌱,¡BROTE LISTO! 🌱,POUSSE PRÊTE ! 🌱
+FİDE BÜYÜYOR — biraz bekle 🌱,FİDE BÜYÜYOR — biraz bekle 🌱,SPROUT GROWING — wait a bit 🌱,SPROSS WÄCHST — warte kurz 🌱,BROTE CRECIENDO — espera 🌱,ÇA POUSSE — patiente 🌱
+HAMLE YOK — bir ürünü SAT!,HAMLE YOK — bir ürünü SAT!,NO MOVES — SELL something!,KEIN ZUG — VERKAUF etwas!,SIN JUGADAS — ¡VENDE algo!,AUCUN COUP — VENDS un article !
+PAZAR GÜNÜ! Ödemeler 1.5× 🎪,PAZAR GÜNÜ! Ödemeler 1.5× 🎪,MARKET SUNDAY! Payments 1.5× 🎪,"MARKTSONNTAG! Zahlungen 1,5× 🎪","¡DOMINGO DE MERCADO! Pagos 1,5× 🎪","DIMANCHE DU MARCHÉ ! Paiements 1,5× 🎪"
+DÜKKÂN GÜZELLEŞTİ! ✨,DÜKKÂN GÜZELLEŞTİ! ✨,THE SHOP GOT PRETTIER! ✨,DER LADEN WURDE SCHÖNER! ✨,¡LA TIENDA ESTÁ MÁS BONITA! ✨,LA BOUTIQUE EMBELLIT ! ✨
+SAT,SAT,SELL,VERKAUF,VENDER,VENDRE
+ALBÜM,ALBÜM,ALBUM,ALBUM,ÁLBUM,ALBUM
+SÜRE DOLDU,SÜRE DOLDU,TIME'S UP,ZEIT UM,SE ACABÓ EL TIEMPO,TEMPS ÉCOULÉ
+TEKRAR,TEKRAR,RETRY,NOCHMAL,OTRA VEZ,REJOUER
+SERBEST DOLAŞ,SERBEST DOLAŞ,FREE ROAM,FREIES SPIEL,MODO LIBRE,MODE LIBRE
+BSH_DONE,GÖREV TAMAM!%s,MISSION COMPLETE!%s,MISSION GESCHAFFT!%s,¡MISIÓN CUMPLIDA!%s,MISSION ACCOMPLIE !%s
+BSH_LOC,Bölge %d · Görev %d,District %d · Mission %d,Bezirk %d · Mission %d,Distrito %d · Misión %d,Quartier %d · Mission %d
+BSH_COSTUME,KOSTÜM: %s,COSTUME: %s,KOSTÜM: %s,DISFRAZ: %s,COSTUME : %s
+YUMRUK USTASI +%25 güç,YUMRUK USTASI +%25 güç,PUNCH MASTER +25% power,FAUSTMEISTER +25% Kraft,PUÑO MAESTRO +25% fuerza,MAÎTRE DU POING +25% force
+KOŞUCU +%15 hız,KOŞUCU +%15 hız,RUNNER +15% speed,LÄUFER +15% Tempo,CORREDOR +15% velocidad,COUREUR +15% vitesse
+SAĞLAM +2 can,SAĞLAM +2 can,TANK +2 HP,ROBUST +2 LP,RESISTENTE +2 vidas,COSTAUD +2 PV
+ŞOVMEN combo penceresi +1sn,ŞOVMEN combo penceresi +1sn,SHOWMAN combo window +1s,SHOWMAN Combo-Fenster +1s,SHOWMAN ventana de combo +1s,SHOWMAN fenêtre de combo +1s
+YIKICI +%20 menzil,YIKICI +%20 menzil,WRECKER +20% range,ZERSTÖRER +20% Reichweite,DEMOLEDOR +20% alcance,DÉMOLISSEUR +20% portée
+AÇILIŞ GÜNÜ,AÇILIŞ GÜNÜ,OPENING DAY,ERÖFFNUNGSTAG,DÍA DE APERTURA,JOUR D'OUVERTURE
+Meydandaki kasaları paramparça et — kamera sende!,Meydandaki kasaları paramparça et — kamera sende!,Smash the crates on the square — cameras on you!,Zerschlag die Kisten auf dem Platz — Kamera läuft!,Destroza las cajas de la plaza — ¡cámaras a ti!,Fracasse les caisses de la place — caméras sur toi !
+MEYVE İSYANI,MEYVE İSYANI,FRUIT RIOT,OBST-AUFSTAND,MOTÍN DE FRUTA,ÉMEUTE DE FRUITS
+Karpuz standları dayanıksız. Kanıtla.,Karpuz standları dayanıksız. Kanıtla.,The melon stands are flimsy. Prove it.,Die Melonenstände sind wacklig. Beweis es.,Los puestos de sandía son frágiles. Demuéstralo.,Les étals de pastèques sont fragiles. Prouve-le.
+COMBO ÇIRAĞI,COMBO ÇIRAĞI,COMBO ROOKIE,COMBO-NEULING,NOVATO DEL COMBO,APPRENTI COMBO
+Zinciri koparmadan vur: 8'lik seri gör.,Zinciri koparmadan vur: 8'lik seri gör.,Hit without breaking the chain: land an 8 streak.,Schlag ohne die Kette zu reissen: 8er-Serie.,Golpea sin romper la cadena: logra una racha de 8.,Frappe sans casser la chaîne : série de 8.
+KİBAR KALABALIK,KİBAR KALABALIK,POLITE CROWD,HÖFLICHE MENGE,GENTE AMABLE,FOULE POLIE
+Meraklı mahalleliyi nazikçe devir (10 bop).,Meraklı mahalleliyi nazikçe devir (10 bop).,Gently bowl over the curious locals (10 bops).,Kipp die neugierigen Nachbarn sanft um (10 Bops).,Tumba con cariño a los curiosos (10 golpes).,Renverse gentiment les curieux (10 bops).
+KAÇIŞ PROVASI,KAÇIŞ PROVASI,ESCAPE DRILL,FLUCHTÜBUNG,SIMULACRO DE FUGA,EXERCICE D'ÉVASION
+"Kırıp geç: 15 karmaşa puanı topla, durma!","Kırıp geç: 15 karmaşa puanı topla, durma!","Break and run: rack up 15 chaos points, don't stop!","Zerbrich und lauf: 15 Chaospunkte, nicht anhalten!","Rompe y corre: 15 puntos de caos, ¡sin parar!","Casse et cours : 15 points de chaos, sans t'arrêter !"
+SÜPÜRGE NÖBETİ,SÜPÜRGE NÖBETİ,BROOM PATROL,BESENPATROUILLE,PATRULLA DE ESCOBAS,PATROUILLE À BALAIS
+Süpürücü devriyede — 45 saniye ayakta kal.,Süpürücü devriyede — 45 saniye ayakta kal.,The sweeper is on patrol — survive 45 seconds.,Der Kehrer patrouilliert — überlebe 45 Sekunden.,La barredora patrulla — sobrevive 45 segundos.,Le balayeur patrouille — survis 45 secondes.
+ÇİFTE TEZGAH,ÇİFTE TEZGAH,DOUBLE STALL,DOPPELSTAND,PUESTO DOBLE,DOUBLE ÉTAL
+İki tezgah birden yıkılacak: 16 parça.,İki tezgah birden yıkılacak: 16 parça.,Two stalls must fall: 16 pieces.,Zwei Stände müssen fallen: 16 Teile.,Dos puestos deben caer: 16 piezas.,Deux étals doivent tomber : 16 pièces.
+COMBO USTASI,COMBO USTASI,COMBO MASTER,COMBO-MEISTER,MAESTRO DEL COMBO,MAÎTRE DU COMBO
+12'lik zincir — seyirci slow-mo bekliyor.,12'lik zincir — seyirci slow-mo bekliyor.,A 12 streak — the crowd expects slow-mo.,Eine 12er-Serie — das Publikum erwartet Zeitlupe.,Racha de 12 — el público espera cámara lenta.,Série de 12 — le public attend le ralenti.
+PAZAR KAVGASI,PAZAR KAVGASI,MARKET BRAWL,MARKTRAUFEREI,PELEA DE MERCADO,BAGARRE AU MARCHÉ
+"Devriye sıkılaştı: 15 bop, gözünü kırpma.","Devriye sıkılaştı: 15 bop, gözünü kırpma.","Patrol tightened: 15 bops, don't blink.","Die Patrouille verschärft: 15 Bops, nicht blinzeln.","La patrulla se endureció: 15 golpes, ni parpadees.","La patrouille se durcit : 15 bops, sans ciller."
+BÜYÜK TEMİZLİK,BÜYÜK TEMİZLİK,THE BIG CLEANUP,DER GROSSPUTZ,LA GRAN LIMPIEZA,LE GRAND NETTOYAGE
+"Amir Sib geldi: SLAM'inden uzak dur, yumrukla!","Amir Sib geldi: SLAM'inden uzak dur, yumrukla!","Superintendent Sib is here: dodge the SLAM, then punch!","Hausmeister Sib ist da: weich dem SLAM aus, dann zuschlagen!",Llegó el intendente Sib: esquiva el GOLPE y ¡pega!,"Sib est là : esquive le SLAM, puis cogne !"
+ENKAZ SABAHI,ENKAZ SABAHI,RUBBLE MORNING,TRÜMMERMORGEN,MAÑANA DE ESCOMBROS,MATIN DE GRAVATS
+Dün gecenin rekoru: 20 parça enkaz.,Dün gecenin rekoru: 20 parça enkaz.,Last night's record: 20 pieces of rubble.,Der Rekord von gestern Nacht: 20 Trümmerteile.,El récord de anoche: 20 escombros.,Le record d'hier soir : 20 débris.
+SIRA DIŞI SİPARİŞ,SIRA DIŞI SİPARİŞ,SPECIAL ORDER,SONDERAUFTRAG,PEDIDO ESPECIAL,COMMANDE SPÉCIALE
+"Karmaşa siparişi büyük: 22 puan, süre dar.","Karmaşa siparişi büyük: 22 puan, süre dar.","A big chaos order: 22 points, tight timer.","Grosse Chaos-Bestellung: 22 Punkte, wenig Zeit.","Gran pedido de caos: 22 puntos, tiempo justo.","Grosse commande de chaos : 22 points, temps serré."
+COMBO ŞOVU,COMBO ŞOVU,COMBO SHOW,COMBO-SHOW,ESPECTÁCULO DE COMBOS,SHOW DE COMBOS
+15'lik zincir — süpürücüye aldırma.,15'lik zincir — süpürücüye aldırma.,A 15 streak — ignore the sweeper.,15er-Serie — ignorier den Kehrer.,Racha de 15 — ignora la barredora.,Série de 15 — ignore le balayeur.
+MAHALLE DERBİSİ,MAHALLE DERBİSİ,NEIGHBORHOOD DERBY,VIERTEL-DERBY,DERBI DEL BARRIO,DERBY DU QUARTIER
+Meydan dolu: 18 bop'luk şölen.,Meydan dolu: 18 bop'luk şölen.,The square is packed: an 18-bop feast.,Der Platz ist voll: ein 18-Bop-Fest.,La plaza está llena: festín de 18 golpes.,La place est bondée : festin de 18 bops.
+SON PERDE,SON PERDE,FINAL ACT,LETZTER AKT,ACTO FINAL,DERNIER ACTE
+"Sib rövanş istiyor — daha öfkeli, daha hızlı.","Sib rövanş istiyor — daha öfkeli, daha hızlı.","Sib wants a rematch — angrier, faster.","Sib will Revanche — wütender, schneller.","Sib quiere revancha — más furioso, más rápido.","Sib veut sa revanche — plus furieux, plus rapide."
+GECE VARDİYASI,GECE VARDİYASI,NIGHT SHIFT,NACHTSCHICHT,TURNO DE NOCHE,SERVICE DE NUIT
+"Işıklar söndü, devriye çift: 60 saniye dayan.","Işıklar söndü, devriye çift: 60 saniye dayan.","Lights out, double patrol: last 60 seconds.","Licht aus, doppelte Patrouille: halte 60 Sekunden durch.","Sin luces, patrulla doble: aguanta 60 segundos.","Lumières éteintes, patrouille double : tiens 60 secondes."
+YIKIM FESTİVALİ,YIKIM FESTİVALİ,WRECKING FESTIVAL,ABRISSFEST,FESTIVAL DE DERRIBO,FESTIVAL DE LA CASSE
+Bölgenin rekor denemesi: 26 parça.,Bölgenin rekor denemesi: 26 parça.,The district record attempt: 26 pieces.,Der Bezirksrekord-Versuch: 26 Teile.,El intento de récord del distrito: 26 piezas.,La tentative de record du quartier : 26 pièces.
+ZİNCİR EFSANESİ,ZİNCİR EFSANESİ,CHAIN LEGEND,KETTEN-LEGENDE,LEYENDA DE LA CADENA,LÉGENDE DU COMBO
+18'lik combo — bunu başaran efsane olur.,18'lik combo — bunu başaran efsane olur.,An 18 streak — legends are made of this.,18er-Serie — daraus werden Legenden gemacht.,Racha de 18 — así nacen las leyendas.,Série de 18 — c'est ainsi que naissent les légendes.
+MEYDAN SAVAŞI,MEYDAN SAVAŞI,SQUARE BATTLE,PLATZSCHLACHT,BATALLA DE LA PLAZA,BATAILLE DE LA PLACE
+"Herkes meydanda: 22 bop, kimse ayakta kalmasın.","Herkes meydanda: 22 bop, kimse ayakta kalmasın.","Everyone's on the square: 22 bops, nobody stays up.","Alle auf dem Platz: 22 Bops, keiner bleibt stehen.","Todos en la plaza: 22 golpes, nadie queda en pie.","Tous sur la place : 22 bops, personne ne reste debout."
+ŞEFİN SINAVI,ŞEFİN SINAVI,THE CHIEF'S TEST,DIE CHEFPRÜFUNG,LA PRUEBA DEL JEFE,L'ÉPREUVE DU CHEF
+Sib son kozunu oynuyor. Bitir bu işi.,Sib son kozunu oynuyor. Bitir bu işi.,Sib plays his last card. Finish this.,Sib spielt seine letzte Karte. Beende es.,Sib juega su última carta. Termina esto.,Sib joue sa dernière carte. Finis-en.
+AKŞAM SERVİSİ,AKŞAM SERVİSİ,EVENING SERVICE,ABENDSERVICE,SERVICIO DE TARDE,SERVICE DU SOIR
+Yemek katı açıldı: 10 tepsi standını devir.,Yemek katı açıldı: 10 tepsi standını devir.,The food court is open: topple 10 tray stands.,Der Foodcourt ist offen: kipp 10 Tablettständer.,Abre la zona de comidas: vuelca 10 soportes.,Le food court est ouvert : renverse 10 présentoirs.
+PATATES YAĞMURU,PATATES YAĞMURU,POTATO RAIN,KARTOFFELREGEN,LLUVIA DE PATATAS,PLUIE DE FRITES
+Fritöz tezgahları çıtır: 14 parça kır.,Fritöz tezgahları çıtır: 14 parça kır.,The fryer stalls are crispy: break 14 pieces.,Die Frittenstände sind knusprig: 14 Teile.,Los puestos de fritura crujen: rompe 14 piezas.,Les stands de friture sont croustillants : 14 pièces.
+SOSLU ZİNCİR,SOSLU ZİNCİR,SAUCY CHAIN,SOSSEN-KETTE,CADENA CON SALSA,COMBO SAUCÉ
+10'luk combo — sos gibi aksın.,10'luk combo — sos gibi aksın.,A 10 streak — let it flow like sauce.,10er-Serie — lass es fliessen wie Sosse.,Racha de 10 — que fluya como la salsa.,Série de 10 — que ça coule comme la sauce.
+GARSON GEÇİDİ,GARSON GEÇİDİ,WAITER PARADE,KELLNERPARADE,DESFILE DE CAMAREROS,DÉFILÉ DE SERVEURS
+Tepsili kalabalığı devir: 12 bop.,Tepsili kalabalığı devir: 12 bop.,Bowl over the tray crowd: 12 bops.,Kipp die Tablett-Menge um: 12 Bops.,Tumba a la multitud con bandejas: 12 golpes.,Renverse la foule aux plateaux : 12 bops.
+MUTFAK KAÇIŞI,MUTFAK KAÇIŞI,KITCHEN ESCAPE,KÜCHENFLUCHT,FUGA DE LA COCINA,ÉVASION DES CUISINES
+Mutfaktan kasaya 18 karmaşa puanı bırak.,Mutfaktan kasaya 18 karmaşa puanı bırak.,"From kitchen to till, leave 18 chaos points.",Von der Küche zur Kasse: 18 Chaospunkte.,De la cocina a la caja: deja 18 puntos de caos.,De la cuisine à la caisse : 18 points de chaos.
+PASPAS DEVRİYESİ,PASPAS DEVRİYESİ,MOP PATROL,WISCHMOPP-PATROUILLE,PATRULLA DE FREGONAS,PATROUILLE SERPILLIÈRE
+Big Mop'un çırakları sahada: 50 saniye dayan.,Big Mop'un çırakları sahada: 50 saniye dayan.,Big Mop's apprentices are out: survive 50 seconds.,Big Mopps Lehrlinge sind unterwegs: 50 Sekunden.,Los aprendices de Big Mop rondan: aguanta 50 s.,Les apprentis de Big Mop rôdent : survis 50 s.
+MENÜ YENİLEME,MENÜ YENİLEME,MENU REFRESH,MENÜWECHSEL,MENÚ NUEVO,NOUVEAU MENU
+Eski menü panoları dahil: 18 parça.,Eski menü panoları dahil: 18 parça.,Old menu boards included: 18 pieces.,Alte Menütafeln inklusive: 18 Teile.,Tableros de menú viejos incluidos: 18 piezas.,Vieux panneaux de menu inclus : 18 pièces.
+ACI ZİNCİR,ACI ZİNCİR,SPICY CHAIN,SCHARFE KETTE,CADENA PICANTE,COMBO ÉPICÉ
+"13'lük combo — acele et, yemekler soğuyor.","13'lük combo — acele et, yemekler soğuyor.","A 13 streak — hurry, the food's getting cold.","13er-Serie — schnell, das Essen wird kalt.","Racha de 13 — rápido, se enfría la comida.","Série de 13 — vite, ça refroidit."
+KASA KUYRUĞU,KASA KUYRUĞU,CHECKOUT QUEUE,KASSENSCHLANGE,COLA DE CAJA,FILE À LA CAISSE
+"Kuyruk taştı: 17 bop, sıra sende.","Kuyruk taştı: 17 bop, sıra sende.","The queue overflowed: 17 bops, your turn.","Die Schlange platzt: 17 Bops, du bist dran.","La cola se desborda: 17 golpes, te toca.","La file déborde : 17 bops, à toi."
+BÜYÜK PASPAS,BÜYÜK PASPAS,THE BIG MOP,DER GROSSE MOPP,LA GRAN FREGONA,LE GRAND BALAI
+Big Mop sahnede: süpürüşü YANA kaçarak atlat!,Big Mop sahnede: süpürüşü YANA kaçarak atlat!,Big Mop takes the stage: dodge SIDEWAYS past the sweep!,Big Mopp betritt die Bühne: weich SEITLICH aus!,Big Mop sube al escenario: ¡esquiva de LADO!,Big Mop entre en scène : esquive SUR LE CÔTÉ !
+KAPANIŞ İNDİRİMİ,KAPANIŞ İNDİRİMİ,CLOSING SALE,SCHLUSSVERKAUF,LIQUIDACIÓN,SOLDES DE FERMETURE
+Her şey yıkılmalı: 23 parça.,Her şey yıkılmalı: 23 parça.,Everything must go: 23 pieces.,Alles muss raus: 23 Teile.,Todo debe caer: 23 piezas.,Tout doit disparaître : 23 pièces.
+SERVİS ARABASI,SERVİS ARABASI,SERVICE CART,SERVIERWAGEN,CARRITO DE SERVICIO,CHARIOT DE SERVICE
+"Karmaşa siparişi: 25 puan, tepsiler uçuşsun.","Karmaşa siparişi: 25 puan, tepsiler uçuşsun.","Chaos order: 25 points, let the trays fly.","Chaos-Bestellung: 25 Punkte, lass Tabletts fliegen.","Pedido de caos: 25 puntos, que vuelen bandejas.","Commande de chaos : 25 points, que volent les plateaux."
+BİBER GAZI,BİBER GAZI,PEPPER SPRAY,PFEFFER-ALARM,ALARMA DE PIMIENTA,ALERTE AU PIMENT
+16'lık combo — gözün yaşarmasın.,16'lık combo — gözün yaşarmasın.,A 16 streak — don't let your eyes water.,16er-Serie — lass die Augen nicht tränen.,Racha de 16 — que no te lloren los ojos.,Série de 16 — sans larmes aux yeux.
+ŞEF KAVGASI,ŞEF KAVGASI,CHEF FIGHT,KOCHKAMPF,PELEA DE CHEFS,BAGARRE DE CHEFS
+Mutfak ekibi meydanda: 20 bop.,Mutfak ekibi meydanda: 20 bop.,The kitchen crew hits the floor: 20 bops.,Die Küchencrew stürmt den Platz: 20 Bops.,El equipo de cocina sale: 20 golpes.,La brigade débarque : 20 bops.
+PASPAS RÖVANŞI,PASPAS RÖVANŞI,MOP REMATCH,MOPP-REVANCHE,REVANCHA DE LA FREGONA,REVANCHE DU BALAI
+Big Mop döndü — bu kez daha geniş süpürüyor.,Big Mop döndü — bu kez daha geniş süpürüyor.,Big Mop is back — sweeping wider this time.,Big Mopp ist zurück — diesmal breiter.,Big Mop vuelve — barre más ancho esta vez.,Big Mop est de retour — il balaie plus large.
+GECE MESAİSİ,GECE MESAİSİ,OVERTIME,ÜBERSTUNDEN,HORAS EXTRA,HEURES SUP
+"Işıklar loş, devriye çift: 65 saniye dayan.","Işıklar loş, devriye çift: 65 saniye dayan.","Dim lights, double patrol: survive 65 seconds.","Dämmerlicht, doppelte Patrouille: 65 Sekunden.","Luz tenue, patrulla doble: aguanta 65 segundos.","Lumière faible, patrouille double : survis 65 s."
+TABAK REKORU,TABAK REKORU,PLATE RECORD,TELLERREKORD,RÉCORD DE PLATOS,RECORD D'ASSIETTES
+Yemek katı rekoru: 29 parça enkaz.,Yemek katı rekoru: 29 parça enkaz.,The food court record: 29 pieces of rubble.,Der Foodcourt-Rekord: 29 Trümmerteile.,El récord de la planta: 29 escombros.,Le record du food court : 29 débris.
+SONSUZ SİPARİŞ,SONSUZ SİPARİŞ,ENDLESS ORDER,ENDLOSE BESTELLUNG,PEDIDO SIN FIN,COMMANDE SANS FIN
+20'lik combo — mutfak efsanesi ol.,20'lik combo — mutfak efsanesi ol.,A 20 streak — become a kitchen legend.,20er-Serie — werde Küchenlegende.,Racha de 20 — sé leyenda de la cocina.,Série de 20 — deviens une légende des cuisines.
+KAT SAVAŞI,KAT SAVAŞI,FLOOR WAR,ETAGENKRIEG,GUERRA DE LA PLANTA,GUERRE DE L'ÉTAGE
+Bütün kat ayakta: 25 bop.,Bütün kat ayakta: 25 bop.,The whole floor is up: 25 bops.,Die ganze Etage steht: 25 Bops.,Toda la planta en pie: 25 golpes.,Tout l'étage debout : 25 bops.
+ŞEF PASPASIN SONU,ŞEF PASPASIN SONU,THE MOP'S LAST SWEEP,DES MOPPS LETZTER ZUG,EL ÚLTIMO BARRIDO,LE DERNIER COUP DE BALAI
+Big Mop son süpürüşünü yapıyor. Bitir.,Big Mop son süpürüşünü yapıyor. Bitir.,Big Mop's final sweep. End it.,Big Mopps letzter Zug. Beende es.,El último barrido de Big Mop. Acaba.,Le dernier coup de balai de Big Mop. Finis-en.
+LOBİ NÖBETİ,LOBİ NÖBETİ,LOBBY WATCH,LOBBYWACHE,GUARDIA DEL VESTÍBULO,GARDE DU HALL
+Mermer lobide 12 saksı ve sehpa devrilecek.,Mermer lobide 12 saksı ve sehpa devrilecek.,Twelve planters and side tables go down in the marble lobby.,Zwölf Töpfe und Tischchen fallen in der Marmorlobby.,Doce macetas y mesitas caen en el vestíbulo.,Douze pots et guéridons tombent dans le hall.
+POSTA KUTUSU,POSTA KUTUSU,MAILBOX MOUNTAIN,POSTBERG,MONTAÑA DE BUZONES,MONTAGNE DE COLIS
+Koli dağı yıkılmalı: 16 parça.,Koli dağı yıkılmalı: 16 parça.,The package mountain must fall: 16 pieces.,Der Paketberg muss fallen: 16 Teile.,La montaña de paquetes debe caer: 16 piezas.,La montagne de colis doit tomber : 16 pièces.
+ASANSÖR ZİNCİRİ,ASANSÖR ZİNCİRİ,ELEVATOR CHAIN,AUFZUGSKETTE,CADENA DE ASCENSOR,COMBO D'ASCENSEUR
+11'lik combo — kapılar kapanmadan.,11'lik combo — kapılar kapanmadan.,An 11 streak — before the doors close.,11er-Serie — bevor die Türen schliessen.,Racha de 11 — antes de que cierren las puertas.,Série de 11 — avant que les portes ferment.
+KAPICI TOPLANTISI,KAPICI TOPLANTISI,JANITOR MEETING,HAUSMEISTERTREFFEN,REUNIÓN DE PORTEROS,RÉUNION DES CONCIERGES
+Meraklı komşular: 14 bop.,Meraklı komşular: 14 bop.,Curious neighbors: 14 bops.,Neugierige Nachbarn: 14 Bops.,Vecinos curiosos: 14 golpes.,Voisins curieux : 14 bops.
+YANGIN TATBİKATI,YANGIN TATBİKATI,FIRE DRILL,FEUERÜBUNG,SIMULACRO DE INCENDIO,EXERCICE D'INCENDIE
+Çıkışa koş: 20 karmaşa puanı bırak.,Çıkışa koş: 20 karmaşa puanı bırak.,Run for the exit: leave 20 chaos points.,Lauf zum Ausgang: 20 Chaospunkte.,Corre a la salida: deja 20 puntos de caos.,Cours vers la sortie : 20 points de chaos.
+FARAŞ DEVRİYESİ,FARAŞ DEVRİYESİ,DUSTPAN PATROL,KEHRSCHAUFEL-PATROUILLE,PATRULLA DE RECOGEDORES,PATROUILLE PELLE
+Dan'in faraşları köşede: 55 saniye dayan.,Dan'in faraşları köşede: 55 saniye dayan.,Dan's dustpans lurk in the corners: survive 55 seconds.,Dans Kehrschaufeln lauern: überlebe 55 Sekunden.,Los recogedores de Dan acechan: aguanta 55 s.,Les pelles de Dan rôdent : survis 55 s.
+TADİLAT GÜNÜ,TADİLAT GÜNÜ,RENOVATION DAY,RENOVIERUNGSTAG,DÍA DE REFORMA,JOUR DE TRAVAUX
+Lobi yenileniyor: 20 parça söküm.,Lobi yenileniyor: 20 parça söküm.,The lobby gets a makeover: tear out 20 pieces.,Die Lobby wird renoviert: 20 Teile raus.,El vestíbulo se renueva: arranca 20 piezas.,Le hall se refait : arrache 20 pièces.
+KAT ZİNCİRİ,KAT ZİNCİRİ,FLOOR CHAIN,ETAGENKETTE,CADENA DE PISOS,COMBO D'ÉTAGES
+14'lük combo — merdivenleri say.,14'lük combo — merdivenleri say.,A 14 streak — count the stairs.,14er-Serie — zähl die Stufen.,Racha de 14 — cuenta los escalones.,Série de 14 — compte les marches.
+AİDAT KAVGASI,AİDAT KAVGASI,HOA FIGHT,EIGENTÜMERSTREIT,PELEA DE VECINOS,DISPUTE DE COPRO
+Toplantı kızıştı: 19 bop.,Toplantı kızıştı: 19 bop.,The meeting got heated: 19 bops.,Die Versammlung kocht: 19 Bops.,La reunión se calentó: 19 golpes.,La réunion s'échauffe : 19 bops.
+FARAŞ DAN GELİYOR,FARAŞ DAN GELİYOR,HERE COMES DAN,DAN KOMMT,AHÍ VIENE DAN,VOICI DAN
+Dalışından YOLDAN ÇIKARAK kurtul — sonra vur!,Dalışından YOLDAN ÇIKARAK kurtul — sonra vur!,Dodge his charge by LEAVING THE LANE — then strike!,"Weich dem Ansturm aus — RAUS AUS DER BAHN, dann schlag zu!",Esquiva su embestida SALIENDO DEL CARRIL — ¡y golpea!,Évite sa charge en QUITTANT LA VOIE — puis frappe !
+BODRUM TEMİZLİĞİ,BODRUM TEMİZLİĞİ,BASEMENT CLEANUP,KELLERPUTZ,LIMPIEZA DEL SÓTANO,NETTOYAGE DU SOUS-SOL
+Depo dolu: 26 parça kır.,Depo dolu: 26 parça kır.,The storage is packed: break 26 pieces.,Der Keller ist voll: 26 Teile.,El trastero está lleno: rompe 26 piezas.,La cave est pleine : casse 26 pièces.
+TAŞINMA GÜNÜ,TAŞINMA GÜNÜ,MOVING DAY,UMZUGSTAG,DÍA DE MUDANZA,JOUR DE DÉMÉNAGEMENT
+Kolileri savur: 28 karmaşa puanı.,Kolileri savur: 28 karmaşa puanı.,Toss the boxes: 28 chaos points.,Wirf die Kartons: 28 Chaospunkte.,Lanza las cajas: 28 puntos de caos.,Balance les cartons : 28 points de chaos.
+MERDİVEN ZİNCİRİ,MERDİVEN ZİNCİRİ,STAIRWAY CHAIN,TREPPENKETTE,CADENA DE ESCALERAS,COMBO D'ESCALIER
+17'lik combo — nefes alma.,17'lik combo — nefes alma.,A 17 streak — don't breathe.,17er-Serie — nicht atmen.,Racha de 17 — ni respires.,Série de 17 — ne respire pas.
+KAT DERBİSİ,KAT DERBİSİ,FLOOR DERBY,ETAGEN-DERBY,DERBI DE PISOS,DERBY D'ÉTAGES
+Bütün bina lobide: 23 bop.,Bütün bina lobide: 23 bop.,The whole building is in the lobby: 23 bops.,Das ganze Haus in der Lobby: 23 Bops.,Todo el edificio abajo: 23 golpes.,Tout l'immeuble dans le hall : 23 bops.
+DAN'İN RÖVANŞI,DAN'İN RÖVANŞI,DAN'S REMATCH,DANS REVANCHE,LA REVANCHA DE DAN,LA REVANCHE DE DAN
+Dalışları artık daha uzun — toparlanmasını cezalandır.,Dalışları artık daha uzun — toparlanmasını cezalandır.,His charges last longer now — punish the recovery.,Seine Anstürme dauern länger — bestrafe die Erholung.,Sus embestidas duran más — castiga la pausa.,Ses charges durent plus — punis la récupération.
+GECE BEKÇİSİ,GECE BEKÇİSİ,NIGHT WATCHMAN,NACHTWÄCHTER,VIGILANTE NOCTURNO,VEILLEUR DE NUIT
+"Jeneratör loş, devriye sık: 70 saniye dayan.","Jeneratör loş, devriye sık: 70 saniye dayan.","Dim generator light, frequent patrols: survive 70 seconds.","Notlicht, häufige Patrouillen: 70 Sekunden.","Luz de emergencia, patrullas: aguanta 70 s.","Groupe électrogène, patrouilles : survis 70 s."
+LOBİ REKORU,LOBİ REKORU,LOBBY RECORD,LOBBY-REKORD,RÉCORD DEL VESTÍBULO,RECORD DU HALL
+Bina tarihi yazılıyor: 32 parça.,Bina tarihi yazılıyor: 32 parça.,Building history in the making: 32 pieces.,Gebäudegeschichte: 32 Teile.,Historia del edificio: 32 piezas.,L'histoire de l'immeuble s'écrit : 32 pièces.
+ZİNCİRİN EFENDİSİ,ZİNCİRİN EFENDİSİ,LORD OF THE CHAIN,HERR DER KETTE,SEÑOR DE LA CADENA,SEIGNEUR DU COMBO
+22'lik combo — kat kat efsane.,22'lik combo — kat kat efsane.,A 22 streak — legend on every floor.,22er-Serie — Legende auf jeder Etage.,Racha de 22 — leyenda en cada piso.,Série de 22 — légende à chaque étage.
+BİNA SAVAŞI,BİNA SAVAŞI,BUILDING BATTLE,GEBÄUDESCHLACHT,BATALLA DEL EDIFICIO,BATAILLE DE L'IMMEUBLE
+Herkes aşağıda: 28 bop.,Herkes aşağıda: 28 bop.,Everyone's downstairs: 28 bops.,Alle sind unten: 28 Bops.,Todos abajo: 28 golpes.,Tout le monde en bas : 28 bops.
+SON FARAŞ,SON FARAŞ,THE LAST DUSTPAN,DIE LETZTE KEHRSCHAUFEL,EL ÚLTIMO RECOGEDOR,LA DERNIÈRE PELLE
+Dustpan Dan'in son dalışı. Yoldan çık ve bitir.,Dustpan Dan'in son dalışı. Yoldan çık ve bitir.,Dustpan Dan's final charge. Step aside and end it.,Dans letzter Ansturm. Tritt beiseite und beende es.,La última embestida de Dan. Apártate y acaba.,La dernière charge de Dan. Écarte-toi et finis-en.
+PARTİ BAŞLIYOR,PARTİ BAŞLIYOR,PARTY TIME,PARTYZEIT,EMPIEZA LA FIESTA,LA FÊTE COMMENCE
+Çatı açıldı: 14 parti masası devrilecek.,Çatı açıldı: 14 parti masası devrilecek.,The roof is open: topple 14 party tables.,Das Dach ist offen: kipp 14 Partytische.,La azotea abre: vuelca 14 mesas.,Le toit est ouvert : renverse 14 tables.
+BALON FIRTINASI,BALON FIRTINASI,BALLOON STORM,BALLONSTURM,TORMENTA DE GLOBOS,TEMPÊTE DE BALLONS
+Süsler ve hoparlörler: 18 parça.,Süsler ve hoparlörler: 18 parça.,Decorations and speakers: 18 pieces.,Deko und Boxen: 18 Teile.,Adornos y altavoces: 18 piezas.,Déco et enceintes : 18 pièces.
+RİTİM ZİNCİRİ,RİTİM ZİNCİRİ,RHYTHM CHAIN,RHYTHMUSKETTE,CADENA DE RITMO,COMBO EN RYTHME
+12'lik combo — beat kaçmasın.,12'lik combo — beat kaçmasın.,A 12 streak — don't lose the beat.,12er-Serie — verlier den Beat nicht.,Racha de 12 — no pierdas el ritmo.,Série de 12 — ne perds pas le beat.
+DANS PİSTİ,DANS PİSTİ,DANCE FLOOR,TANZFLÄCHE,PISTA DE BAILE,PISTE DE DANSE
+Pisti boşalt: 16 bop.,Pisti boşalt: 16 bop.,Clear the dance floor: 16 bops.,Räum die Tanzfläche: 16 Bops.,Despeja la pista: 16 golpes.,Vide la piste : 16 bops.
+VIP KAÇIŞI,VIP KAÇIŞI,VIP ESCAPE,VIP-FLUCHT,FUGA VIP,ÉVASION VIP
+Güvenlikten önce 22 karmaşa puanı bırak.,Güvenlikten önce 22 karmaşa puanı bırak.,Leave 22 chaos points before security arrives.,"22 Chaospunkte, bevor die Security kommt.",Deja 22 puntos de caos antes de que llegue seguridad.,22 points de chaos avant la sécurité.
+ROBOT DEVRİYE,ROBOT DEVRİYE,ROBOT PATROL,ROBOTERPATROUILLE,PATRULLA ROBOT,PATROUILLE ROBOT
+Vac-O-Matic'in dronları tepede: 60 saniye dayan.,Vac-O-Matic'in dronları tepede: 60 saniye dayan.,Vac-O-Matic's drones circle above: survive 60 seconds.,Vac-O-Matics Drohnen kreisen: 60 Sekunden.,Los drones de Vac-O-Matic vigilan: aguanta 60 s.,Les drones de Vac-O-Matic tournent : survis 60 s.
+SAHNE ARKASI,SAHNE ARKASI,BACKSTAGE,HINTER DER BÜHNE,ENTRE BASTIDORES,EN COULISSES
+Ekipman kuleleri: 22 parça söküm.,Ekipman kuleleri: 22 parça söküm.,Equipment towers: dismantle 22 pieces.,Technik-Türme: 22 Teile.,Torres de equipo: desmonta 22 piezas.,Tours de matériel : démonte 22 pièces.
+NEON ZİNCİR,NEON ZİNCİR,NEON CHAIN,NEONKETTE,CADENA DE NEÓN,COMBO NÉON
+15'lik combo — ışıklar üstünde.,15'lik combo — ışıklar üstünde.,A 15 streak — up in the lights.,15er-Serie — über den Lichtern.,Racha de 15 — sobre las luces.,Série de 15 — au-dessus des lumières.
+KORUMA HATTI,KORUMA HATTI,SECURITY LINE,SICHERHEITSLINIE,CORDÓN DE SEGURIDAD,CORDON DE SÉCURITÉ
+Güvenlik duvarı: 21 bop.,Güvenlik duvarı: 21 bop.,The security wall: 21 bops.,Die Security-Mauer: 21 Bops.,El muro de seguridad: 21 golpes.,Le mur de sécurité : 21 bops.
+VAC-O-MATIC AÇILIYOR,VAC-O-MATIC AÇILIYOR,VAC-O-MATIC POWERS UP,VAC-O-MATIC ERWACHT,VAC-O-MATIC SE ENCIENDE,VAC-O-MATIC S'ALLUME
+"Fırıldağına yaklaşma — MESAFENİ KORU, fırsatta dal!","Fırıldağına yaklaşma — MESAFENİ KORU, fırsatta dal!","Don't approach the spin — KEEP YOUR DISTANCE, strike on pause!","Nicht an den Wirbel — ABSTAND HALTEN, in der Pause zuschlagen!",No te acerques al giro — GUARDA DISTANCIA y golpea en la pausa.,"N'approche pas la toupie — GARDE TES DISTANCES, frappe à la pause !"
+KAPANIŞ HAVAİ FİŞEĞİ,KAPANIŞ HAVAİ FİŞEĞİ,CLOSING FIREWORKS,ABSCHLUSSFEUERWERK,FUEGOS DE CIERRE,FEU D'ARTIFICE FINAL
+Büyük final hazırlığı: 29 parça.,Büyük final hazırlığı: 29 parça.,Prep for the big finale: 29 pieces.,Vorbereitung fürs Finale: 29 Teile.,Prepara el gran final: 29 piezas.,Prépare le grand final : 29 pièces.
+ÇATI TURU,ÇATI TURU,ROOFTOP TOUR,DACHTOUR,TOUR POR LA AZOTEA,TOUR DU TOIT
+Tüm çatıyı dolaş: 31 karmaşa puanı.,Tüm çatıyı dolaş: 31 karmaşa puanı.,Tour the whole roof: 31 chaos points.,Übers ganze Dach: 31 Chaospunkte.,Recorre toda la azotea: 31 puntos.,Fais le tour du toit : 31 points de chaos.
+STROBE ZİNCİRİ,STROBE ZİNCİRİ,STROBE CHAIN,STROBOKETTE,CADENA DE FLASHES,COMBO STROBOSCOPE
+19'luk combo — flaşlara aldanma.,19'luk combo — flaşlara aldanma.,A 19 streak — don't trust the flashes.,19er-Serie — trau den Blitzen nicht.,Racha de 19 — no te fíes de los flashes.,Série de 19 — méfie-toi des flashs.
+ÇATI DERBİSİ,ÇATI DERBİSİ,ROOFTOP DERBY,DACH-DERBY,DERBI DE LA AZOTEA,DERBY DU TOIT
+Parti taştı: 26 bop.,Parti taştı: 26 bop.,The party overflowed: 26 bops.,Die Party läuft über: 26 Bops.,La fiesta se desborda: 26 golpes.,La fête déborde : 26 bops.
+VAKUM RÖVANŞI,VAKUM RÖVANŞI,VACUUM REMATCH,STAUBSAUGER-REVANCHE,REVANCHA DE LA ASPIRADORA,REVANCHE DE L'ASPIRATEUR
+Vac-O-Matic hızlandı — dönüşü daha uzun sürüyor.,Vac-O-Matic hızlandı — dönüşü daha uzun sürüyor.,Vac-O-Matic sped up — its spin lasts longer.,Vac-O-Matic ist schneller — der Wirbel dauert länger.,Vac-O-Matic se aceleró — su giro dura más.,Vac-O-Matic accélère — sa toupie dure plus.
+ŞAFAK NÖBETİ,ŞAFAK NÖBETİ,DAWN WATCH,MORGENWACHE,GUARDIA DEL ALBA,VEILLE DE L'AUBE
+Parti bitmek bilmiyor: 75 saniye dayan.,Parti bitmek bilmiyor: 75 saniye dayan.,The party won't end: survive 75 seconds.,Die Party endet nie: 75 Sekunden.,La fiesta no acaba: aguanta 75 s.,La fête ne s'arrête pas : survis 75 s.
+ÇATI REKORU,ÇATI REKORU,ROOFTOP RECORD,DACHREKORD,RÉCORD DE LA AZOTEA,RECORD DU TOIT
+Blip City tarihi: 35 parça enkaz.,Blip City tarihi: 35 parça enkaz.,Blip City history: 35 pieces of rubble.,Blip-City-Geschichte: 35 Trümmerteile.,Historia de Blip City: 35 escombros.,L'histoire de Blip City : 35 débris.
+SON DANS,SON DANS,LAST DANCE,LETZTER TANZ,ÚLTIMO BAILE,DERNIÈRE DANSE
+24'lük combo — şehir seni izliyor.,24'lük combo — şehir seni izliyor.,A 24 streak — the city is watching.,24er-Serie — die Stadt sieht zu.,Racha de 24 — la ciudad te mira.,Série de 24 — la ville te regarde.
+HERKES ÇATIDA,HERKES ÇATIDA,EVERYONE ON THE ROOF,ALLE AUFS DACH,TODOS A LA AZOTEA,TOUS SUR LE TOIT
+Final kalabalığı: 31 bop.,Final kalabalığı: 31 bop.,The final crowd: 31 bops.,Die finale Menge: 31 Bops.,La multitud final: 31 golpes.,La foule finale : 31 bops.
+BÜYÜK FİNAL,BÜYÜK FİNAL,THE GRAND FINALE,DAS GROSSE FINALE,EL GRAN FINAL,LE GRAND FINALE
+Vac-O-Matic'in son dönüşü. Blip City'yi kurtar!,Vac-O-Matic'in son dönüşü. Blip City'yi kurtar!,Vac-O-Matic's last spin. Save Blip City!,Vac-O-Matics letzter Wirbel. Rette Blip City!,El último giro de Vac-O-Matic. ¡Salva Blip City!,La dernière toupie de Vac-O-Matic. Sauve Blip City !
+BSH_STYLE_EARN,+%d STİL PUANI  ·  TOPLAM %d,+%d STYLE POINTS  ·  TOTAL %d,+%d STILPUNKTE  ·  GESAMT %d,+%d PUNTOS DE ESTILO  ·  TOTAL %d,+%d POINTS DE STYLE  ·  TOTAL %d
+BSH_COSTUMES_HDR,KOSTÜMLER  ·  STİL PUANI: %d,COSTUMES  ·  STYLE POINTS: %d,KOSTÜME  ·  STILPUNKTE: %d,TRAJES  ·  PUNTOS DE ESTILO: %d,COSTUMES  ·  POINTS DE STYLE : %d
+SHELL_CR_BY,Bir Umuty oyunu.,An Umuty game.,Ein Umuty-Spiel.,Un juego de Umuty.,Un jeu Umuty.
+SHELL_CR_MUSIC,— MÜZİK —,— MUSIC —,— MUSIK —,— MÚSICA —,— MUSIQUE —
+SHELL_CR_ART,— SANAT & SES —,— ART & SOUND —,— GRAFIK & TON —,— ARTE Y SONIDO —,— ART & SON —
+SHELL_CR_ART_1,"Kenney (kenney.nl) — CC0 karakterler, modeller ve ses efektleri","Kenney (kenney.nl) — CC0 characters, models and sound effects","Kenney (kenney.nl) — CC0-Figuren, Modelle und Soundeffekte","Kenney (kenney.nl) — personajes, modelos y efectos de sonido CC0","Kenney (kenney.nl) — personnages, modèles et effets sonores CC0"
+SHELL_CR_ART_2,Prosedürel doku ve sahneler: Umuty,Procedural textures and scenes: Umuty,Prozedurale Texturen und Szenen: Umuty,Texturas y escenas procedurales: Umuty,Textures et scènes procédurales : Umuty
+SHELL_CR_FONTS,— YAZI TİPLERİ —,— FONTS —,— SCHRIFTARTEN —,— TIPOGRAFÍAS —,— POLICES —
+SHELL_CR_ENGINE,— MOTOR —,— ENGINE —,— ENGINE —,— MOTOR —,— MOTEUR —
+SHELL_CR_THANKS,Teşekkürler: seyircilerimize. 📺,Thanks: to our audience. 📺,Danke: an unser Publikum. 📺,Gracias: a nuestro público. 📺,Merci : à notre public. 📺
+SHELL_PRIVACY,GİZLİLİK,PRIVACY,DATENSCHUTZ,PRIVACIDAD,CONFIDENTIALITÉ
+SHELL_PRIVACY_1,Bu oyun HİÇBİR kişisel veri toplamaz.,This game collects NO personal data.,Dieses Spiel sammelt KEINE personenbezogenen Daten.,Este juego NO recopila datos personales.,Ce jeu ne collecte AUCUNE donnée personnelle.
+SHELL_PRIVACY_2,İnternet bağlantısı kullanılmaz; reklam ve analiz yoktur.,No internet connection is used; there are no ads or analytics.,"Keine Internetverbindung; keine Werbung, keine Analyse.",No se usa conexión a internet; sin anuncios ni analíticas.,Aucune connexion internet ; ni publicité ni analyse.
+SHELL_PRIVACY_3,Kayıtlarınız yalnız cihazınızda tutulur ve oyunu silince gider.,Your saves stay on your device and are removed with the game.,Spielstände bleiben auf dem Gerät und werden mit dem Spiel gelöscht.,Tus partidas quedan en el dispositivo y se borran con el juego.,Vos sauvegardes restent sur l'appareil et disparaissent avec le jeu.
+SHELL_PRIVACY_4,Veri sorumlusu: Umut Amal · Türkiye · umutamalusa@gmail.com,Data controller: Umut Amal · Türkiye · umutamalusa@gmail.com,Verantwortlicher: Umut Amal · Türkiye · umutamalusa@gmail.com,Responsable: Umut Amal · Türkiye · umutamalusa@gmail.com,Responsable du traitement : Umut Amal · Türkiye · umutamalusa@gmail.com
+SHELL_NOADS,REKLAMSIZ SÜRÜM,REMOVE ADS,WERBEFREI,SIN ANUNCIOS,SANS PUBLICITÉ
+SHELL_NOADS_OWNED,✓ REKLAMSIZ — TEŞEKKÜRLER,✓ AD-FREE — THANK YOU,✓ WERBEFREI — DANKE,✓ SIN ANUNCIOS — GRACIAS,✓ SANS PUB — MERCI
+SHELL_RESTORE,Satın alımı geri yükle,Restore purchase,Kauf wiederherstellen,Restaurar compra,Restaurer l'achat
+ZIPLA,ZIPLA,JUMP,SPRUNG,SALTO,SAUT
+YUMRUK,YUMRUK,PUNCH,SCHLAG,PUÑO,COUP
+CAN,CAN,HP,LP,PV,PV
+YIKIM,YIKIM,DESTRUCTION,ZERSTÖRUNG,DEMOLICIÓN,DESTRUCTION
+COMBO,COMBO,COMBO,COMBO,COMBO,COMBO
+KAVGA,KAVGA,BRAWL,SCHLÄGEREI,PELEA,BAGARRE
+KAÇIŞ,KAÇIŞ,ESCAPE,FLUCHT,HUIDA,FUITE
+HAYATTA KAL,HAYATTA KAL,SURVIVE,ÜBERLEBEN,SOBREVIVE,SURVIS
+PATRON,PATRON,BOSS,BOSS,JEFE,BOSS
+GÖREV,GÖREV,MISSION,MISSION,MISIÓN,MISSION
+TAMAM! %s,TAMAM! %s,CLEARED! %s,GESCHAFFT! %s,¡LOGRADO! %s,RÉUSSI ! %s
+MADALYASIZ,MADALYASIZ,NO MEDAL,OHNE MEDAILLE,SIN MEDALLA,SANS MÉDAILLE
+BÖLGE,BÖLGE,DISTRICT,BEZIRK,DISTRITO,QUARTIER
+KOSTÜMLER,KOSTÜMLER,COSTUMES,KOSTÜME,DISFRACES,COSTUMES
+KAPAT,KAPAT,CLOSE,SCHLIESSEN,CERRAR,FERMER
+Altın,Altın,Gold,Gold,Oro,Or
+Bakır,Bakır,Copper,Kupfer,Cobre,Cuivre
+Bulut,Bulut,Cloud,Wolke,Nube,Nuage
+Desenli Bal,Desenli Bal,Patterned Honey,Gemustert Honig,Miel estampado,Miel à motifs
+Desenli Bordo,Desenli Bordo,Patterned Maroon,Gemustert Bordeaux,Granate estampado,Bordeaux à motifs
+Desenli Deniz,Desenli Deniz,Patterned Sea,Gemustert Meer,Mar estampado,Mer à motifs
+Desenli Erguvan,Desenli Erguvan,Patterned Magenta,Gemustert Magenta,Magenta estampado,Magenta à motifs
+Desenli Fıstık,Desenli Fıstık,Patterned Pistachio,Gemustert Pistazie,Pistacho estampado,Pistache à motifs
+Desenli Gök,Desenli Gök,Patterned Sky,Gemustert Himmel,Cielo estampado,Ciel à motifs
+Desenli Gül,Desenli Gül,Patterned Rose,Gemustert Rosé,Rosa estampado,Rose à motifs
+Desenli Kehribar,Desenli Kehribar,Patterned Amber,Gemustert Bernstein,Ámbar estampado,Ambre à motifs
+Desenli Kiraz,Desenli Kiraz,Patterned Cherry,Gemustert Kirsche,Cereza estampado,Cerise à motifs
+Desenli Kum,Desenli Kum,Patterned Sand,Gemustert Sand,Arena estampado,Sable à motifs
+Desenli Kızıl,Desenli Kızıl,Patterned Crimson,Gemustert Karmesin,Carmesí estampado,Cramoisi à motifs
+Desenli Lacivert,Desenli Lacivert,Patterned Navy,Gemustert Marineblau,Marino estampado,Marine à motifs
+Desenli Leylak,Desenli Leylak,Patterned Lilac,Gemustert Flieder,Lila estampado,Lilas à motifs
+Desenli Limon,Desenli Limon,Patterned Lemon,Gemustert Zitrone,Limón estampado,Citron à motifs
+Desenli Mavi,Desenli Mavi,Patterned Blue,Gemustert Blau,Azul estampado,Bleu à motifs
+Desenli Mor,Desenli Mor,Patterned Violet,Gemustert Violett,Violeta estampado,Violet à motifs
+Desenli Nane,Desenli Nane,Patterned Mint,Gemustert Minze,Menta estampado,Menthe à motifs
+Desenli Pas,Desenli Pas,Patterned Rust,Gemustert Rost,Óxido estampado,Rouille à motifs
+Desenli Turkuaz,Desenli Turkuaz,Patterned Turquoise,Gemustert Türkis,Turquesa estampado,Turquoise à motifs
+Desenli Turuncu,Desenli Turuncu,Patterned Orange,Gemustert Orange,Naranja estampado,Orange à motifs
+Desenli Yeşil,Desenli Yeşil,Patterned Green,Gemustert Grün,Verde estampado,Vert à motifs
+Desenli Zümrüt,Desenli Zümrüt,Patterned Emerald,Gemustert Smaragd,Esmeralda estampado,Émeraude à motifs
+Desenli Çivit,Desenli Çivit,Patterned Indigo,Gemustert Indigo,Índigo estampado,Indigo à motifs
+Desenli Şeker,Desenli Şeker,Patterned Candy,Gemustert Bonbon,Caramelo estampado,Bonbon à motifs
+Gümüş,Gümüş,Silver,Silber,Plata,Argent
+Işıldayan Bal,Işıldayan Bal,Glowing Honey,Leuchtend Honig,Miel luminoso,Miel lumineux
+Işıldayan Bordo,Işıldayan Bordo,Glowing Maroon,Leuchtend Bordeaux,Granate luminoso,Bordeaux lumineux
+Işıldayan Deniz,Işıldayan Deniz,Glowing Sea,Leuchtend Meer,Mar luminoso,Mer lumineux
+Işıldayan Erguvan,Işıldayan Erguvan,Glowing Magenta,Leuchtend Magenta,Magenta luminoso,Magenta lumineux
+Işıldayan Fıstık,Işıldayan Fıstık,Glowing Pistachio,Leuchtend Pistazie,Pistacho luminoso,Pistache lumineux
+Işıldayan Gök,Işıldayan Gök,Glowing Sky,Leuchtend Himmel,Cielo luminoso,Ciel lumineux
+Işıldayan Gül,Işıldayan Gül,Glowing Rose,Leuchtend Rosé,Rosa luminoso,Rose lumineux
+Işıldayan Kehribar,Işıldayan Kehribar,Glowing Amber,Leuchtend Bernstein,Ámbar luminoso,Ambre lumineux
+Işıldayan Kiraz,Işıldayan Kiraz,Glowing Cherry,Leuchtend Kirsche,Cereza luminoso,Cerise lumineux
+Işıldayan Kum,Işıldayan Kum,Glowing Sand,Leuchtend Sand,Arena luminoso,Sable lumineux
+Işıldayan Kızıl,Işıldayan Kızıl,Glowing Crimson,Leuchtend Karmesin,Carmesí luminoso,Cramoisi lumineux
+Işıldayan Lacivert,Işıldayan Lacivert,Glowing Navy,Leuchtend Marineblau,Marino luminoso,Marine lumineux
+Işıldayan Leylak,Işıldayan Leylak,Glowing Lilac,Leuchtend Flieder,Lila luminoso,Lilas lumineux
+Işıldayan Limon,Işıldayan Limon,Glowing Lemon,Leuchtend Zitrone,Limón luminoso,Citron lumineux
+Işıldayan Mavi,Işıldayan Mavi,Glowing Blue,Leuchtend Blau,Azul luminoso,Bleu lumineux
+Işıldayan Mor,Işıldayan Mor,Glowing Violet,Leuchtend Violett,Violeta luminoso,Violet lumineux
+Işıldayan Nane,Işıldayan Nane,Glowing Mint,Leuchtend Minze,Menta luminoso,Menthe lumineux
+Işıldayan Pas,Işıldayan Pas,Glowing Rust,Leuchtend Rost,Óxido luminoso,Rouille lumineux
+Işıldayan Turkuaz,Işıldayan Turkuaz,Glowing Turquoise,Leuchtend Türkis,Turquesa luminoso,Turquoise lumineux
+Işıldayan Turuncu,Işıldayan Turuncu,Glowing Orange,Leuchtend Orange,Naranja luminoso,Orange lumineux
+Işıldayan Yeşil,Işıldayan Yeşil,Glowing Green,Leuchtend Grün,Verde luminoso,Vert lumineux
+Işıldayan Zümrüt,Işıldayan Zümrüt,Glowing Emerald,Leuchtend Smaragd,Esmeralda luminoso,Émeraude lumineux
+Işıldayan Çivit,Işıldayan Çivit,Glowing Indigo,Leuchtend Indigo,Índigo luminoso,Indigo lumineux
+Işıldayan Şeker,Işıldayan Şeker,Glowing Candy,Leuchtend Bonbon,Caramelo luminoso,Bonbon lumineux
+Krem,Krem,Cream,Creme,Crema,Crème
+Kömür,Kömür,Charcoal,Kohle,Carbón,Charbon
+Mat Bal,Mat Bal,Matte Honey,Matt Honig,Miel mate,Miel mat
+Mat Bordo,Mat Bordo,Matte Maroon,Matt Bordeaux,Granate mate,Bordeaux mat
+Mat Deniz,Mat Deniz,Matte Sea,Matt Meer,Mar mate,Mer mat
+Mat Erguvan,Mat Erguvan,Matte Magenta,Matt Magenta,Magenta mate,Magenta mat
+Mat Fıstık,Mat Fıstık,Matte Pistachio,Matt Pistazie,Pistacho mate,Pistache mat
+Mat Gök,Mat Gök,Matte Sky,Matt Himmel,Cielo mate,Ciel mat
+Mat Gül,Mat Gül,Matte Rose,Matt Rosé,Rosa mate,Rose mat
+Mat Kehribar,Mat Kehribar,Matte Amber,Matt Bernstein,Ámbar mate,Ambre mat
+Mat Kiraz,Mat Kiraz,Matte Cherry,Matt Kirsche,Cereza mate,Cerise mat
+Mat Kum,Mat Kum,Matte Sand,Matt Sand,Arena mate,Sable mat
+Mat Kızıl,Mat Kızıl,Matte Crimson,Matt Karmesin,Carmesí mate,Cramoisi mat
+Mat Lacivert,Mat Lacivert,Matte Navy,Matt Marineblau,Marino mate,Marine mat
+Mat Leylak,Mat Leylak,Matte Lilac,Matt Flieder,Lila mate,Lilas mat
+Mat Limon,Mat Limon,Matte Lemon,Matt Zitrone,Limón mate,Citron mat
+Mat Mavi,Mat Mavi,Matte Blue,Matt Blau,Azul mate,Bleu mat
+Mat Mor,Mat Mor,Matte Violet,Matt Violett,Violeta mate,Violet mat
+Mat Nane,Mat Nane,Matte Mint,Matt Minze,Menta mate,Menthe mat
+Mat Pas,Mat Pas,Matte Rust,Matt Rost,Óxido mate,Rouille mat
+Mat Turkuaz,Mat Turkuaz,Matte Turquoise,Matt Türkis,Turquesa mate,Turquoise mat
+Mat Turuncu,Mat Turuncu,Matte Orange,Matt Orange,Naranja mate,Orange mat
+Mat Yeşil,Mat Yeşil,Matte Green,Matt Grün,Verde mate,Vert mat
+Mat Zümrüt,Mat Zümrüt,Matte Emerald,Matt Smaragd,Esmeralda mate,Émeraude mat
+Mat Çivit,Mat Çivit,Matte Indigo,Matt Indigo,Índigo mate,Indigo mat
+Mat Şeker,Mat Şeker,Matte Candy,Matt Bonbon,Caramelo mate,Bonbon mat
+Mürekkep,Mürekkep,Ink,Tinte,Tinta,Encre
+Parlak Bal,Parlak Bal,Glossy Honey,Glänzend Honig,Miel brillante,Miel brillant
+Parlak Bordo,Parlak Bordo,Glossy Maroon,Glänzend Bordeaux,Granate brillante,Bordeaux brillant
+Parlak Deniz,Parlak Deniz,Glossy Sea,Glänzend Meer,Mar brillante,Mer brillant
+Parlak Erguvan,Parlak Erguvan,Glossy Magenta,Glänzend Magenta,Magenta brillante,Magenta brillant
+Parlak Fıstık,Parlak Fıstık,Glossy Pistachio,Glänzend Pistazie,Pistacho brillante,Pistache brillant
+Parlak Gök,Parlak Gök,Glossy Sky,Glänzend Himmel,Cielo brillante,Ciel brillant
+Parlak Gül,Parlak Gül,Glossy Rose,Glänzend Rosé,Rosa brillante,Rose brillant
+Parlak Kehribar,Parlak Kehribar,Glossy Amber,Glänzend Bernstein,Ámbar brillante,Ambre brillant
+Parlak Kiraz,Parlak Kiraz,Glossy Cherry,Glänzend Kirsche,Cereza brillante,Cerise brillant
+Parlak Kum,Parlak Kum,Glossy Sand,Glänzend Sand,Arena brillante,Sable brillant
+Parlak Kızıl,Parlak Kızıl,Glossy Crimson,Glänzend Karmesin,Carmesí brillante,Cramoisi brillant
+Parlak Lacivert,Parlak Lacivert,Glossy Navy,Glänzend Marineblau,Marino brillante,Marine brillant
+Parlak Leylak,Parlak Leylak,Glossy Lilac,Glänzend Flieder,Lila brillante,Lilas brillant
+Parlak Limon,Parlak Limon,Glossy Lemon,Glänzend Zitrone,Limón brillante,Citron brillant
+Parlak Mavi,Parlak Mavi,Glossy Blue,Glänzend Blau,Azul brillante,Bleu brillant
+Parlak Mor,Parlak Mor,Glossy Violet,Glänzend Violett,Violeta brillante,Violet brillant
+Parlak Nane,Parlak Nane,Glossy Mint,Glänzend Minze,Menta brillante,Menthe brillant
+Parlak Pas,Parlak Pas,Glossy Rust,Glänzend Rost,Óxido brillante,Rouille brillant
+Parlak Turkuaz,Parlak Turkuaz,Glossy Turquoise,Glänzend Türkis,Turquesa brillante,Turquoise brillant
+Parlak Turuncu,Parlak Turuncu,Glossy Orange,Glänzend Orange,Naranja brillante,Orange brillant
+Parlak Yeşil,Parlak Yeşil,Glossy Green,Glänzend Grün,Verde brillante,Vert brillant
+Parlak Zümrüt,Parlak Zümrüt,Glossy Emerald,Glänzend Smaragd,Esmeralda brillante,Émeraude brillant
+Parlak Çivit,Parlak Çivit,Glossy Indigo,Glänzend Indigo,Índigo brillante,Indigo brillant
+Parlak Şeker,Parlak Şeker,Glossy Candy,Glänzend Bonbon,Caramelo brillante,Bonbon brillant
+Prizma,Prizma,Prism,Prisma,Prisma,Prisme
+HIZ,HIZ,SPEED,TEMPO,VELOCIDAD,VITESSE
+KOMBO,KOMBO,COMBO,COMBO,COMBO,COMBO
+MENZİL,MENZİL,RANGE,REICHWEITE,ALCANCE,PORTÉE
+KUŞANILDI,KUŞANILDI,EQUIPPED,AUSGERÜSTET,EQUIPADO,ÉQUIPÉ
+DOKUN → KUŞAN,DOKUN → KUŞAN,TAP → EQUIP,TIPPEN → AUSRÜSTEN,TOCA → EQUIPAR,TOUCHE → ÉQUIPER
+KİLİT: %d STİL P.,KİLİT: %d STİL P.,LOCKED: %d STYLE P.,GESPERRT: %d STIL-P.,BLOQUEADO: %d P. ESTILO,VERROUILLÉ : %d P. STYLE
+BSH_STATS,%d KASA · %d VATANDAŞ · %d TOPLAMA · EN İYİ KOMBO %d,%d CRATES · %d CITIZENS · %d PICKUPS · BEST COMBO %d,%d KISTEN · %d BÜRGER · %d AUFSAMMLER · BESTE COMBO %d,%d CAJAS · %d CIUDADANOS · %d RECOGIDAS · MEJOR COMBO %d,%d CAISSES · %d CITOYENS · %d RAMASSAGES · MEILLEUR COMBO %d
+SHELL_CR_MUSIC_OWN,"Müzik © Umuty — özgün, kod ile bestelendi.","Music © Umuty — original, composed in code.","Musik © Umuty — original, im Code komponiert.","Música © Umuty — original, compuesta en código.","Musique © Umuty — originale, composée en code."
+Ağır bir Foreman Bot dar sokakta seni bekliyor.,Ağır bir Foreman Bot dar sokakta seni bekliyor.,A heavy Foreman Bot is waiting for you in the alley.,Ein schwerer Foreman Bot wartet in der Gasse auf dich.,Un pesado Foreman Bot te espera en el callejón.,Un lourd Foreman Bot t'attend dans la ruelle.
+Dar sokakta bütün Tidy Bot'ları devir.,Dar sokakta bütün Tidy Bot'ları devir.,Knock down every Tidy Bot in the alley.,Mach jeden Tidy Bot in der Gasse platt.,Derriba a todos los Tidy Bot en el callejón.,Renverse tous les Tidy Bots dans la ruelle.
+Dar sokakta tezgâhları paramparça et — kamera sende!,Dar sokakta tezgâhları paramparça et — kamera sende!,Smash the stalls in the alley — you're on camera!,Zertrümmere die Stände in der Gasse — du bist auf Sendung!,"¡Destroza los puestos en el callejón, estás en cámara!",Démolis les étals — tu es à l'antenne !
+Daralan alanda dar sokakta ayakta kal.,Daralan alanda dar sokakta ayakta kal.,Stay standing in the alley as the area shrinks.,"Bleib stehen, während sich die Fläche in der Gasse verengt.",Aguanta de pie en el callejón mientras la zona se reduce.,Reste debout dans la ruelle pendant que la zone se réduit.
+"Ortalığı karıştır, sonra dar sokakta çıkışa koş.","Ortalığı karıştır, sonra dar sokakta çıkışa koş.","Cause chaos, then run for the exit in the alley.",Mach Chaos und renn dann in der Gasse zum Ausgang.,Arma el caos y luego corre a la salida en el callejón.,Sème le chaos puis cours vers la sortie dans la ruelle.
+Zinciri kırma. Dar sokakta akışta kal.,Zinciri kırma. Dar sokakta akışta kal.,Don't break the chain. Keep the flow going in the alley.,Brich die Kette nicht. Bleib in der Gasse im Fluss.,No rompas la cadena. Mantén el ritmo en el callejón.,Ne brise pas la chaîne. Garde le rythme dans la ruelle.
+Ağır bir Foreman Bot fabrikada seni bekliyor.,Ağır bir Foreman Bot fabrikada seni bekliyor.,A heavy Foreman Bot is waiting for you in the factory.,Ein schwerer Foreman Bot wartet in der Fabrik auf dich.,Un pesado Foreman Bot te espera en la fábrica.,Un lourd Foreman Bot t'attend à l'usine.
+Fabrikada bütün Tidy Bot'ları devir.,Fabrikada bütün Tidy Bot'ları devir.,Knock down every Tidy Bot in the factory.,Mach jeden Tidy Bot in der Fabrik platt.,Derriba a todos los Tidy Bot en la fábrica.,Renverse tous les Tidy Bots à l'usine.
+Fabrikada varilleri paramparça et — kamera sende!,Fabrikada varilleri paramparça et — kamera sende!,Smash the barrels in the factory — you're on camera!,Zertrümmere die Fässer in der Fabrik — du bist auf Sendung!,"¡Destroza los barriles en la fábrica, estás en cámara!",Démolis les barils — tu es à l'antenne !
+Daralan alanda fabrikada ayakta kal.,Daralan alanda fabrikada ayakta kal.,Stay standing in the factory as the area shrinks.,"Bleib stehen, während sich die Fläche in der Fabrik verengt.",Aguanta de pie en la fábrica mientras la zona se reduce.,Reste debout à l'usine pendant que la zone se réduit.
+"Ortalığı karıştır, sonra fabrikada çıkışa koş.","Ortalığı karıştır, sonra fabrikada çıkışa koş.","Cause chaos, then run for the exit in the factory.",Mach Chaos und renn dann in der Fabrik zum Ausgang.,Arma el caos y luego corre a la salida en la fábrica.,Sème le chaos puis cours vers la sortie à l'usine.
+Zinciri kırma. Fabrikada akışta kal.,Zinciri kırma. Fabrikada akışta kal.,Don't break the chain. Keep the flow going in the factory.,Brich die Kette nicht. Bleib in der Fabrik im Fluss.,No rompas la cadena. Mantén el ritmo en la fábrica.,Ne brise pas la chaîne. Garde le rythme à l'usine.
+Ağır bir Foreman Bot kampüste seni bekliyor.,Ağır bir Foreman Bot kampüste seni bekliyor.,A heavy Foreman Bot is waiting for you in the campus.,Ein schwerer Foreman Bot wartet auf dem Campus auf dich.,Un pesado Foreman Bot te espera en el campus.,Un lourd Foreman Bot t'attend dans le campus.
+Kampüste bütün Tidy Bot'ları devir.,Kampüste bütün Tidy Bot'ları devir.,Knock down every Tidy Bot in the campus.,Mach jeden Tidy Bot auf dem Campus platt.,Derriba a todos los Tidy Bot en el campus.,Renverse tous les Tidy Bots dans le campus.
+Kampüste masaları paramparça et — kamera sende!,Kampüste masaları paramparça et — kamera sende!,Smash the tables in the campus — you're on camera!,Zertrümmere die Tische auf dem Campus — du bist auf Sendung!,"¡Destroza las mesas en el campus, estás en cámara!",Démolis les tables — tu es à l'antenne !
+Daralan alanda kampüste ayakta kal.,Daralan alanda kampüste ayakta kal.,Stay standing in the campus as the area shrinks.,"Bleib stehen, während sich die Fläche auf dem Campus verengt.",Aguanta de pie en el campus mientras la zona se reduce.,Reste debout dans le campus pendant que la zone se réduit.
+"Ortalığı karıştır, sonra kampüste çıkışa koş.","Ortalığı karıştır, sonra kampüste çıkışa koş.","Cause chaos, then run for the exit in the campus.",Mach Chaos und renn dann auf dem Campus zum Ausgang.,Arma el caos y luego corre a la salida en el campus.,Sème le chaos puis cours vers la sortie dans le campus.
+Zinciri kırma. Kampüste akışta kal.,Zinciri kırma. Kampüste akışta kal.,Don't break the chain. Keep the flow going in the campus.,Brich die Kette nicht. Bleib auf dem Campus im Fluss.,No rompas la cadena. Mantén el ritmo en el campus.,Ne brise pas la chaîne. Garde le rythme dans le campus.
+Ağır bir Foreman Bot neon caddede seni bekliyor.,Ağır bir Foreman Bot neon caddede seni bekliyor.,A heavy Foreman Bot is waiting for you in neon street.,Ein schwerer Foreman Bot wartet in der Neonstrasse auf dich.,Un pesado Foreman Bot te espera en la calle de neón.,Un lourd Foreman Bot t'attend dans la rue néon.
+Neon caddede bütün Tidy Bot'ları devir.,Neon caddede bütün Tidy Bot'ları devir.,Knock down every Tidy Bot in neon street.,Mach jeden Tidy Bot in der Neonstrasse platt.,Derriba a todos los Tidy Bot en la calle de neón.,Renverse tous les Tidy Bots dans la rue néon.
+Neon caddede panoları paramparça et — kamera sende!,Neon caddede panoları paramparça et — kamera sende!,Smash the billboards in neon street — you're on camera!,Zertrümmere die Tafeln in der Neonstrasse — du bist auf Sendung!,"¡Destroza los carteles en la calle de neón, estás en cámara!",Démolis les panneaux — tu es à l'antenne !
+Daralan alanda neon caddede ayakta kal.,Daralan alanda neon caddede ayakta kal.,Stay standing in neon street as the area shrinks.,"Bleib stehen, während sich die Fläche in der Neonstrasse verengt.",Aguanta de pie en la calle de neón mientras la zona se reduce.,Reste debout dans la rue néon pendant que la zone se réduit.
+"Ortalığı karıştır, sonra neon caddede çıkışa koş.","Ortalığı karıştır, sonra neon caddede çıkışa koş.","Cause chaos, then run for the exit in neon street.",Mach Chaos und renn dann in der Neonstrasse zum Ausgang.,Arma el caos y luego corre a la salida en la calle de neón.,Sème le chaos puis cours vers la sortie dans la rue néon.
+Zinciri kırma. Neon caddede akışta kal.,Zinciri kırma. Neon caddede akışta kal.,Don't break the chain. Keep the flow going in neon street.,Brich die Kette nicht. Bleib in der Neonstrasse im Fluss.,No rompas la cadena. Mantén el ritmo en la calle de neón.,Ne brise pas la chaîne. Garde le rythme dans la rue néon.
+Ağır bir Foreman Bot rıhtımda seni bekliyor.,Ağır bir Foreman Bot rıhtımda seni bekliyor.,A heavy Foreman Bot is waiting for you in the docks.,Ein schwerer Foreman Bot wartet an den Docks auf dich.,Un pesado Foreman Bot te espera en el muelle.,Un lourd Foreman Bot t'attend dans les quais.
+Rıhtımda bütün Tidy Bot'ları devir.,Rıhtımda bütün Tidy Bot'ları devir.,Knock down every Tidy Bot in the docks.,Mach jeden Tidy Bot an den Docks platt.,Derriba a todos los Tidy Bot en el muelle.,Renverse tous les Tidy Bots dans les quais.
+Rıhtımda sandıkları paramparça et — kamera sende!,Rıhtımda sandıkları paramparça et — kamera sende!,Smash the crates in the docks — you're on camera!,Zertrümmere die Kisten an den Docks — du bist auf Sendung!,"¡Destroza las cajas en el muelle, estás en cámara!",Démolis les caisses — tu es à l'antenne !
+Daralan alanda rıhtımda ayakta kal.,Daralan alanda rıhtımda ayakta kal.,Stay standing in the docks as the area shrinks.,"Bleib stehen, während sich die Fläche an den Docks verengt.",Aguanta de pie en el muelle mientras la zona se reduce.,Reste debout dans les quais pendant que la zone se réduit.
+"Ortalığı karıştır, sonra rıhtımda çıkışa koş.","Ortalığı karıştır, sonra rıhtımda çıkışa koş.","Cause chaos, then run for the exit in the docks.",Mach Chaos und renn dann an den Docks zum Ausgang.,Arma el caos y luego corre a la salida en el muelle.,Sème le chaos puis cours vers la sortie dans les quais.
+Zinciri kırma. Rıhtımda akışta kal.,Zinciri kırma. Rıhtımda akışta kal.,Don't break the chain. Keep the flow going in the docks.,Brich die Kette nicht. Bleib an den Docks im Fluss.,No rompas la cadena. Mantén el ritmo en el muelle.,Ne brise pas la chaîne. Garde le rythme dans les quais.
+Ağır bir Foreman Bot sahilde seni bekliyor.,Ağır bir Foreman Bot sahilde seni bekliyor.,A heavy Foreman Bot is waiting for you in the beach.,Ein schwerer Foreman Bot wartet am Strand auf dich.,Un pesado Foreman Bot te espera en la playa.,Un lourd Foreman Bot t'attend dans la plage.
+Sahilde bütün Tidy Bot'ları devir.,Sahilde bütün Tidy Bot'ları devir.,Knock down every Tidy Bot in the beach.,Mach jeden Tidy Bot am Strand platt.,Derriba a todos los Tidy Bot en la playa.,Renverse tous les Tidy Bots dans la plage.
+Sahilde şezlongları paramparça et — kamera sende!,Sahilde şezlongları paramparça et — kamera sende!,Smash the loungers in the beach — you're on camera!,Zertrümmere die Liegen am Strand — du bist auf Sendung!,"¡Destroza las tumbonas en la playa, estás en cámara!",Démolis les transats — tu es à l'antenne !
+Daralan alanda sahilde ayakta kal.,Daralan alanda sahilde ayakta kal.,Stay standing in the beach as the area shrinks.,"Bleib stehen, während sich die Fläche am Strand verengt.",Aguanta de pie en la playa mientras la zona se reduce.,Reste debout dans la plage pendant que la zone se réduit.
+"Ortalığı karıştır, sonra sahilde çıkışa koş.","Ortalığı karıştır, sonra sahilde çıkışa koş.","Cause chaos, then run for the exit in the beach.",Mach Chaos und renn dann am Strand zum Ausgang.,Arma el caos y luego corre a la salida en la playa.,Sème le chaos puis cours vers la sortie dans la plage.
+Zinciri kırma. Sahilde akışta kal.,Zinciri kırma. Sahilde akışta kal.,Don't break the chain. Keep the flow going in the beach.,Brich die Kette nicht. Bleib am Strand im Fluss.,No rompas la cadena. Mantén el ritmo en la playa.,Ne brise pas la chaîne. Garde le rythme dans la plage.
+Ağır bir Foreman Bot terminalde seni bekliyor.,Ağır bir Foreman Bot terminalde seni bekliyor.,A heavy Foreman Bot is waiting for you in the terminal.,Ein schwerer Foreman Bot wartet im Terminal auf dich.,Un pesado Foreman Bot te espera en la terminal.,Un lourd Foreman Bot t'attend dans le terminal.
+Terminalde bütün Tidy Bot'ları devir.,Terminalde bütün Tidy Bot'ları devir.,Knock down every Tidy Bot in the terminal.,Mach jeden Tidy Bot im Terminal platt.,Derriba a todos los Tidy Bot en la terminal.,Renverse tous les Tidy Bots dans le terminal.
+Terminalde bagajları paramparça et — kamera sende!,Terminalde bagajları paramparça et — kamera sende!,Smash the luggage in the terminal — you're on camera!,Zertrümmere das Gepäck im Terminal — du bist auf Sendung!,"¡Destroza el equipaje en la terminal, estás en cámara!",Démolis les bagages — tu es à l'antenne !
+Daralan alanda terminalde ayakta kal.,Daralan alanda terminalde ayakta kal.,Stay standing in the terminal as the area shrinks.,"Bleib stehen, während sich die Fläche im Terminal verengt.",Aguanta de pie en la terminal mientras la zona se reduce.,Reste debout dans le terminal pendant que la zone se réduit.
+"Ortalığı karıştır, sonra terminalde çıkışa koş.","Ortalığı karıştır, sonra terminalde çıkışa koş.","Cause chaos, then run for the exit in the terminal.",Mach Chaos und renn dann im Terminal zum Ausgang.,Arma el caos y luego corre a la salida en la terminal.,Sème le chaos puis cours vers la sortie dans le terminal.
+Zinciri kırma. Terminalde akışta kal.,Zinciri kırma. Terminalde akışta kal.,Don't break the chain. Keep the flow going in the terminal.,Brich die Kette nicht. Bleib im Terminal im Fluss.,No rompas la cadena. Mantén el ritmo en la terminal.,Ne brise pas la chaîne. Garde le rythme dans le terminal.
+AKIŞTA KAL,AKIŞTA KAL,KEEP THE FLOW,IM FLUSS BLEIBEN,MANTÉN EL RITMO,GARDE LE RYTHME
+ARA VERME,ARA VERME,NO BREAKS,KEINE PAUSE,SIN DESCANSO,SANS PAUSE
+AĞIR TOP,AĞIR TOP,HEAVY HITTER,SCHWERES GESCHÜTZ,ARTILLERÍA PESADA,GROSSE ARTILLERIE
+DAĞIT,DAĞIT,WRECK IT,ZERLEGEN,ARRÁSALO,DÉMOLIS TOUT
+KARŞILAŞMA,KARŞILAŞMA,SHOWDOWN,SHOWDOWN,ENFRENTAMIENTO,AFFRONTEMENT
+KAÇ,KAÇ,RUN,LAUF,CORRE,COURS
+MEYDAN OKUMA,MEYDAN OKUMA,CHALLENGE,HERAUSFORDERUNG,DESAFÍO,DÉFI
+PARÇALA,PARÇALA,SMASH,ZERSCHMETTERN,DESTROZA,FRACASSE
+SIKIŞTIN,SIKIŞTIN,CORNERED,IN DIE ENGE GETRIEBEN,ACORRALADO,ACCULÉ
+SIRA SENDE,SIRA SENDE,YOUR TURN,DU BIST DRAN,TE TOCA,À TON TOUR
+SON SÖZ,SON SÖZ,LAST WORD,DAS LETZTE WORT,LA ÚLTIMA PALABRA,LE DERNIER MOT
+TEK NEFES,TEK NEFES,ONE BREATH,EIN ATEMZUG,DE UN TIRÓN,D'UNE TRAITE
+TEMİZLİK,TEMİZLİK,CLEAN SWEEP,GROSSREINEMACHEN,LIMPIEZA TOTAL,GRAND NETTOYAGE
+ZİNCİR,ZİNCİR,CHAIN,KETTE,CADENA,CHAÎNE
+ÇIKIŞ NEREDE,ÇIKIŞ NEREDE,WHERE'S THE EXIT,WO IST DER AUSGANG,DÓNDE ESTÁ LA SALIDA,OÙ EST LA SORTIE
+BSH_BOSS,PATRON: %s,BOSS: %s,BOSS: %s,JEFE: %s,BOSS : %s

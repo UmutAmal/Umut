@@ -1,0 +1,10 @@
+{
+  "asset_id": "parkour_jump",
+  "game": "parkour-fail-simulator",
+  "generator": "scripts/generate_audio_placeholders.py",
+  "sample_rate": 22050,
+  "base_frequency": 460.0,
+  "duration_seconds": 0.16,
+  "bend": 75.0,
+  "license_status": "internal_original"
+}

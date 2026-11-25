@@ -1,13 +1,13 @@
-<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JoltNoodle Studio mark">
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Umuty mark">
   <defs>
-    <linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FF6B2C"/>
-      <stop offset="100%" stop-color="#29D3FF"/>
+    <linearGradient id="umutyMarkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B57"/>
+      <stop offset="100%" stop-color="#57E3FF"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="96" fill="#111217"/>
-  <rect x="76" y="76" width="360" height="360" rx="68" fill="url(#markGrad)"/>
-  <path d="M136 334 L136 150 L197 150 L244 256 L291 150 L352 150 L352 334 L294 334 L294 242 L252 327 L236 327 L194 242 L194 334 Z" fill="#111217"/>
-  <circle cx="342" cy="136" r="18" fill="#111217"/>
+  <rect width="512" height="512" rx="110" fill="#10141F"/>
+  <rect x="66" y="66" width="380" height="380" rx="88" fill="url(#umutyMarkGrad)"/>
+  <path d="M145 153 L145 327 Q145 397 216 397 Q287 397 287 327 L287 153 L238 153 L238 324 Q238 350 216 350 Q194 350 194 324 L194 153 Z" fill="#10141F"/>
+  <path d="M326 153 L326 397 L375 397 L375 153 Z" fill="#10141F"/>
+  <circle cx="351" cy="116" r="22" fill="#10141F"/>
 </svg>
-
