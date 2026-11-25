@@ -151,7 +151,11 @@ func ekle(tur_: String, miktar: int) -> Dictionary:
 	if alindi or tur_.is_empty() or miktar <= 0 or tur_ != tur:
 		return sonuc
 	var onceki := ilerleme
-	if tur == "skor":
+	# `skor` ve `seri` EN İYİ değeri tutar, birikmez.
+	# ÖLÇÜLDÜ: `seri` birikimliydi ve aynı gün beş zafer seri görevini
+	# dolduruyordu (1+1+1+1+1 ≥ 3) — oysa seri 1 gündü. Seri bir SAYAÇ değil
+	# bir DURUMdur; toplanırsa görev bedavaya gelir.
+	if tur == "skor" or tur == "seri":
 		ilerleme = maxi(ilerleme, miktar)
 	else:
 		ilerleme = mini(ilerleme + miktar, hedef)

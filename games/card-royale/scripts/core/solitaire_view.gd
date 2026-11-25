@@ -6,6 +6,8 @@ extends Node2D
 ## solitaire becomes ~120 lines instead of ~380.
 
 # metrics (a subclass may override in _metrics)
+const SeriEtkinlik := preload("res://scripts/systems/seri_etkinlik.gd")
+
 var CW := 88.0
 var CH := 123.2
 var GAP := 12.0
@@ -494,6 +496,11 @@ func _win() -> void:
 	var secs := int(_elapsed)
 	if bt == 0 or secs < bt:
 		Save.set_value(game_key() + "_best_time", secs)
+	# ── GÜNLÜK SERİ + HAFTALIK MEYDAN OKUMA ─────────────────────────────
+	# Zafer anı işlenir. `skor` türüne HAMLE sayısı verilir: burada düşük
+	# hamle başarıdır, bu yüzden meydan okuma hedefi "en iyi tek el" olarak
+	# hamle sayısıyla karşılaştırılır (bkz. etkinlik.gd `skor` künyesi).
+	SeriEtkinlik.isle_zafer(Save, _moves)
 	var cols := [Color("#FFD98A"), CardArt.RED, Color("#57E3D8"), CardArt.BLACK.lightened(0.4)]
 	for i in 4:
 		_juice.burst(Vector2(160 + i * 130, 600), cols[i], 30)

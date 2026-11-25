@@ -157,6 +157,9 @@ func _ready() -> void:
 	layer = 25
 	process_mode = Node.PROCESS_MODE_ALWAYS   # pause menüsü donmuş ağaçta da işler
 	GameShell.ensure_buses()
+	# MASTER SES PROFİLİ: hoparlör/kulaklık filtresi kayıttan uygulanır.
+	# `ensure_buses` sonrası çağrılır çünkü Master bus'ın var olması gerekir.
+	SesProfil.kayittan(SaveBus)
 	_pay = SAFE_AREA.paylar(self)
 	# İLK AÇILIŞTA CİHAZIN DİLİNİ KULLAN.
 	# Eskiden kayıtlı tercih yoksa KOŞULSUZ "tr" seçiliyordu: oyun beş dilde yayınlansa da
@@ -497,6 +500,22 @@ func _build_settings() -> void:
 		SaveBus.set_value("sarsinti_on", not bool(SaveBus.get_value("sarsinti_on", true)))
 		srefresh.call())
 	srefresh.call()
+	y += 78.0
+	# ── SES PROFİLİ: HOPARLÖR / KULAKLIK ───────────────────────────────────
+	# Telefon hoparlörü 200 Hz altını vermez; bas ağırlıklı miks orada boğuk
+	# duyulur. Hoparlör profili bası keser ve 3 kHz'i vurgular (bkz. SesProfil).
+	var pbtn := _panel_btn(panel, "", Vector2(40.0, y), Vector2(520.0, 62.0), 26)
+	var prefresh := func() -> void:
+		var p := str(SaveBus.get_value("ses_profili", "kulaklik"))
+		pbtn.text = "%s: %s" % [tr("SHELL_PROFILE"),
+			tr("SHELL_PROFILE_SPK") if p == "hoparlor" else tr("SHELL_PROFILE_HP")]
+	pbtn.pressed.connect(func() -> void:
+		var p := str(SaveBus.get_value("ses_profili", "kulaklik"))
+		var yeni := "kulaklik" if p == "hoparlor" else "hoparlor"
+		SaveBus.set_value("ses_profili", yeni)
+		SesProfil.uygula(yeni)
+		prefresh.call())
+	prefresh.call()
 	y += 78.0
 	# ── REKLAMSIZ SÜRÜM ─────────────────────────────────────────────────────
 	#

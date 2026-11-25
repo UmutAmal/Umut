@@ -72,6 +72,20 @@ func _initialize() -> void:
 	s.ekle("skor", 1000)
 	_say("skor hedefe ulaşır", s.tamam_mi())
 
+	# ── İLERLEME: seri DURUMDUR, TOPLANMAZ ───────────────────────────────
+	# ÖLÇÜLDÜ: `seri` birikimliydi; aynı gün beş zafer 1+1+1+1+1 = 5 yapıp
+	# hedefi (3) dolduruyordu. Seri bir sayaç değil bir durumdur.
+	var z = E.sec("2026-W48")
+	z.tur = "seri"
+	z.hedef = 3
+	z.ilerleme = 0
+	z.ekle("seri", 1)
+	z.ekle("seri", 1)
+	z.ekle("seri", 1)
+	_say("seri toplanmaz, en iyi kalır", z.ilerleme == 1)
+	z.ekle("seri", 3)
+	_say("seri 3'e ulaşınca tamam", z.tamam_mi())
+
 	# ── ÖDÜL İDEMPOTENT ──────────────────────────────────────────────────
 	var o = E.sec("2026-W48")
 	o.tur = "kosu"

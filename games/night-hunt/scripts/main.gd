@@ -56,6 +56,10 @@ var wave := 1
 ## biri seçilir; aynı anda en çok `Yetenek.SLOT` (4) taşınır.
 var yetenek: Yetenek = null
 var score := 0
+## GÜNLÜK SERİ + HAFTALIK MEYDAN OKUMA — `addons/umuty_engine/scripts/`
+## altındaki iki saf mantık sınıfı (11 oyunda aynı md5). Koşu bitince işlenir.
+var seri: RefCounted = null
+var etkinlik: RefCounted = null
 var kills := 0
 var _rng := RandomNumberGenerator.new()
 var _cam: Camera2D
@@ -179,6 +183,14 @@ func _ready() -> void:
 	UiKit.palet = load("res://assets/palet.tres")
 	UiKit.tipografi = load("res://assets/tipografi.tres")
 	Hareket.etkin = load("res://assets/hareket.tres")
+	# ── SERİ + MEYDAN OKUMA YÜKLENİR (işlenmez) ─────────────────────────
+	# İşleme koşu bitiminde (`_oyuncu_oldu`). Burada yalnız kayıt okunur.
+	seri = load("res://addons/umuty_engine/scripts/seri.gd").sozlukten(
+		SaveBus.get_value("seri", {}))
+	etkinlik = load("res://addons/umuty_engine/scripts/etkinlik.gd").sec(
+		load("res://addons/umuty_engine/scripts/etkinlik.gd").hafta_anahtari(
+			Time.get_date_string_from_system()))
+	etkinlik.yukle(SaveBus.get_value("etkinlik", {}), etkinlik.anahtar)
 	_qa_nisan = _qa_kanca("NH_QA_AIM", "--nh-qa-aim") != ""
 	# ── QA: SABİT TOHUM ──────────────────────────────────────────────────────
 	#
@@ -1364,6 +1376,32 @@ func _oyuncu_oldu() -> void:
 	# gürültüyle bildirilsin (bkz. hud.gd::oyun_sonu künyesi).
 	if _hud:
 		_hud.oyun_sonu(wave, score, _en_iyi)
+	# ── GÜNLÜK SERİ + HAFTALIK MEYDAN OKUMA ────────────────────────────────
+	# Koşu BİTİNCE işlenir, açılışta değil: menüyü açıp kapatan oyuncuya
+	# hak etmediği seri verilmemeli (bkz. seri.gd künyesi).
+	# night-hunt'ta yerelleştirme CSV'si ve `hint` yok; bildirim düz Türkçe
+	# ve `has_method` korumalı — yöntem yoksa sessizce atlanır, çökmez.
+	if seri != null:
+		var sr: Dictionary = seri.isle(Time.get_date_string_from_system())
+		if sr["degisti"]:
+			SaveBus.set_value("seri", seri.sozluk())
+			if _hud and _hud.has_method("hint"):
+				if sr["dondurma_kullanildi"]:
+					_hud.call("hint", "SERİ KORUNDU: %d ★" % int(sr["seri"]))
+				elif sr["dondurma_kazanildi"]:
+					_hud.call("hint", "DONDURMA KAZANDIN ★")
+				elif int(sr["odul"]) > 0:
+					_hud.call("hint", "%d GÜNLÜK SERİ! 🎉" % int(sr["odul"]))
+	if etkinlik != null:
+		etkinlik.ekle("kosu", 1)
+		var er: Dictionary = etkinlik.ekle("skor", score)
+		var odul: int = etkinlik.odul_al()
+		SaveBus.set_value("etkinlik", etkinlik.sozluk())
+		if _hud and _hud.has_method("hint"):
+			if odul > 0:
+				_hud.call("hint", "HAFTALIK ÖDÜL: +%d" % odul)
+			elif er["yeni_tamam"]:
+				_hud.call("hint", "HAFTANIN GÖREVİ TAMAM! ★")
 	set_process(false)
 
 

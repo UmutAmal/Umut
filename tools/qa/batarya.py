@@ -74,6 +74,8 @@ STATIK: list[tuple[str, list[str], str, str]] = [
      "karar dosyalarının çağrılma oranı; circir docs/qa/baselines/_kaynak_baglilik.json"),
     ("palet kabuğu", ["tools/qa/palet.py", "--kapi"], "circir",
      "oyun başına kabuk renk kümesi; circir _palet_kabuk.json"),
+    ("kontrast (WCAG AA)", ["tools/qa/kontrast.py"], "circir",
+     "palet rollerinde yazı/zemin kontrast oranı; 4.5:1 normal, 3:1 büyük metin"),
     ("hareket eğrisi", ["tools/qa/hareket_egrisi.py"], "circir",
      "eğrisiz (doğrusal) tween sayısı; circir _hareket_egrisi.json"),
     ("ölü kayıt anahtarı", ["tools/qa/olu_anahtar.py"], "hedef",

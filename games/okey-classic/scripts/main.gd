@@ -89,6 +89,10 @@ var _menu_layer: CanvasLayer
 var _audio: OkeyAudio
 
 var _ads: Node
+## GÜNLÜK SERİ + HAFTALIK MEYDAN OKUMA — `addons/umuty_engine/scripts/`
+## altındaki iki saf mantık sınıfı (11 oyunda aynı md5). El bitince işlenir.
+var seri: RefCounted = null
+var etkinlik: RefCounted = null
 
 func _ready() -> void:
 	# ── SİMGE YEDEĞİ ────────────────────────────────────────────────────
@@ -107,6 +111,15 @@ func _ready() -> void:
 	UiKit.palet = load("res://assets/palet.tres")
 	UiKit.tipografi = load("res://assets/tipografi.tres")
 	Hareket.etkin = load("res://assets/hareket.tres")
+	# ── SERİ + MEYDAN OKUMA YÜKLENİR (işlenmez) ─────────────────────────
+	# İşleme el bitiminde (`_on_hand_end`). Burada yalnız kayıt okunur:
+	# menüyü açıp kapatan oyuncuya hak etmediği seri verilmemeli.
+	seri = load("res://addons/umuty_engine/scripts/seri.gd").sozlukten(
+		_sb_get("seri", {}))
+	etkinlik = load("res://addons/umuty_engine/scripts/etkinlik.gd").sec(
+		load("res://addons/umuty_engine/scripts/etkinlik.gd").hafta_anahtari(
+			Time.get_date_string_from_system()))
+	etkinlik.yukle(_sb_get("etkinlik", {}), etkinlik.anahtar)
 	# REKLAM: masa bandı (kullanıcının özel isteği). SAĞ ÜST, bot panelleri
 	# arasındaki boşlukta (`ad_bus.BANT_KONUM = (844, 120)`, 1280×720 tuval).
 	# Künye "sol üst" diyordu — oynarken görüldü, yanlıştı. 25 sn görünür /
@@ -1091,6 +1104,29 @@ func _on_hand_end() -> void:
 				liste.append(vid)
 				sb.call("set_value", "okey_kazanilan", liste)
 		sb.call("save_state")
+		# ── GÜNLÜK SERİ + HAFTALIK MEYDAN OKUMA ─────────────────────────
+		# El bitince işlenir. Okey'de "koşu" bir EL'dir; skor ise 101'in tersine
+		# DÜŞÜK puandır, bu yüzden meydan okumaya PUAN değil KAZANILAN EL
+		# sayısı verilir — yüksek puan burada başarısızlıktır.
+		if seri != null:
+			var sr: Dictionary = seri.isle(Time.get_date_string_from_system())
+			if sr["degisti"]:
+				sb.call("set_value", "seri", seri.sozluk())
+				if sr["dondurma_kullanildi"]:
+					_status.text = tr("SERİ KORUNDU: %d ★") % int(sr["seri"])
+				elif sr["dondurma_kazanildi"]:
+					_status.text = tr("DONDURMA KAZANDIN ★")
+				elif int(sr["odul"]) > 0:
+					_status.text = tr("%d GÜNLÜK SERİ! 🎉") % int(sr["odul"])
+		if etkinlik != null:
+			etkinlik.ekle("kosu", 1)
+			var er: Dictionary = etkinlik.ekle("skor", 1 if game.winner == seat else 0)
+			var odul: int = etkinlik.odul_al()
+			sb.call("set_value", "etkinlik", etkinlik.sozluk())
+			if odul > 0:
+				_status.text = tr("HAFTALIK ÖDÜL: +%d") % odul
+			elif er["yeni_tamam"]:
+				_status.text = tr("HAFTANIN GÖREVİ TAMAM! ★")
 	# EL SONUNDA ÇETELE AÇILIR — oyuncu ne olduğunu görmeden yeni el başlamamalı
 	get_tree().create_timer(2.6).timeout.connect(func() -> void: show_scoreboard())
 	# EL BİTİNCE KAYIT SİLİNİR — yarım el yoksa "devam et" göstermek yanıltıcı olur

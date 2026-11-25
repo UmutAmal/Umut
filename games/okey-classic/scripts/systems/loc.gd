@@ -446,6 +446,11 @@ const LANGS := {
 		"closed",
 	"VERİLERİ SIFIRLA": "RESET DATA",
 	"EMİN MİSİN? DOKUN": "SURE? TAP AGAIN",
+	"SERİ KORUNDU: %d ★": "STREAK SAVED: %d ★",
+	"DONDURMA KAZANDIN ★": "YOU EARNED A FREEZE ★",
+	"%d GÜNLÜK SERİ! 🎉": "%d-DAY STREAK! 🎉",
+	"HAFTALIK ÖDÜL: +%d": "WEEKLY REWARD: +%d",
+	"HAFTANIN GÖREVİ TAMAM! ★": "WEEKLY MISSION DONE! ★",
 },
 "de": {
 	# bot adları — data/content/botlar.json'dan gelir, ekranda masa
@@ -872,6 +877,11 @@ const LANGS := {
 		"zu",
 	"VERİLERİ SIFIRLA": "DATEN LÖSCHEN",
 	"EMİN MİSİN? DOKUN": "SICHER? NOCHMAL",
+	"SERİ KORUNDU: %d ★": "SERIE GERETTET: %d ★",
+	"DONDURMA KAZANDIN ★": "EINFRIEREN ERHALTEN ★",
+	"%d GÜNLÜK SERİ! 🎉": "%d TAGE SERIE! 🎉",
+	"HAFTALIK ÖDÜL: +%d": "WOCHENBELOHNUNG: +%d",
+	"HAFTANIN GÖREVİ TAMAM! ★": "WOCHENAUFGABE GESCHAFFT! ★",
 },
 "es": {
 	# bot adları — data/content/botlar.json'dan gelir, ekranda masa
@@ -1297,6 +1307,11 @@ const LANGS := {
 		"cerrado",
 	"VERİLERİ SIFIRLA": "BORRAR DATOS",
 	"EMİN MİSİN? DOKUN": "¿SEGURO? TOCA OTRA VEZ",
+	"SERİ KORUNDU: %d ★": "RACHA SALVADA: %d ★",
+	"DONDURMA KAZANDIN ★": "GANASTE UN CONGELADO ★",
+	"%d GÜNLÜK SERİ! 🎉": "¡RACHA DE %d DÍAS! 🎉",
+	"HAFTALIK ÖDÜL: +%d": "PREMIO SEMANAL: +%d",
+	"HAFTANIN GÖREVİ TAMAM! ★": "¡MISIÓN SEMANAL HECHA! ★",
 },
 "fr": {
 	# bot adları — data/content/botlar.json'dan gelir, ekranda masa
@@ -1722,6 +1737,11 @@ const LANGS := {
 		"fermé",
 	"VERİLERİ SIFIRLA": "EFFACER LES DONNÉES",
 	"EMİN MİSİN? DOKUN": "SÛR ? RETOUCHE",
+	"SERİ KORUNDU: %d ★": "SÉRIE SAUVÉE : %d ★",
+	"DONDURMA KAZANDIN ★": "GEL GAGNÉ ★",
+	"%d GÜNLÜK SERİ! 🎉": "SÉRIE DE %d JOURS ! 🎉",
+	"HAFTALIK ÖDÜL: +%d": "RÉCOMPENSE HEBDOMADAIRE : +%d",
+	"HAFTANIN GÖREVİ TAMAM! ★": "MISSION DE LA SEMAINE RÉUSSIE ! ★",
 },
 }
 

@@ -368,6 +368,22 @@ func show_categories() -> void:
 	# 108/150/200/250 düzeninin birebir aynısı.
 	var sub := _label(tr("TÜM KART OYUNLARI · %d OYUN") % total_games(), _ust_blok, 22, Color("#CFE6C6"))
 	_content.add_child(sub)
+	# ── BÖLÜM İLERLEMESİ + SIRADAKİ OYUN ────────────────────────────────
+	# Hub 56 oyunu tek ızgarada gösteriyordu: sıralama yok, ilerleme yok,
+	# bitiş yok. Oyuncu ilk birkaç oyunu oynayıp kalanı "daha var" diye
+	# erteliyordu. Bu satır "sırada ne var" sorusunun tek cevabını verir
+	# (bkz. systems/bolum.gd künyesi).
+	var bl: Dictionary = BOLUM.toplam(Save)
+	var sirada: String = BOLUM.siradaki(Save)
+	if int(bl["azami"]) > 0:
+		var ilerleme := _label(
+			tr("BÖLÜM İLERLEMESİ · %d/%d ★") % [int(bl["yildiz"]), int(bl["azami"])],
+			_ust_blok + 34.0, 20, Color("#FBE9C0"))
+		_content.add_child(ilerleme)
+	if sirada != "":
+		var ad := _oyun_adi(sirada)
+		var sonraki := _label(tr("SIRADAKİ: %s") % ad, _ust_blok + 62.0, 20, Color("#9FE0B0"))
+		_content.add_child(sonraki)
 	_build_theme_row()
 	# kategori tile listesi (kaydırılabilir)
 	var scroll := ScrollContainer.new()
@@ -532,6 +548,7 @@ func _holder_x(idx: int) -> float:
 ## Bir oyun için kapak-kartı: aksan gradyan + büyük emblem + isim + açıklama + OYNA.
 
 const MASTERY := preload("res://scripts/systems/mastery.gd")
+const BOLUM := preload("res://scripts/systems/bolum.gd")
 
 ## Hub'daki görünen ad → kayıt anahtarı. `game_key()` oyun sahnesinde tanımlı
 ## ama hub sahneyi açmadan okuyamaz; ad ASCII'ye indirgenir.
@@ -579,6 +596,16 @@ func _oyun_anahtari(game: String) -> String:
 	# Normalleştirme `mastery.gd`de TEK yerde duruyor (künyesi orada):
 	# iki kopya er geç ayrışır ve ayrıştığında kayıt sessizce ölür.
 	return MASTERY.anahtar(game)
+
+
+## Anahtardan görünen ada ters arama. `SCENES` tablosu ad → sahne tutar;
+## burada ters yön gerekir çünkü `Bolum.siradaki()` anahtar döner.
+## Eşleşme bulunamazsa anahtarın kendisi gösterilir — boş satır çizilmez.
+func _oyun_adi(anahtar: String) -> String:
+	for ad in SCENES.keys():
+		if _oyun_anahtari(str(ad)) == anahtar:
+			return str(ad)
+	return anahtar
 
 
 func _game_card(game: String, accent: Color) -> Control:
