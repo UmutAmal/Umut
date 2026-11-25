@@ -28,10 +28,14 @@ import tempfile
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parents[2]
-GODOT = Path("/Users/macbook/.local/bin/godot")
+GODOT = Path.home() / ".local/bin/godot"
 
-# Yalnız 3B oyunlar: kart/okey oyunlarında sahne sabit ve çizim maliyeti önemsiz.
-OYUNLAR = ["bibo-bash", "bibo-dash", "bibo-tumble", "bibo-market", "night-hunt"]
+# 3B oyunlar: çizim maliyeti kritik. 2B oyunlar da ölçülür ama eşikleri
+# aynı bütçeye tabidir — 2B'de çizim çağrısı düşük çıkar, bu beklenen.
+OYUNLAR = [
+    "bibo-bash", "bibo-dash", "bibo-tumble", "bibo-market", "night-hunt",
+    "aurora-2048", "card-royale", "okey-classic", "sudoku-mozaik", "payanda", "ilmek",
+]
 
 # Telefon hedefi. 250 "iyi", 600 "kabul edilebilir tavan"; üstü kırmızı.
 # ── EŞİKLER `docs/STUDYO_STANDARDI.md` §5'TEN GELİR ───────────────────────
