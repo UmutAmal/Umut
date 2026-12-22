@@ -94,16 +94,16 @@ static func _from_blueprint(parent: Node3D, arena_def: Dictionary, db: ContentDB
 			continue
 		var count := int(e.get("count", 1))
 		for i in count:
-			if DeviceProfile.is_mobile() and (i % 2 == 1):
-				continue # mobile density trim: half the pure-dressing pieces
+			if DeviceProfile.is_mobile() and (i % 4 != 0):
+				continue # mobile density trim: 1-in-4 dressing (üçgen bütçesi)
 			var p := _zone_pos(String(e.get("zone", "back")), w, d, i, count, false, rng)
 			_dressing(parent, String(info["path"]), Vector3(p.x, 0.5, p.y), info["box"], accent)
 
 	var npc_i := 0
 	for e in bp.get("npcs", []):
 		npc_i += 1
-		if DeviceProfile.is_mobile() and (npc_i % 2 == 0):
-			continue # mobile density trim: half the blueprint crowd
+		if DeviceProfile.is_mobile() and (npc_i % 3 != 0):
+			continue # mobile density trim: 1-in-3 NPC (üçgen bütçesi)
 		var arch := db.resolve_npc(String(e.get("archetype", "panicker")))
 		var p := _zone_pos(String(e.get("zone", "back")), w, d, 0, 1, false, rng)
 		p.y = minf(p.y, d * 0.2) # keep spawn NPCs out of the camera's near field

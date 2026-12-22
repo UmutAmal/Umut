@@ -1,0 +1,38 @@
+# ── Satır sonu normalizasyonu (2026-12-21) ─────────────────────────────
+# Depo macOS'te LF ile geliştirildi. Windows'ta core.autocrlf=true her
+# LF dosyayı "değiştirilmiş" gösterip 0 satırlık diff gürültüsü üretiyordu
+# (Mac'ten kopyalandıktan sonra ~25 dosyada göründü). Tek kural:
+# depoda LF, çalışma kopyasında LF.
+* text=auto eol=lf
+
+# Godot ve ikili varlık türleri — dönüşüm yok (text=auto zaten sezgiyle
+# ayırır; bu liste sigorta amaçlıdır).
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.tga binary
+*.bmp binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.ogg binary
+*.wav binary
+*.mp3 binary
+*.glb binary
+*.fbx binary
+*.blend binary
+*.zip binary
+*.7z binary
+*.pack binary
+*.pck binary
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.aab binary
+*.apk binary
+*.keystore binary
+*.jks binary
