@@ -1,5 +1,5 @@
 extends Control
-class_name VirtualJoystick
+class_name BiboVirtualJoystick
 ## On-screen thumbstick. Drag inside it to steer Bibo. Works with touch and mouse.
 ## Exposes get_axis() -> Vector2 in [-1,1]; x = right, y = down(screen) = toward camera.
 

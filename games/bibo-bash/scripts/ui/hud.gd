@@ -102,7 +102,7 @@ func _build() -> void:
 	for l in [_mission_label, _pickup_label]:
 		_backdrop(l)
 
-	var joy := VirtualJoystick.new()
+	var joy := BiboVirtualJoystick.new()
 	joy.position = Vector2(70.0, 430.0)
 	add_child(joy)
 
